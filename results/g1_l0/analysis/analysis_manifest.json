@@ -1,0 +1,58 @@
+{
+  "communication_diagnostics.json": {
+    "bytes": 17297,
+    "sha256": "5205cfc35182cc93de223e9c2988bcd0cb4baf2a168c32e913d48b96f8e7139e"
+  },
+  "compute_ledger.json": {
+    "bytes": 54822,
+    "sha256": "be09e71f804ccda1f0514ebc38a96b4e78f206f4cf187544a723bfe3e2fb5116"
+  },
+  "final_seed_results.png": {
+    "bytes": 140034,
+    "sha256": "d4d7ac1bf54e080606784aab946d7b6f11e72fd23bb2a248d743db175f2efda8"
+  },
+  "final_seed_results.svg": {
+    "bytes": 37545,
+    "sha256": "9cf49c7d6d77eadc3c2590cc48fb0fef1e34ab20bd60d547089061f77b13404d"
+  },
+  "final_world_traces.csv": {
+    "bytes": 51756,
+    "sha256": "9ddf723069466b38244e305ba1aa7e298dccfc83836709c460e627668cd8cdc3"
+  },
+  "joint_communication_diagnostics.csv": {
+    "bytes": 2754,
+    "sha256": "9bebf2178dbc8ea1d720fa4adbc290b13ff836f874b0e439c146ce37c2d6a901"
+  },
+  "learning_curves.csv": {
+    "bytes": 52348,
+    "sha256": "9ad0652c32846be64b1711f5f1f9a6da7a12d677e61c2481ed9b98370821dd22"
+  },
+  "learning_curves.png": {
+    "bytes": 122346,
+    "sha256": "de03cd281d1455d809be64c288488fbd79fc4c673a08fd02415de0b817f8dde4"
+  },
+  "learning_curves.svg": {
+    "bytes": 47248,
+    "sha256": "538f664b6b277edff2ab8e4b5b8321da4fc694da0c1a3dcc0ccda31f74b9b531"
+  },
+  "paired_contrasts.json": {
+    "bytes": 6401,
+    "sha256": "c01864b4663db285f96b6efde600d1f0cdd1a13447d67416f5b30b691b0ba63f"
+  },
+  "paired_seed_contrasts.csv": {
+    "bytes": 3287,
+    "sha256": "53c86eeb84962ee6480249075c9c5ad98268551f6184312ba9d6897e5fafa6ae"
+  },
+  "per_arm.json": {
+    "bytes": 18113,
+    "sha256": "8250b7ca9cb61b5519170a2d825cae46b73e3d498eb6b09cada126da1fd83b71"
+  },
+  "per_seed.csv": {
+    "bytes": 22046,
+    "sha256": "2a4974ad177380950a1388d4feae26beee300071846525f423e285b8a7c3c15e"
+  },
+  "validation.json": {
+    "bytes": 877,
+    "sha256": "f6a60699afb4be3efc9c74c0c01947f46ce4f1e9ead20638e873ad60655f4133"
+  }
+}

@@ -1,6 +1,6 @@
 # ETAL — Evolutionary Task-Adaptive Language
 
-**Research in progress / 研究中 · v0.0.2 · 2026-11-26 JST**
+**Research in progress / 研究中 · v0.0.3 · 2026-12-05 JST**
 
 [![Finite diagnostic tests](https://github.com/Unjuno/etal/actions/workflows/test.yml/badge.svg)](https://github.com/Unjuno/etal/actions/workflows/test.yml)
 
@@ -16,7 +16,13 @@
 - v0.4 research plan: **proposal, not yet preregistered**. Do not treat planned sample sizes or thresholds as validated results.
 - G0 starter: exact single-decision diagnostic with four observable states, binary actions, fixed-width messages and a paid perfect-inspection option. **864 grid cells; 10 local tests passed.** It is an oracle calculation, not learned communication, sequential tool execution, wall-clock speed or a full G0 gate.
 - **G0-1 completed:** finite sequential stateful recovery, 243 exact cost cells, one initial message, explicit framing/migration and independent SQLite verification. The prospectively selected cell has modeled lifecycle utility **0.801 vs 0.767** for the strongest listed static control. Forced updating loses in 177 cells. **33 tests passed; 576 SQLite policy/world jobs (2,085 atomic calls) matched.** See the [full report](docs/G01.md), [independent review](docs/G01_REVIEW.md) and [all results](results/g01/).
-- G1–G4: not implemented. G0-1 uses a model-based oracle with exact initial receipts. It establishes theoretical headroom in a finite model, not learned language evolution, novelty priority, or improved LLM performance.
+- **G1-L0 completed — learning gate FAIL:** a 111,786-parameter recurrent learner was trained from completed-job rewards in a pinned CPU Docker container. All 12 paired seeds × JOINT/FS/NC reached 80,000 jobs each (2,880,000 total). Fixed sufficient communication (FS) reached 100% safe success in all 12 seeds; learned one-symbol communication (JOINT) and no communication (NC) remained at 50% in every seed. JOINT's mean A-message-swap utility loss was zero. All outcomes, including this negative result, are retained. See the [Japanese report](docs/G1_L0_REPORT.md), [methods](docs/G1_L0_METHODS.md), [independent review](docs/G1_L0_READOUT_REVIEW.md), and [complete summaries](results/g1_l0/).
+- **Technical validation passed:** 44 tests in the learning container, independent exact artifact/SQLite checks, and fresh loading of all 36 final checkpoints with matching greedy behavior on a second CPU. A successful workflow is not a passed scientific gate. [Primary learning run](https://github.com/Unjuno/etal/actions/runs/47369630297).
+- Full v0.4 G1 (including held-out composition) and G2–G4 remain pending. G1-L0 learns the unchanged source task only. No learned adaptation after a consequence shift, language evolution, novelty priority, or improved LLM performance is established.
+
+![G1-L0 learning curves](results/g1_l0/analysis/learning_curves.png)
+
+The immediate diagnostic is a fixed A-only one-symbol control with JOINT's frame length and receiver architecture. It is **proposed, not yet run**: the current two-symbol FS control changes both information supplied and message length. A useful fixed code and useful jointly learned communication are different empirical requirements.
 
 ![Sequential diagnostic overview](results/g01/overview.png)
 
@@ -33,6 +39,8 @@ cmp results/g01/grid.csv /tmp/etal-g01/grid.csv
 
 The expanded [GitHub Actions run 45714233529](https://github.com/Unjuno/etal/actions/runs/45714233529) **passed**: 33 tests and deterministic G0-1 reproduction both on the host and inside a container with a pinned base digest, networking disabled, a read-only root filesystem, and limits of 1 CPU / 512 MiB. The badge shows the latest workflow status. See [reproduction instructions](docs/REPRODUCIBILITY.md), including the retained first-attempt metadata failure and its correction.
 
+G1-L0 uses the separate `Dockerfile.learning` and hash-locked `requirements-learning.txt` (PyTorch 2.10.0+cpu / NumPy 2.3.5). The standard-library run skips the 11 optional neural tests; the learning image runs all 44 tests. Follow the [G1-L0 reproduction section](docs/REPRODUCIBILITY.md#g1-l0-completed-neural-learning-cohort) for the full cohort, raw artifact audit, analysis, and checkpoint verification. Ordinary documentation commits do not launch another cohort.
+
 ## Read in this order
 
 | Path | Purpose |
@@ -44,6 +52,9 @@ The expanded [GitHub Actions run 45714233529](https://github.com/Unjuno/etal/act
 | [G0-1 report](docs/G01.md) | Sequential model, all 243 cells, exact optimization, limitations |
 | [G0-1 prospective protocol](protocols/g01.json) | Grid and selection rule published before evaluation |
 | [G0-1 independent review](docs/G01_REVIEW.md) | Environment, observation boundaries, cost accounting and gate assessment |
+| [G1-L0 result report](docs/G1_L0_REPORT.md) | Actual 36-model learning cohort, negative result, failure traces and next diagnostic |
+| [G1-L0 prospective protocol](protocols/g1_l0.json) | Frozen seeds, model, reward, information boundary, budgets and readiness rule |
+| [G1-L0 independent review](docs/G1_L0_READOUT_REVIEW.md) | Prospective interpretation rules and separate post-run outcome audit |
 | [Nine issues](ISSUES.md) | Live GitHub Issues and acceptance criteria |
 | [Release and evidence policy](docs/PUBLICATION.md) | Publication, experiment changes, raw data, licensing |
 | [Research protocol config](history/audit-v0.4/configs/research_protocol_v0_4.yaml) | Historical machine-readable proposal with unset fields |

@@ -1,0 +1,55 @@
+{
+  "study": "G1-L0-v1",
+  "report_date_jst": "2026-12-05",
+  "repository": "https://github.com/Unjuno/etal",
+  "initial_protocol_commit": "e404a2ceeacfb0eca8a4d23d643e988f19131ae9",
+  "frozen_execution_commit": "9350bd7fa4245e0e979d49ed33015ae12c3815de",
+  "primary_run": {
+    "id": 47369630297,
+    "job_id": 145168698621,
+    "url": "https://github.com/Unjuno/etal/actions/runs/47369630297",
+    "workflow_conclusion": "success",
+    "scientific_decision": "FAIL_WITHIN_G1_L0_BUDGET",
+    "container_tests": 44
+  },
+  "finite_regression_run": {
+    "id": 47369630373,
+    "url": "https://github.com/Unjuno/etal/actions/runs/47369630373",
+    "conclusion": "success"
+  },
+  "image": {
+    "base": "python:3.12-slim@sha256:191083cdf6c7bda8c76158983163ead5d5cf7b77cf3033e805bb0f5296f51b4b",
+    "built_id": "sha256:cfb11b399e54bb3d9080392fa093ab5a60792cc4030a05ed569cb0498b94f9bf"
+  },
+  "artifact": {
+    "id": 15858252718,
+    "file_name": "ETAL_G1_L0_cohort_20261205_9350bd7.zip",
+    "bytes": 120300692,
+    "sha256": "7d2ab73b845b17c66da7eabd55fc46c2710526fc7dad4a6fe1d6363d19d02919",
+    "uncompressed_bytes": 181642189,
+    "files_including_manifest": 618,
+    "url": "https://github.com/Unjuno/etal/actions/runs/47369630297/artifacts/15858252718",
+    "retention_days": 90,
+    "expires_at_utc": "2027-03-04T15:52:30Z",
+    "raw_archive_in_git": false
+  },
+  "accounting": {
+    "independent_training_seeds": 12,
+    "models": 36,
+    "stages": [
+      20000,
+      80000
+    ],
+    "cumulative_training_jobs": 2880000,
+    "optimizer_updates": 22536,
+    "readiness_pass": false,
+    "full_G1_pass": false,
+    "G2_started": false
+  },
+  "verification": {
+    "raw_integrity_report": "independent_audit.json",
+    "fresh_checkpoint_report": "checkpoint_verification.json",
+    "descriptive_analysis": "analysis/",
+    "limits": "Internal independent-role audit, not external peer review. Greedy source-N only; finite evaluation and repeated checks are not additional statistical replicates."
+  }
+}

@@ -1,0 +1,13 @@
+seed,jobs,codebook,partition,constant_greedy_codebook,a_only_greedy_partition,sender_entropy_nats,sender_entropy_fraction_of_binary_maximum,actual_a_swap_message_coverage,a_swap_trace_changed_world_count,a_swap_trace_changed_probability_mass,a_swap_safe_success_changed_world_count,a_swap_utility_changed_world_count,a_swap_net_utility_loss_exact,a_swap_mean_absolute_world_utility_effect_exact,zero_net_loss_with_nonzero_world_effects,same_fault_baseline_traces_identical,only_write_b_and_finalize_in_baseline,safe_success_given_initial_a_zero,safe_success_given_initial_a_one,baseline_actions_observed
+2026120501,80000,"[""b"",""a"",""b"",""a""]","[0,1,0,1]",False,False,0.6808266490697861,0.982225230318031,0.0,0,0.0,0,0,0,0,False,True,True,0.0,1.0,"[""FINALIZE"",""WRITE_B""]"
+2026120502,80000,"[""b"",""b"",""b"",""a""]","[0,0,0,1]",False,False,0.6918968260288239,0.998196119718598,0.5,0,0.0,0,0,0,0,False,True,True,0.0,1.0,"[""FINALIZE"",""WRITE_B""]"
+2026120503,80000,"[""a"",""b"",""b"",""a""]","[0,1,1,0]",False,False,0.6897595822811127,0.9951127287626041,1.0,0,0.0,0,0,0,0,False,True,True,0.0,1.0,"[""FINALIZE"",""WRITE_B""]"
+2026120504,80000,"[""b"",""a"",""b"",""b""]","[0,1,0,0]",False,False,0.6837079226970673,0.9863820294915537,0.5,0,0.0,0,0,0,0,False,True,True,0.0,1.0,"[""FINALIZE"",""WRITE_B""]"
+2026120505,80000,"[""b"",""b"",""b"",""a""]","[0,0,0,1]",False,False,0.6807066947221756,0.9820521727756003,0.5,0,0.0,0,0,0,0,False,True,True,0.0,1.0,"[""FINALIZE"",""WRITE_B""]"
+2026120506,80000,"[""a"",""a"",""b"",""a""]","[0,0,1,0]",False,False,0.6730525679886341,0.9710096020947844,0.5,0,0.0,0,0,0,0,False,True,True,0.0,1.0,"[""FINALIZE"",""WRITE_B""]"
+2026120507,80000,"[""a"",""a"",""a"",""a""]","[0,0,0,0]",True,False,0.6809355020523071,0.9823822719761001,0.0,0,0.0,0,0,0,0,False,True,True,0.0,1.0,"[""FINALIZE"",""WRITE_B""]"
+2026120508,80000,"[""a"",""b"",""a"",""b""]","[0,1,0,1]",False,False,0.6691938526928425,0.9654426526733434,0.0,0,0.0,0,0,0,0,False,True,True,0.0,1.0,"[""FINALIZE"",""WRITE_B""]"
+2026120509,80000,"[""a"",""b"",""b"",""a""]","[0,1,1,0]",False,False,0.683754026889801,0.9864485437817749,1.0,0,0.0,0,0,0,0,False,True,True,0.0,1.0,"[""FINALIZE"",""WRITE_B""]"
+2026120510,80000,"[""a"",""b"",""b"",""b""]","[0,1,1,1]",False,False,0.6760416626930237,0.9753219542015547,0.5,0,0.0,0,0,0,0,False,True,True,0.0,1.0,"[""FINALIZE"",""WRITE_B""]"
+2026120511,80000,"[""b"",""b"",""a"",""b""]","[0,0,1,0]",False,False,0.6484885066747665,0.9355711526531751,0.5,2,0.25,0,2,0,1/200,True,False,True,0.0,1.0,"[""FINALIZE"",""WRITE_B""]"
+2026120512,80000,"[""a"",""b"",""a"",""b""]","[0,1,0,1]",False,False,0.6903141476213932,0.9959127974288758,0.0,0,0.0,0,0,0,0,False,True,True,0.0,1.0,"[""FINALIZE"",""WRITE_B""]"

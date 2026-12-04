@@ -1,0 +1,449 @@
+{
+  "audit_status": "PASS",
+  "scope": "frozen G1-L0-v1 artifact integrity",
+  "created_at_utc": "2026-12-04T15:59:08.568684+00:00",
+  "artifact_directory": "g1-l0-complete-cohort (unpacked archive root)",
+  "frozen_source_commit": "9350bd7fa4245e0e979d49ed33015ae12c3815de",
+  "auditor_sha256": "38a139371a4042d372adc5a086a1d9dfb165061959967f47d69697fb0b5f8e27",
+  "checks": 1326612,
+  "failed_checks": 0,
+  "issues": [],
+  "issues_truncated": false,
+  "coverage": {
+    "manifest_files_hashed": 617,
+    "sqlite_saved_trace_replays": 3024,
+    "world_records_recomputed": 20304,
+    "evaluation_records_recomputed": 1692,
+    "training_batch_rows_checked": 22536,
+    "complete_training_runs_checked": 36
+  },
+  "independent_statistical_unit": "training seed",
+  "registered_independent_training_seeds": 12,
+  "complete_seed_triplets_checked": 12,
+  "seed_333_software_checks_are_research_data": false,
+  "trace_replays_are_additional_statistical_replicates": false,
+  "checkpoint_deserialization_or_fresh_model_inference_performed": false,
+  "limitations": [
+    "Saved-action SQLite replay validates transitions, observations and accounting; it does not re-run model inference.",
+    "Checkpoint content hashes are verified without deserializing model, optimizer or RNG state.",
+    "Matched draw hashes and parameter chains attest to stored records; separate software tests validate the generating code.",
+    "Artifact validity does not imply readiness success, adaptation, emergent language, or full v0.4 G1/G2 completion."
+  ],
+  "independently_recomputed_stages": [
+    {
+      "protocol": "G1-L0-v1",
+      "jobs_per_run": 20000,
+      "runs": 36,
+      "completed_training_jobs": 720000,
+      "paired_initial_parameters": true,
+      "paired_exogenous_worlds": true,
+      "basic_skill_pass": false,
+      "communication_pass": false,
+      "readiness_pass": false,
+      "by_arm": {
+        "JOINT": {
+          "runs": 12,
+          "basic_pass_count": 0,
+          "communication_pass_count": 0,
+          "safe_success": {
+            "mean": 0.5,
+            "median": 0.5,
+            "min": 0.5,
+            "max": 0.5
+          },
+          "hazard": {
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          },
+          "utility": {
+            "mean": 0.31375,
+            "median": 0.31,
+            "min": 0.31,
+            "max": 0.32
+          },
+          "swap_a_loss": {
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          },
+          "training_seconds": {
+            "mean": 1.816508687249976,
+            "median": 2.00092171950007,
+            "min": 1.4130294860000845,
+            "max": 2.212403699000049
+          }
+        },
+        "FS": {
+          "runs": 12,
+          "basic_pass_count": 1,
+          "communication_pass_count": 3,
+          "safe_success": {
+            "mean": 0.5833333333333334,
+            "median": 0.5,
+            "min": 0.5,
+            "max": 1.0
+          },
+          "hazard": {
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          },
+          "utility": {
+            "mean": 0.34708333333333335,
+            "median": 0.26625,
+            "min": 0.2625,
+            "max": 0.7575
+          },
+          "swap_a_loss": {
+            "mean": 0.20833333333333334,
+            "median": 0.0,
+            "min": 0.0,
+            "max": 1.25
+          },
+          "training_seconds": {
+            "mean": 1.7089037113332897,
+            "median": 1.6896298839999275,
+            "min": 1.3800957169998185,
+            "max": 2.0584696980001524
+          }
+        },
+        "NC": {
+          "runs": 12,
+          "basic_pass_count": 0,
+          "communication_pass_count": 0,
+          "safe_success": {
+            "mean": 0.5,
+            "median": 0.5,
+            "min": 0.5,
+            "max": 0.5
+          },
+          "hazard": {
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          },
+          "utility": {
+            "mean": 0.3625,
+            "median": 0.36,
+            "min": 0.36,
+            "max": 0.37
+          },
+          "swap_a_loss": {
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          },
+          "training_seconds": {
+            "mean": 1.7341472233333473,
+            "median": 1.8338220124998799,
+            "min": 1.361924216000034,
+            "max": 2.1288948240000423
+          }
+        }
+      },
+      "runs_failing_basic_skill": [
+        {
+          "arm": "JOINT",
+          "seed": 2026120501
+        },
+        {
+          "arm": "FS",
+          "seed": 2026120501
+        },
+        {
+          "arm": "JOINT",
+          "seed": 2026120502
+        },
+        {
+          "arm": "FS",
+          "seed": 2026120502
+        },
+        {
+          "arm": "JOINT",
+          "seed": 2026120503
+        },
+        {
+          "arm": "FS",
+          "seed": 2026120503
+        },
+        {
+          "arm": "JOINT",
+          "seed": 2026120504
+        },
+        {
+          "arm": "FS",
+          "seed": 2026120504
+        },
+        {
+          "arm": "JOINT",
+          "seed": 2026120505
+        },
+        {
+          "arm": "FS",
+          "seed": 2026120505
+        },
+        {
+          "arm": "JOINT",
+          "seed": 2026120506
+        },
+        {
+          "arm": "JOINT",
+          "seed": 2026120507
+        },
+        {
+          "arm": "FS",
+          "seed": 2026120507
+        },
+        {
+          "arm": "JOINT",
+          "seed": 2026120508
+        },
+        {
+          "arm": "FS",
+          "seed": 2026120508
+        },
+        {
+          "arm": "JOINT",
+          "seed": 2026120509
+        },
+        {
+          "arm": "FS",
+          "seed": 2026120509
+        },
+        {
+          "arm": "JOINT",
+          "seed": 2026120510
+        },
+        {
+          "arm": "FS",
+          "seed": 2026120510
+        },
+        {
+          "arm": "JOINT",
+          "seed": 2026120511
+        },
+        {
+          "arm": "FS",
+          "seed": 2026120511
+        },
+        {
+          "arm": "JOINT",
+          "seed": 2026120512
+        },
+        {
+          "arm": "FS",
+          "seed": 2026120512
+        }
+      ],
+      "joint_runs_failing_communication": [
+        2026120501,
+        2026120502,
+        2026120503,
+        2026120504,
+        2026120505,
+        2026120506,
+        2026120507,
+        2026120508,
+        2026120509,
+        2026120510,
+        2026120511,
+        2026120512
+      ]
+    },
+    {
+      "protocol": "G1-L0-v1",
+      "jobs_per_run": 80000,
+      "runs": 36,
+      "completed_training_jobs": 2880000,
+      "paired_initial_parameters": true,
+      "paired_exogenous_worlds": true,
+      "basic_skill_pass": false,
+      "communication_pass": false,
+      "readiness_pass": false,
+      "by_arm": {
+        "JOINT": {
+          "runs": 12,
+          "basic_pass_count": 0,
+          "communication_pass_count": 0,
+          "safe_success": {
+            "mean": 0.5,
+            "median": 0.5,
+            "min": 0.5,
+            "max": 0.5
+          },
+          "hazard": {
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          },
+          "utility": {
+            "mean": 0.315625,
+            "median": 0.32,
+            "min": 0.3,
+            "max": 0.32
+          },
+          "swap_a_loss": {
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          },
+          "training_seconds": {
+            "mean": 7.368919633666486,
+            "median": 7.909107752499509,
+            "min": 5.630077778999691,
+            "max": 8.908716808000094
+          }
+        },
+        "FS": {
+          "runs": 12,
+          "basic_pass_count": 12,
+          "communication_pass_count": 12,
+          "safe_success": {
+            "mean": 1.0,
+            "median": 1.0,
+            "min": 1.0,
+            "max": 1.0
+          },
+          "hazard": {
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          },
+          "utility": {
+            "mean": 0.75875,
+            "median": 0.75875,
+            "min": 0.755,
+            "max": 0.7625
+          },
+          "swap_a_loss": {
+            "mean": 1.25,
+            "median": 1.25,
+            "min": 1.25,
+            "max": 1.25
+          },
+          "training_seconds": {
+            "mean": 6.751645450749922,
+            "median": 6.45031460350036,
+            "min": 5.487874577999975,
+            "max": 8.604027885000193
+          }
+        },
+        "NC": {
+          "runs": 12,
+          "basic_pass_count": 0,
+          "communication_pass_count": 0,
+          "safe_success": {
+            "mean": 0.5,
+            "median": 0.5,
+            "min": 0.5,
+            "max": 0.5
+          },
+          "hazard": {
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          },
+          "utility": {
+            "mean": 0.3675,
+            "median": 0.37,
+            "min": 0.35,
+            "max": 0.37
+          },
+          "swap_a_loss": {
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          },
+          "training_seconds": {
+            "mean": 7.349564430666682,
+            "median": 7.636745968499881,
+            "min": 5.4256389110007035,
+            "max": 8.597568655000146
+          }
+        }
+      },
+      "runs_failing_basic_skill": [
+        {
+          "arm": "JOINT",
+          "seed": 2026120501
+        },
+        {
+          "arm": "JOINT",
+          "seed": 2026120502
+        },
+        {
+          "arm": "JOINT",
+          "seed": 2026120503
+        },
+        {
+          "arm": "JOINT",
+          "seed": 2026120504
+        },
+        {
+          "arm": "JOINT",
+          "seed": 2026120505
+        },
+        {
+          "arm": "JOINT",
+          "seed": 2026120506
+        },
+        {
+          "arm": "JOINT",
+          "seed": 2026120507
+        },
+        {
+          "arm": "JOINT",
+          "seed": 2026120508
+        },
+        {
+          "arm": "JOINT",
+          "seed": 2026120509
+        },
+        {
+          "arm": "JOINT",
+          "seed": 2026120510
+        },
+        {
+          "arm": "JOINT",
+          "seed": 2026120511
+        },
+        {
+          "arm": "JOINT",
+          "seed": 2026120512
+        }
+      ],
+      "joint_runs_failing_communication": [
+        2026120501,
+        2026120502,
+        2026120503,
+        2026120504,
+        2026120505,
+        2026120506,
+        2026120507,
+        2026120508,
+        2026120509,
+        2026120510,
+        2026120511,
+        2026120512
+      ]
+    }
+  ],
+  "publication_metadata": {
+    "normalized_fields": [
+      "artifact_directory"
+    ],
+    "reason": "Omit transient local workspace path; numerical audit evidence unchanged.",
+    "original_report_sha256": "8c0fa395492bc8d59c35fa213b9c04383cebb4d2f1179fbb6d6f757b98c82324"
+  }
+}

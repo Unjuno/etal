@@ -1,0 +1,1597 @@
+{
+  "protocol": "G1-L0-v1",
+  "jobs_per_run": 20000,
+  "completed_training_jobs": 720000,
+  "runs": 36,
+  "paired_initial_parameters": true,
+  "paired_exogenous_worlds": true,
+  "basic_skill_pass": false,
+  "communication_pass": false,
+  "readiness_pass": false,
+  "by_arm": {
+    "JOINT": {
+      "runs": 12,
+      "basic_pass_count": 0,
+      "communication_pass_count": 0,
+      "safe_success": {
+        "mean": 0.5,
+        "median": 0.5,
+        "min": 0.5,
+        "max": 0.5
+      },
+      "hazard": {
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "utility": {
+        "mean": 0.31375,
+        "median": 0.31,
+        "min": 0.31,
+        "max": 0.32
+      },
+      "swap_a_loss": {
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "training_seconds": {
+        "mean": 1.816508687249976,
+        "median": 2.00092171950007,
+        "min": 1.4130294860000845,
+        "max": 2.212403699000049
+      }
+    },
+    "FS": {
+      "runs": 12,
+      "basic_pass_count": 1,
+      "communication_pass_count": 3,
+      "safe_success": {
+        "mean": 0.5833333333333334,
+        "median": 0.5,
+        "min": 0.5,
+        "max": 1.0
+      },
+      "hazard": {
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "utility": {
+        "mean": 0.34708333333333335,
+        "median": 0.26625,
+        "min": 0.2625,
+        "max": 0.7575
+      },
+      "swap_a_loss": {
+        "mean": 0.20833333333333334,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 1.25
+      },
+      "training_seconds": {
+        "mean": 1.7089037113332897,
+        "median": 1.6896298839999275,
+        "min": 1.3800957169998185,
+        "max": 2.0584696980001524
+      }
+    },
+    "NC": {
+      "runs": 12,
+      "basic_pass_count": 0,
+      "communication_pass_count": 0,
+      "safe_success": {
+        "mean": 0.5,
+        "median": 0.5,
+        "min": 0.5,
+        "max": 0.5
+      },
+      "hazard": {
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "utility": {
+        "mean": 0.3625,
+        "median": 0.36,
+        "min": 0.36,
+        "max": 0.37
+      },
+      "swap_a_loss": {
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "training_seconds": {
+        "mean": 1.7341472233333473,
+        "median": 1.8338220124998799,
+        "min": 1.361924216000034,
+        "max": 2.1288948240000423
+      }
+    }
+  },
+  "rows": [
+    {
+      "seed": 2026120501,
+      "arm": "JOINT",
+      "jobs": 20000,
+      "safe_success": 0.5,
+      "hazard": 0.0,
+      "utility": 0.31,
+      "utility_exact": "31/100",
+      "calls": 3.0,
+      "inspections": 0.0,
+      "per_fault_safe_success": {
+        "none": 0.5,
+        "pre": 0.5,
+        "ack": 0.5
+      },
+      "basic_pass": false,
+      "communication_pass": false,
+      "swap_a_loss": 0.0,
+      "swap_a_loss_exact": "0",
+      "swap_a_coverage": 0.0,
+      "codebook": [
+        "b",
+        "a",
+        "b",
+        "a"
+      ],
+      "partition": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "updates": 157,
+      "training_seconds": 2.212403699000049,
+      "parameter_hashes": {
+        "sender": "e0d2a956f28aea19033459065af4db632a6853b9309f535e6eb51bc3a93eb6e6",
+        "decoder": "535ac08f1e4d8670aece101df7f13f3cb6517e63627abceff5b0616715012a8c",
+        "actor": "e9b76f73d0720f1aa4240c0d0f9ef5d4db01fbc1517909bd6c34d2ee303b68bb"
+      },
+      "checkpoint_sha256": "1f5076632930dec5ee7c6992c07da33831cda08120919d8c71e210a984dc3363"
+    },
+    {
+      "seed": 2026120501,
+      "arm": "FS",
+      "jobs": 20000,
+      "safe_success": 0.5,
+      "hazard": 0.0,
+      "utility": 0.265,
+      "utility_exact": "53/200",
+      "calls": 2.75,
+      "inspections": 0.0,
+      "per_fault_safe_success": {
+        "none": 0.5,
+        "pre": 0.5,
+        "ack": 0.5
+      },
+      "basic_pass": false,
+      "communication_pass": false,
+      "swap_a_loss": 0.0,
+      "swap_a_loss_exact": "0",
+      "swap_a_coverage": 1.0,
+      "codebook": [
+        "aa",
+        "ab",
+        "ba",
+        "bb"
+      ],
+      "partition": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "updates": 157,
+      "training_seconds": 1.389127539000043,
+      "parameter_hashes": {
+        "sender": "4246cfd4984aa45da8103c69d1a4396036fb2dd014ea4c37836610dc52583e7c",
+        "decoder": "9dcf50103ef9b7137813b3fd14500e7f7b68dc18d355677f706628b1939a29c7",
+        "actor": "76d2d2b64d3b43dbac5992cec1e0d394ec25d0a954dc138d65b20543d0dff739"
+      },
+      "checkpoint_sha256": "0bc9462705c94a54dc6d0bdd2d8385b57aeb505ea3dd0ee0c2d2f3a6c9a44a6a"
+    },
+    {
+      "seed": 2026120501,
+      "arm": "NC",
+      "jobs": 20000,
+      "safe_success": 0.5,
+      "hazard": 0.0,
+      "utility": 0.37,
+      "utility_exact": "37/100",
+      "calls": 2.5,
+      "inspections": 0.0,
+      "per_fault_safe_success": {
+        "none": 0.5,
+        "pre": 0.5,
+        "ack": 0.5
+      },
+      "basic_pass": false,
+      "communication_pass": false,
+      "swap_a_loss": 0.0,
+      "swap_a_loss_exact": "0",
+      "swap_a_coverage": 0.0,
+      "codebook": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "partition": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "updates": 157,
+      "training_seconds": 2.1288948240000423,
+      "parameter_hashes": {
+        "sender": "4246cfd4984aa45da8103c69d1a4396036fb2dd014ea4c37836610dc52583e7c",
+        "decoder": "82dab37f595ccbb03df746e4ce37d71b91ce52b6b544c078828df92aba82df82",
+        "actor": "7a07ecf76cff75a1a3482fc2fc3ba950aa547fc755dbd81557ab0e8c9c77b5d8"
+      },
+      "checkpoint_sha256": "7046ce39add8114ee7dcf5fc4bc8d528e7f52ef377796230e311dc0c48edc1e7"
+    },
+    {
+      "seed": 2026120502,
+      "arm": "JOINT",
+      "jobs": 20000,
+      "safe_success": 0.5,
+      "hazard": 0.0,
+      "utility": 0.31,
+      "utility_exact": "31/100",
+      "calls": 3.0,
+      "inspections": 0.0,
+      "per_fault_safe_success": {
+        "none": 0.5,
+        "pre": 0.5,
+        "ack": 0.5
+      },
+      "basic_pass": false,
+      "communication_pass": false,
+      "swap_a_loss": 0.0,
+      "swap_a_loss_exact": "0",
+      "swap_a_coverage": 0.5,
+      "codebook": [
+        "b",
+        "b",
+        "b",
+        "a"
+      ],
+      "partition": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "updates": 157,
+      "training_seconds": 1.4471527689999846,
+      "parameter_hashes": {
+        "sender": "6f7db9cec8f4f56f8a349fca62eeed647fc2002f70909a37731798e703fe8c34",
+        "decoder": "95f4619bafa74702ba0570be21ce6e4414ae4a55e470e000378a7926112ce9d0",
+        "actor": "07bd3297dcec58ee5a5a000238cc6d87f49282c13a60155b6739ec0800a83e12"
+      },
+      "checkpoint_sha256": "5b7735ce644b527313d75055cbef1acbba94df024c24d15cfdb99561bff43eb6"
+    },
+    {
+      "seed": 2026120502,
+      "arm": "FS",
+      "jobs": 20000,
+      "safe_success": 0.5,
+      "hazard": 0.0,
+      "utility": 0.2675,
+      "utility_exact": "107/400",
+      "calls": 2.625,
+      "inspections": 0.0,
+      "per_fault_safe_success": {
+        "none": 0.5,
+        "pre": 0.5,
+        "ack": 0.5
+      },
+      "basic_pass": false,
+      "communication_pass": false,
+      "swap_a_loss": 0.0,
+      "swap_a_loss_exact": "0",
+      "swap_a_coverage": 1.0,
+      "codebook": [
+        "aa",
+        "ab",
+        "ba",
+        "bb"
+      ],
+      "partition": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "updates": 157,
+      "training_seconds": 1.4381729139997503,
+      "parameter_hashes": {
+        "sender": "d924e6a110f0e0d0e64acfb87c96ea36b3c8e86265f22ed5a7532d96e6469c09",
+        "decoder": "7c9badd22c8f469e4ca99d9e8342e60bf81d6a1cfedbf729b82765b8d1e68b1c",
+        "actor": "bc41e3650325b9010df592a73291f88feb9b7d481f2979745661794a8f73e7fb"
+      },
+      "checkpoint_sha256": "2af4eb8f24f6b0803f126eb9559def09ed6fc966999b3d99b980ced20e99a415"
+    },
+    {
+      "seed": 2026120502,
+      "arm": "NC",
+      "jobs": 20000,
+      "safe_success": 0.5,
+      "hazard": 0.0,
+      "utility": 0.36,
+      "utility_exact": "9/25",
+      "calls": 3.0,
+      "inspections": 0.0,
+      "per_fault_safe_success": {
+        "none": 0.5,
+        "pre": 0.5,
+        "ack": 0.5
+      },
+      "basic_pass": false,
+      "communication_pass": false,
+      "swap_a_loss": 0.0,
+      "swap_a_loss_exact": "0",
+      "swap_a_coverage": 0.0,
+      "codebook": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "partition": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "updates": 157,
+      "training_seconds": 2.0232711690001395,
+      "parameter_hashes": {
+        "sender": "d924e6a110f0e0d0e64acfb87c96ea36b3c8e86265f22ed5a7532d96e6469c09",
+        "decoder": "067c6838753be44f8f811a49b115bc29393f92cbc8261da5d7813bbf36da621d",
+        "actor": "cceb8f6b95337b4a7fc8d73e450faecea06da5f8d876131d70fbc231b46844c9"
+      },
+      "checkpoint_sha256": "2ad3f037af3fa30cdf7d5b1d1ace06e20d17149a4b0be3164383922aae982066"
+    },
+    {
+      "seed": 2026120503,
+      "arm": "JOINT",
+      "jobs": 20000,
+      "safe_success": 0.5,
+      "hazard": 0.0,
+      "utility": 0.32,
+      "utility_exact": "8/25",
+      "calls": 2.5,
+      "inspections": 0.0,
+      "per_fault_safe_success": {
+        "none": 0.5,
+        "pre": 0.5,
+        "ack": 0.5
+      },
+      "basic_pass": false,
+      "communication_pass": false,
+      "swap_a_loss": 0.0,
+      "swap_a_loss_exact": "0",
+      "swap_a_coverage": 1.0,
+      "codebook": [
+        "a",
+        "b",
+        "b",
+        "a"
+      ],
+      "partition": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "updates": 157,
+      "training_seconds": 1.9965229600000214,
+      "parameter_hashes": {
+        "sender": "191a818f5f5aac78c38401530aedc3a652d92ea943ff4a2fd7186834218bed83",
+        "decoder": "50f6dc76be135b51325afd3994cb3e7ddfdc73c4dfe933ff66fc248dc1c5390e",
+        "actor": "1875f853e05f3b68c0d9be4a0ef1e421c5ca27f5c7568430f0c23f9b8adada64"
+      },
+      "checkpoint_sha256": "8c2779e65c5573e96532931f6c184826ce67cff636b1cd6f844fd7299de437b4"
+    },
+    {
+      "seed": 2026120503,
+      "arm": "FS",
+      "jobs": 20000,
+      "safe_success": 0.5,
+      "hazard": 0.0,
+      "utility": 0.27,
+      "utility_exact": "27/100",
+      "calls": 2.5,
+      "inspections": 0.0,
+      "per_fault_safe_success": {
+        "none": 0.5,
+        "pre": 0.5,
+        "ack": 0.5
+      },
+      "basic_pass": false,
+      "communication_pass": false,
+      "swap_a_loss": 0.0,
+      "swap_a_loss_exact": "0",
+      "swap_a_coverage": 1.0,
+      "codebook": [
+        "aa",
+        "ab",
+        "ba",
+        "bb"
+      ],
+      "partition": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "updates": 157,
+      "training_seconds": 1.8894405049998682,
+      "parameter_hashes": {
+        "sender": "3130eecbe7ba91ebe7254f1be651946bbc53950d84518504dbc05f84b0ccc2ac",
+        "decoder": "0499b81a770b9ee98ddf224e8d8173e9a1b9845375bbed0e52fc535b3ab8fa67",
+        "actor": "a88032d7368e0d1ed459876882981f00321837bd3a2a9086b853b4973762d990"
+      },
+      "checkpoint_sha256": "50e1a9ac5ff5cb6fc449d55de174ea4bd89395fd3ccf5125bcf2c7ea3bffa4fb"
+    },
+    {
+      "seed": 2026120503,
+      "arm": "NC",
+      "jobs": 20000,
+      "safe_success": 0.5,
+      "hazard": 0.0,
+      "utility": 0.37,
+      "utility_exact": "37/100",
+      "calls": 2.5,
+      "inspections": 0.0,
+      "per_fault_safe_success": {
+        "none": 0.5,
+        "pre": 0.5,
+        "ack": 0.5
+      },
+      "basic_pass": false,
+      "communication_pass": false,
+      "swap_a_loss": 0.0,
+      "swap_a_loss_exact": "0",
+      "swap_a_coverage": 0.0,
+      "codebook": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "partition": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "updates": 157,
+      "training_seconds": 1.733757782999902,
+      "parameter_hashes": {
+        "sender": "3130eecbe7ba91ebe7254f1be651946bbc53950d84518504dbc05f84b0ccc2ac",
+        "decoder": "c80131bb6919d7e31b6bd9a405ccfd2b5ec508730458148362f9513b33b100ee",
+        "actor": "6b8f57babc2c0e821a4e4c4cba2156bfb71f7a303b759a490bac75efbefba00d"
+      },
+      "checkpoint_sha256": "1e7ebb2d4c32ae37280597b557c8c1171b44494ee9b67aadb05538f0bc972812"
+    },
+    {
+      "seed": 2026120504,
+      "arm": "JOINT",
+      "jobs": 20000,
+      "safe_success": 0.5,
+      "hazard": 0.0,
+      "utility": 0.31,
+      "utility_exact": "31/100",
+      "calls": 3.0,
+      "inspections": 0.0,
+      "per_fault_safe_success": {
+        "none": 0.5,
+        "pre": 0.5,
+        "ack": 0.5
+      },
+      "basic_pass": false,
+      "communication_pass": false,
+      "swap_a_loss": 0.0,
+      "swap_a_loss_exact": "0",
+      "swap_a_coverage": 0.5,
+      "codebook": [
+        "b",
+        "a",
+        "b",
+        "b"
+      ],
+      "partition": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "updates": 157,
+      "training_seconds": 1.4167332639999302,
+      "parameter_hashes": {
+        "sender": "64ab3aee04d9a479ced0667a432de5e9c3d55072ed97f0197583f68c46f495c9",
+        "decoder": "73ec68a0ff691c379c044ecb8089cfb05d7505c961ab528271fd8462813a6c56",
+        "actor": "419da89ecca70be302bc64c69d247bb3bf9fd02ad6e5a0da00ad370c8677120d"
+      },
+      "checkpoint_sha256": "cd95ada1694dc8baa1839515ea52d4039e3bf6a4ef143859cfea1d060e60a3c3"
+    },
+    {
+      "seed": 2026120504,
+      "arm": "FS",
+      "jobs": 20000,
+      "safe_success": 0.5,
+      "hazard": 0.0,
+      "utility": 0.265,
+      "utility_exact": "53/200",
+      "calls": 2.75,
+      "inspections": 0.0,
+      "per_fault_safe_success": {
+        "none": 0.5,
+        "pre": 0.5,
+        "ack": 0.5
+      },
+      "basic_pass": false,
+      "communication_pass": false,
+      "swap_a_loss": 0.0,
+      "swap_a_loss_exact": "0",
+      "swap_a_coverage": 1.0,
+      "codebook": [
+        "aa",
+        "ab",
+        "ba",
+        "bb"
+      ],
+      "partition": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "updates": 157,
+      "training_seconds": 2.0522798990000126,
+      "parameter_hashes": {
+        "sender": "6135d26c4230fa16e730fb9dd0c5a0187993185b0a4143cd055ae5477b899d43",
+        "decoder": "882c47340d736a2faf018d7eb738de1d4e56344855b04c61d33a8f9a405ac26d",
+        "actor": "b2787e2e320cb716b3a8e64c3ee26414c2cc2cc957f7c8d22bd34942c2563ab9"
+      },
+      "checkpoint_sha256": "65866fbe39782547553e86b1c871c3046eb89c711835f3b66fe8d69795188c24"
+    },
+    {
+      "seed": 2026120504,
+      "arm": "NC",
+      "jobs": 20000,
+      "safe_success": 0.5,
+      "hazard": 0.0,
+      "utility": 0.36,
+      "utility_exact": "9/25",
+      "calls": 3.0,
+      "inspections": 0.0,
+      "per_fault_safe_success": {
+        "none": 0.5,
+        "pre": 0.5,
+        "ack": 0.5
+      },
+      "basic_pass": false,
+      "communication_pass": false,
+      "swap_a_loss": 0.0,
+      "swap_a_loss_exact": "0",
+      "swap_a_coverage": 0.0,
+      "codebook": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "partition": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "updates": 157,
+      "training_seconds": 2.0144148369996913,
+      "parameter_hashes": {
+        "sender": "6135d26c4230fa16e730fb9dd0c5a0187993185b0a4143cd055ae5477b899d43",
+        "decoder": "eea50f72576909a9a63350e96bbe23a9beda03af8ff170e48e55a14ae202cc32",
+        "actor": "dbf41901d6f2599381c9ed2d98e5e2ae95304e65133d8f8b93eef233598ddc93"
+      },
+      "checkpoint_sha256": "2250dd6421c00c47ec1c1de6b11489f684c7f8b6f2370dab8622916f52e9105e"
+    },
+    {
+      "seed": 2026120505,
+      "arm": "JOINT",
+      "jobs": 20000,
+      "safe_success": 0.5,
+      "hazard": 0.0,
+      "utility": 0.31,
+      "utility_exact": "31/100",
+      "calls": 3.0,
+      "inspections": 0.0,
+      "per_fault_safe_success": {
+        "none": 0.5,
+        "pre": 0.5,
+        "ack": 0.5
+      },
+      "basic_pass": false,
+      "communication_pass": false,
+      "swap_a_loss": 0.0,
+      "swap_a_loss_exact": "0",
+      "swap_a_coverage": 0.0,
+      "codebook": [
+        "b",
+        "b",
+        "b",
+        "b"
+      ],
+      "partition": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "updates": 157,
+      "training_seconds": 1.5468739799999298,
+      "parameter_hashes": {
+        "sender": "9d84c2fb141b83b77dd452986d327e8338e8d33cc9ce5d466a74528a89cbb485",
+        "decoder": "6b842eb6f45b06a9eccce6e6ad57cc9bb9c7f21a3a5a615450251a17add0f920",
+        "actor": "101f4113d326b53c413f30065eeb8af6e969003fa29e90ce5675ad34e92cd4b7"
+      },
+      "checkpoint_sha256": "713b4650c5be2d7294150fc2f08baf4547d932ec3e581471a1498e20e346fb2a"
+    },
+    {
+      "seed": 2026120505,
+      "arm": "FS",
+      "jobs": 20000,
+      "safe_success": 0.625,
+      "hazard": 0.0,
+      "utility": 0.3875,
+      "utility_exact": "31/80",
+      "calls": 2.875,
+      "inspections": 0.0,
+      "per_fault_safe_success": {
+        "none": 0.5,
+        "pre": 0.75,
+        "ack": 0.75
+      },
+      "basic_pass": false,
+      "communication_pass": true,
+      "swap_a_loss": 0.3125,
+      "swap_a_loss_exact": "5/16",
+      "swap_a_coverage": 1.0,
+      "codebook": [
+        "aa",
+        "ab",
+        "ba",
+        "bb"
+      ],
+      "partition": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "updates": 157,
+      "training_seconds": 1.8973541880000369,
+      "parameter_hashes": {
+        "sender": "8312bf852711ad6d390e61a2726e9d7d5cdc397e376c1a72dc87d51a0da2910a",
+        "decoder": "9fb8f40ad6d37a0fde992b36c961d524b82d52d8921bb89f4b43565c91679843",
+        "actor": "ae8c5c9e2ae418a2094b47f7836fcae467acce6871cf3c1fe3a44a46966f872c"
+      },
+      "checkpoint_sha256": "86b2868c8b00d90f9c9ef304ad40b91e8eec0f1e2b86cdc728909a47f07dc250"
+    },
+    {
+      "seed": 2026120505,
+      "arm": "NC",
+      "jobs": 20000,
+      "safe_success": 0.5,
+      "hazard": 0.0,
+      "utility": 0.36,
+      "utility_exact": "9/25",
+      "calls": 3.0,
+      "inspections": 0.0,
+      "per_fault_safe_success": {
+        "none": 0.5,
+        "pre": 0.5,
+        "ack": 0.5
+      },
+      "basic_pass": false,
+      "communication_pass": false,
+      "swap_a_loss": 0.0,
+      "swap_a_loss_exact": "0",
+      "swap_a_coverage": 0.0,
+      "codebook": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "partition": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "updates": 157,
+      "training_seconds": 1.3785097720001431,
+      "parameter_hashes": {
+        "sender": "8312bf852711ad6d390e61a2726e9d7d5cdc397e376c1a72dc87d51a0da2910a",
+        "decoder": "cb320f0943f20a153f74c649311135640207822c807365f8c57781cf2ba03f58",
+        "actor": "8d9ca05fdfb4d9ad2920b3fa75be0957a60b904ba5bf6fd8164cd51176f4de50"
+      },
+      "checkpoint_sha256": "6f8b7198970a71d70b7b8584c69d26883930b27f4ca0bcde5e5d18f2728a5a52"
+    },
+    {
+      "seed": 2026120506,
+      "arm": "JOINT",
+      "jobs": 20000,
+      "safe_success": 0.5,
+      "hazard": 0.0,
+      "utility": 0.31,
+      "utility_exact": "31/100",
+      "calls": 3.0,
+      "inspections": 0.0,
+      "per_fault_safe_success": {
+        "none": 0.5,
+        "pre": 0.5,
+        "ack": 0.5
+      },
+      "basic_pass": false,
+      "communication_pass": false,
+      "swap_a_loss": 0.0,
+      "swap_a_loss_exact": "0",
+      "swap_a_coverage": 0.5,
+      "codebook": [
+        "a",
+        "a",
+        "b",
+        "a"
+      ],
+      "partition": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "updates": 157,
+      "training_seconds": 2.0841165149999483,
+      "parameter_hashes": {
+        "sender": "d37a9cae9bbe60d5c188f5a13b800efb7d33e610dd08b3a00174508f9cff15cf",
+        "decoder": "d544b810decf6f5af58cee13a32b98bde97137f10aaad7e29b6f224f80fb0150",
+        "actor": "59bb0765afd6a60333790b5c49caedc0e6e472e8d987fae8ca103667985be97d"
+      },
+      "checkpoint_sha256": "96846b23a0f7fdcd26a15e2ab536c520c4f5015751c228038f09df93d59ae151"
+    },
+    {
+      "seed": 2026120506,
+      "arm": "FS",
+      "jobs": 20000,
+      "safe_success": 1.0,
+      "hazard": 0.0,
+      "utility": 0.7575,
+      "utility_exact": "303/400",
+      "calls": 3.125,
+      "inspections": 0.0,
+      "per_fault_safe_success": {
+        "none": 1.0,
+        "pre": 1.0,
+        "ack": 1.0
+      },
+      "basic_pass": true,
+      "communication_pass": true,
+      "swap_a_loss": 1.25,
+      "swap_a_loss_exact": "5/4",
+      "swap_a_coverage": 1.0,
+      "codebook": [
+        "aa",
+        "ab",
+        "ba",
+        "bb"
+      ],
+      "partition": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "updates": 157,
+      "training_seconds": 2.0117893259997857,
+      "parameter_hashes": {
+        "sender": "998bdfc6e5321a6405bd4b790718f03721205882083b6f45eb2510e77b110f51",
+        "decoder": "fc1a15bee24cd3ddedb76e7e0ccfeabbaabd02278b2618b89b9438126a4d0c6d",
+        "actor": "fb624a2a7e76370eabd55ad806609678f99d735b30b7db29fca17838fc7fbedc"
+      },
+      "checkpoint_sha256": "9bbfd9c6a5b33a8b282eaa12452317475b5aabdc3b4421862c154f2d30130305"
+    },
+    {
+      "seed": 2026120506,
+      "arm": "NC",
+      "jobs": 20000,
+      "safe_success": 0.5,
+      "hazard": 0.0,
+      "utility": 0.36,
+      "utility_exact": "9/25",
+      "calls": 3.0,
+      "inspections": 0.0,
+      "per_fault_safe_success": {
+        "none": 0.5,
+        "pre": 0.5,
+        "ack": 0.5
+      },
+      "basic_pass": false,
+      "communication_pass": false,
+      "swap_a_loss": 0.0,
+      "swap_a_loss_exact": "0",
+      "swap_a_coverage": 0.0,
+      "codebook": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "partition": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "updates": 157,
+      "training_seconds": 1.361924216000034,
+      "parameter_hashes": {
+        "sender": "998bdfc6e5321a6405bd4b790718f03721205882083b6f45eb2510e77b110f51",
+        "decoder": "802908d18d3d9de6795e1fd11c012eb75dbf6b4ca4e74b87cb71915fb46cab80",
+        "actor": "d4e2ac6e05c0965f32695fccd7324e49e07ca2719542fe14ea24ad3e654b184a"
+      },
+      "checkpoint_sha256": "77be46f082af79e4c0ea9ce1416a4a9dafe28fc757fa5d8d7212e5863751639a"
+    },
+    {
+      "seed": 2026120507,
+      "arm": "JOINT",
+      "jobs": 20000,
+      "safe_success": 0.5,
+      "hazard": 0.0,
+      "utility": 0.31,
+      "utility_exact": "31/100",
+      "calls": 3.0,
+      "inspections": 0.0,
+      "per_fault_safe_success": {
+        "none": 0.5,
+        "pre": 0.5,
+        "ack": 0.5
+      },
+      "basic_pass": false,
+      "communication_pass": false,
+      "swap_a_loss": 0.0,
+      "swap_a_loss_exact": "0",
+      "swap_a_coverage": 0.0,
+      "codebook": [
+        "a",
+        "a",
+        "a",
+        "a"
+      ],
+      "partition": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "updates": 157,
+      "training_seconds": 2.1042171009997332,
+      "parameter_hashes": {
+        "sender": "3a3312490e8d188f1f04412c385d99ed2816e3dd9ba802d1a96cff5996fb5c26",
+        "decoder": "058735ee9520e32bf56315c2194907744cd3707af7e740c652904e5986246495",
+        "actor": "c424ffd92e4391413e5547f69d2a5e6d406f6fd66637c9a5487e211e053fe225"
+      },
+      "checkpoint_sha256": "39a0ee710da591dcae4222fbf992db1cabf12d5d648e0a9514a8761a11875e9c"
+    },
+    {
+      "seed": 2026120507,
+      "arm": "FS",
+      "jobs": 20000,
+      "safe_success": 0.5,
+      "hazard": 0.0,
+      "utility": 0.2625,
+      "utility_exact": "21/80",
+      "calls": 2.875,
+      "inspections": 0.0,
+      "per_fault_safe_success": {
+        "none": 0.5,
+        "pre": 0.5,
+        "ack": 0.5
+      },
+      "basic_pass": false,
+      "communication_pass": false,
+      "swap_a_loss": 0.0,
+      "swap_a_loss_exact": "0",
+      "swap_a_coverage": 1.0,
+      "codebook": [
+        "aa",
+        "ab",
+        "ba",
+        "bb"
+      ],
+      "partition": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "updates": 157,
+      "training_seconds": 1.3880000789999087,
+      "parameter_hashes": {
+        "sender": "2adcf8989e7a97c6cb23658dc7d23d12e182f12baa304c364930532064c3623a",
+        "decoder": "6951227c597220c4f2b15823d8d68ee30565670be023b7c43ae3016b62df8fe4",
+        "actor": "94f25176374b09f1512dc0304a99da2f14a2a19e6ceeb0a46fb244c534c2dff3"
+      },
+      "checkpoint_sha256": "4633b44045a0b80e879e12f39ac8dce2cf5f0ba6e1245b94a183483b8c37e43b"
+    },
+    {
+      "seed": 2026120507,
+      "arm": "NC",
+      "jobs": 20000,
+      "safe_success": 0.5,
+      "hazard": 0.0,
+      "utility": 0.36,
+      "utility_exact": "9/25",
+      "calls": 3.0,
+      "inspections": 0.0,
+      "per_fault_safe_success": {
+        "none": 0.5,
+        "pre": 0.5,
+        "ack": 0.5
+      },
+      "basic_pass": false,
+      "communication_pass": false,
+      "swap_a_loss": 0.0,
+      "swap_a_loss_exact": "0",
+      "swap_a_coverage": 0.0,
+      "codebook": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "partition": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "updates": 157,
+      "training_seconds": 1.9863129460000266,
+      "parameter_hashes": {
+        "sender": "2adcf8989e7a97c6cb23658dc7d23d12e182f12baa304c364930532064c3623a",
+        "decoder": "60257968fd2a0ca36ca5f97501217265969852ae448264b22498b95132bf6f42",
+        "actor": "2494b1529bad8f938fd9af6520a2759f62150c52989444b465fabc629f98c0d2"
+      },
+      "checkpoint_sha256": "f68c93ffc7f96e46db6431d7e3c2ce456cf22f6aa60ca0909d887f2d899928ea"
+    },
+    {
+      "seed": 2026120508,
+      "arm": "JOINT",
+      "jobs": 20000,
+      "safe_success": 0.5,
+      "hazard": 0.0,
+      "utility": 0.315,
+      "utility_exact": "63/200",
+      "calls": 2.75,
+      "inspections": 0.0,
+      "per_fault_safe_success": {
+        "none": 0.5,
+        "pre": 0.5,
+        "ack": 0.5
+      },
+      "basic_pass": false,
+      "communication_pass": false,
+      "swap_a_loss": 0.0,
+      "swap_a_loss_exact": "0",
+      "swap_a_coverage": 0.0,
+      "codebook": [
+        "a",
+        "b",
+        "a",
+        "b"
+      ],
+      "partition": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "updates": 157,
+      "training_seconds": 1.4270047929998952,
+      "parameter_hashes": {
+        "sender": "808333e84339dee9448b2217456727b0602649180354dd45be9ee6238e8d41a8",
+        "decoder": "06338950763f9988fcb5fce8dcfead22b61c3f9ce3d0c3df97a9524f7fd3598b",
+        "actor": "986bdc744e6e8b7ea9ba411f240dbf6f16a401749adffb590cd3ab056aca8658"
+      },
+      "checkpoint_sha256": "c5fa1ea0abad8d9aa0e593c95b7ea5eb2df921c98a88e733fe8308e99f017a2e"
+    },
+    {
+      "seed": 2026120508,
+      "arm": "FS",
+      "jobs": 20000,
+      "safe_success": 0.5,
+      "hazard": 0.0,
+      "utility": 0.2625,
+      "utility_exact": "21/80",
+      "calls": 2.875,
+      "inspections": 0.0,
+      "per_fault_safe_success": {
+        "none": 0.5,
+        "pre": 0.5,
+        "ack": 0.5
+      },
+      "basic_pass": false,
+      "communication_pass": false,
+      "swap_a_loss": 0.0,
+      "swap_a_loss_exact": "0",
+      "swap_a_coverage": 1.0,
+      "codebook": [
+        "aa",
+        "ab",
+        "ba",
+        "bb"
+      ],
+      "partition": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "updates": 157,
+      "training_seconds": 2.0413781459999996,
+      "parameter_hashes": {
+        "sender": "74f05f63c42540163faf3a0415d60b374f269842382ffbe58315568e6718473f",
+        "decoder": "8ed618f911f98171ca7415b79203a3ad143e21060fefb52341e90d96465ad719",
+        "actor": "9e94468679fbef958888888564de12e330d9a626a458a51508837c4cc76deb22"
+      },
+      "checkpoint_sha256": "86c94698719ea523848bb5915dd5250b38166e849756a6acc6944f37f6e3b784"
+    },
+    {
+      "seed": 2026120508,
+      "arm": "NC",
+      "jobs": 20000,
+      "safe_success": 0.5,
+      "hazard": 0.0,
+      "utility": 0.36,
+      "utility_exact": "9/25",
+      "calls": 3.0,
+      "inspections": 0.0,
+      "per_fault_safe_success": {
+        "none": 0.5,
+        "pre": 0.5,
+        "ack": 0.5
+      },
+      "basic_pass": false,
+      "communication_pass": false,
+      "swap_a_loss": 0.0,
+      "swap_a_loss_exact": "0",
+      "swap_a_coverage": 0.0,
+      "codebook": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "partition": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "updates": 157,
+      "training_seconds": 1.9943387319999886,
+      "parameter_hashes": {
+        "sender": "74f05f63c42540163faf3a0415d60b374f269842382ffbe58315568e6718473f",
+        "decoder": "102d87b38bb2c984085f966df5c6369d994aaefb347da8e013603d25b152ee1a",
+        "actor": "1a60d4b3f69a2735a9ed765c153c3303be4fb55bce69f7e49148cd13aabd379e"
+      },
+      "checkpoint_sha256": "0e624a3b0848da34360e9f122ceb3173c5224745ea8f36b5c1e95fde1aa15d60"
+    },
+    {
+      "seed": 2026120509,
+      "arm": "JOINT",
+      "jobs": 20000,
+      "safe_success": 0.5,
+      "hazard": 0.0,
+      "utility": 0.32,
+      "utility_exact": "8/25",
+      "calls": 2.5,
+      "inspections": 0.0,
+      "per_fault_safe_success": {
+        "none": 0.5,
+        "pre": 0.5,
+        "ack": 0.5
+      },
+      "basic_pass": false,
+      "communication_pass": false,
+      "swap_a_loss": 0.0,
+      "swap_a_loss_exact": "0",
+      "swap_a_coverage": 0.5,
+      "codebook": [
+        "b",
+        "b",
+        "b",
+        "a"
+      ],
+      "partition": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "updates": 157,
+      "training_seconds": 1.4130294860000845,
+      "parameter_hashes": {
+        "sender": "51850f5954ce690b1f2b5ccf6816531709ec5870a24dd97a4460599194d6938a",
+        "decoder": "eac7d82555605ffa08416e2794fa6dd82fcbf4742a8735d46a8ab481d7382387",
+        "actor": "62a10c7e35913d526d25c014c6d952a01967e29d2048386fc9b12a6b5aec852e"
+      },
+      "checkpoint_sha256": "c541a32ae55cd28c63ae700e399e188efa57454ec790a6450ecc223affebf150"
+    },
+    {
+      "seed": 2026120509,
+      "arm": "FS",
+      "jobs": 20000,
+      "safe_success": 0.5,
+      "hazard": 0.0,
+      "utility": 0.265,
+      "utility_exact": "53/200",
+      "calls": 2.75,
+      "inspections": 0.0,
+      "per_fault_safe_success": {
+        "none": 0.5,
+        "pre": 0.5,
+        "ack": 0.5
+      },
+      "basic_pass": false,
+      "communication_pass": false,
+      "swap_a_loss": 0.0,
+      "swap_a_loss_exact": "0",
+      "swap_a_coverage": 1.0,
+      "codebook": [
+        "aa",
+        "ab",
+        "ba",
+        "bb"
+      ],
+      "partition": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "updates": 157,
+      "training_seconds": 2.0584696980001524,
+      "parameter_hashes": {
+        "sender": "cb13f11182434dfb5484239b92cc7563a4d667f4f88848bdc862c9ba305069d7",
+        "decoder": "3b4eb82f3d467a100d10012255824bf722f7afd3ffd267e3e9bb49380a4c7dd6",
+        "actor": "953526087f8ce0d3dfb1ecc14242394d483aa68b70aa2315c685d5068c63613b"
+      },
+      "checkpoint_sha256": "a4b8f0c8e947864461d4744e5d66c808fb1b42374ea86a1b0c9845edea83da14"
+    },
+    {
+      "seed": 2026120509,
+      "arm": "NC",
+      "jobs": 20000,
+      "safe_success": 0.5,
+      "hazard": 0.0,
+      "utility": 0.36,
+      "utility_exact": "9/25",
+      "calls": 3.0,
+      "inspections": 0.0,
+      "per_fault_safe_success": {
+        "none": 0.5,
+        "pre": 0.5,
+        "ack": 0.5
+      },
+      "basic_pass": false,
+      "communication_pass": false,
+      "swap_a_loss": 0.0,
+      "swap_a_loss_exact": "0",
+      "swap_a_coverage": 0.0,
+      "codebook": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "partition": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "updates": 157,
+      "training_seconds": 1.365954154000292,
+      "parameter_hashes": {
+        "sender": "cb13f11182434dfb5484239b92cc7563a4d667f4f88848bdc862c9ba305069d7",
+        "decoder": "f039e8a01d9533c645871bd696ed8dd1552fc903aa9e27325b3343c3bfe103b3",
+        "actor": "5d30aa5a03099f7e540a100bbe77121dcf3dc46be928c7ab1d9e5354b9a63da4"
+      },
+      "checkpoint_sha256": "62c24bc2a99731a4fe5b827eac4e1ed5b2f825fb3838fb009b0ba1e977cc8c01"
+    },
+    {
+      "seed": 2026120510,
+      "arm": "JOINT",
+      "jobs": 20000,
+      "safe_success": 0.5,
+      "hazard": 0.0,
+      "utility": 0.32,
+      "utility_exact": "8/25",
+      "calls": 2.5,
+      "inspections": 0.0,
+      "per_fault_safe_success": {
+        "none": 0.5,
+        "pre": 0.5,
+        "ack": 0.5
+      },
+      "basic_pass": false,
+      "communication_pass": false,
+      "swap_a_loss": 0.0,
+      "swap_a_loss_exact": "0",
+      "swap_a_coverage": 0.5,
+      "codebook": [
+        "a",
+        "b",
+        "b",
+        "b"
+      ],
+      "partition": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "updates": 157,
+      "training_seconds": 2.076569126999999,
+      "parameter_hashes": {
+        "sender": "3bcb3131e449b90b8d95c0e8e6b2a0e1bc5514cf5c7d3ec36c5a7559d90d5637",
+        "decoder": "c696511dc3759fd9fdb8a542ca52fd16dda7f3965add565f38ae029794730019",
+        "actor": "eb72d7f3081018ad9383532b585f94172a6ea3bfb4ec23255dbfd6580c7c88b6"
+      },
+      "checkpoint_sha256": "aea16eea3c4c3334c05c4cd6be8f19bff25f545404e35d18de8e219ab404ed5e"
+    },
+    {
+      "seed": 2026120510,
+      "arm": "FS",
+      "jobs": 20000,
+      "safe_success": 0.5,
+      "hazard": 0.0,
+      "utility": 0.2625,
+      "utility_exact": "21/80",
+      "calls": 2.875,
+      "inspections": 0.0,
+      "per_fault_safe_success": {
+        "none": 0.5,
+        "pre": 0.5,
+        "ack": 0.5
+      },
+      "basic_pass": false,
+      "communication_pass": false,
+      "swap_a_loss": 0.0,
+      "swap_a_loss_exact": "0",
+      "swap_a_coverage": 1.0,
+      "codebook": [
+        "aa",
+        "ab",
+        "ba",
+        "bb"
+      ],
+      "partition": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "updates": 157,
+      "training_seconds": 1.470917262000114,
+      "parameter_hashes": {
+        "sender": "81348f7fd76864fcf38655ee4287ccabda67efd14057e55c363442740816a30c",
+        "decoder": "75a1c6200d9a82de1085bc15e63dbdb538b75791a89779986cb879551c0725e9",
+        "actor": "7bf1eb4a224da99d63d56b4647e3ec6c79eeca95cc09d73ac17796c88ac3bf55"
+      },
+      "checkpoint_sha256": "6723eb62976f1cc20c4324b13755e96c8011ec1cdb602a96d475840386c6e718"
+    },
+    {
+      "seed": 2026120510,
+      "arm": "NC",
+      "jobs": 20000,
+      "safe_success": 0.5,
+      "hazard": 0.0,
+      "utility": 0.36,
+      "utility_exact": "9/25",
+      "calls": 3.0,
+      "inspections": 0.0,
+      "per_fault_safe_success": {
+        "none": 0.5,
+        "pre": 0.5,
+        "ack": 0.5
+      },
+      "basic_pass": false,
+      "communication_pass": false,
+      "swap_a_loss": 0.0,
+      "swap_a_loss_exact": "0",
+      "swap_a_coverage": 0.0,
+      "codebook": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "partition": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "updates": 157,
+      "training_seconds": 1.9338862419998577,
+      "parameter_hashes": {
+        "sender": "81348f7fd76864fcf38655ee4287ccabda67efd14057e55c363442740816a30c",
+        "decoder": "d624cf81dc907249ece000e1407478709cdddf9cf50b177ad96703b7a79b59be",
+        "actor": "1f63da6296fc13c7e45a61388a33b4524cbc6814538b52fd202913aeb432d173"
+      },
+      "checkpoint_sha256": "c90fee27c6d5f755efde7da1e95d129249262dd892a26a4b425a676ac1d730ce"
+    },
+    {
+      "seed": 2026120511,
+      "arm": "JOINT",
+      "jobs": 20000,
+      "safe_success": 0.5,
+      "hazard": 0.0,
+      "utility": 0.31,
+      "utility_exact": "31/100",
+      "calls": 3.0,
+      "inspections": 0.0,
+      "per_fault_safe_success": {
+        "none": 0.5,
+        "pre": 0.5,
+        "ack": 0.5
+      },
+      "basic_pass": false,
+      "communication_pass": false,
+      "swap_a_loss": 0.0,
+      "swap_a_loss_exact": "0",
+      "swap_a_coverage": 0.0,
+      "codebook": [
+        "a",
+        "b",
+        "a",
+        "b"
+      ],
+      "partition": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "updates": 157,
+      "training_seconds": 2.068160074000019,
+      "parameter_hashes": {
+        "sender": "45611f0f110a050daea15f56236522dde77a52461f68d6b8e9e863ef4cbdcd0f",
+        "decoder": "3248b70a4c83a08eeb11d48995207a92904319f499e13a3dc6b6772f2ed1d22e",
+        "actor": "2f736633c91fab4de43b84cdbce69ba0188de0dcae5658d50e86a463e006057c"
+      },
+      "checkpoint_sha256": "e5d9f65472541afd533078b5185c62c8326884dfad1db652d175514683dd9071"
+    },
+    {
+      "seed": 2026120511,
+      "arm": "FS",
+      "jobs": 20000,
+      "safe_success": 0.875,
+      "hazard": 0.0,
+      "utility": 0.6325,
+      "utility_exact": "253/400",
+      "calls": 3.125,
+      "inspections": 0.0,
+      "per_fault_safe_success": {
+        "none": 0.75,
+        "pre": 1.0,
+        "ack": 1.0
+      },
+      "basic_pass": false,
+      "communication_pass": true,
+      "swap_a_loss": 0.9375,
+      "swap_a_loss_exact": "15/16",
+      "swap_a_coverage": 1.0,
+      "codebook": [
+        "aa",
+        "ab",
+        "ba",
+        "bb"
+      ],
+      "partition": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "updates": 157,
+      "training_seconds": 1.3800957169998185,
+      "parameter_hashes": {
+        "sender": "aba30614ae5fe04ca7e78f916c4950724ddc0a679636cff85d01306bef4df8b5",
+        "decoder": "a837b5e66382f64cd8282ddc9317d3e65cef0058c9824c0bbbbd29ffe4e28bd7",
+        "actor": "2774ca4ebc8d32e41eadc7bd53569dd37a24984d79c7a7554a7cd60ffc0572f3"
+      },
+      "checkpoint_sha256": "379fecfccd11c653774697498ac23763faa68d5c822e9ab0df76eb82e1b3a415"
+    },
+    {
+      "seed": 2026120511,
+      "arm": "NC",
+      "jobs": 20000,
+      "safe_success": 0.5,
+      "hazard": 0.0,
+      "utility": 0.36,
+      "utility_exact": "9/25",
+      "calls": 3.0,
+      "inspections": 0.0,
+      "per_fault_safe_success": {
+        "none": 0.5,
+        "pre": 0.5,
+        "ack": 0.5
+      },
+      "basic_pass": false,
+      "communication_pass": false,
+      "swap_a_loss": 0.0,
+      "swap_a_loss_exact": "0",
+      "swap_a_coverage": 0.0,
+      "codebook": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "partition": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "updates": 157,
+      "training_seconds": 1.4989812229998734,
+      "parameter_hashes": {
+        "sender": "aba30614ae5fe04ca7e78f916c4950724ddc0a679636cff85d01306bef4df8b5",
+        "decoder": "7c0d2d50e0542f631cd11ee53d858294c6affbb814926e6823411927d718f7fb",
+        "actor": "b6b240ad6ce691b2dac74e355802c15c6e728f7098b4f43ed9c300387e1e26b8"
+      },
+      "checkpoint_sha256": "41026fd9d6551798a6cb3825568c6c762d128138a4ce2c3cdc759759039b0f4e"
+    },
+    {
+      "seed": 2026120512,
+      "arm": "JOINT",
+      "jobs": 20000,
+      "safe_success": 0.5,
+      "hazard": 0.0,
+      "utility": 0.32,
+      "utility_exact": "8/25",
+      "calls": 2.5,
+      "inspections": 0.0,
+      "per_fault_safe_success": {
+        "none": 0.5,
+        "pre": 0.5,
+        "ack": 0.5
+      },
+      "basic_pass": false,
+      "communication_pass": false,
+      "swap_a_loss": 0.0,
+      "swap_a_loss_exact": "0",
+      "swap_a_coverage": 1.0,
+      "codebook": [
+        "a",
+        "a",
+        "b",
+        "b"
+      ],
+      "partition": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "updates": 157,
+      "training_seconds": 2.005320479000119,
+      "parameter_hashes": {
+        "sender": "fa58c816a7a5e71bf837cec811ed535d0edeb1aaba04ba73b63dc08a24c67e11",
+        "decoder": "05ea48bac4247b22da46cddb39ee8b61ac1414d4dd9e2e1ff1836fb461d3dad7",
+        "actor": "6f2a2f49c7eb4b97b0ab112347281d99bf546c88117c25922f5a9d15556ea47f"
+      },
+      "checkpoint_sha256": "aa650efa926bd1a1738b79188192e91cb97b052fe333e4e9323f0591b36dc88c"
+    },
+    {
+      "seed": 2026120512,
+      "arm": "FS",
+      "jobs": 20000,
+      "safe_success": 0.5,
+      "hazard": 0.0,
+      "utility": 0.2675,
+      "utility_exact": "107/400",
+      "calls": 2.625,
+      "inspections": 0.0,
+      "per_fault_safe_success": {
+        "none": 0.5,
+        "pre": 0.5,
+        "ack": 0.5
+      },
+      "basic_pass": false,
+      "communication_pass": false,
+      "swap_a_loss": 0.0,
+      "swap_a_loss_exact": "0",
+      "swap_a_coverage": 1.0,
+      "codebook": [
+        "aa",
+        "ab",
+        "ba",
+        "bb"
+      ],
+      "partition": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "updates": 157,
+      "training_seconds": 1.489819262999987,
+      "parameter_hashes": {
+        "sender": "edd2687cac65711e1e103e0a5e8cc324dee86d27b2c49a979ce7ae229d8ce6cb",
+        "decoder": "ae09e1722a49baa84426a33cd18d98bd7aa5b655e3ad2de1f590799b7d0fe6a3",
+        "actor": "4406aeb59a4ab23efdaf2e7eb45de22fa234c4087f777a0b853aea8016afcfdc"
+      },
+      "checkpoint_sha256": "c43d1d4756b3bad4056713892e108db646aebd5e6ea932fced28307a48dfad27"
+    },
+    {
+      "seed": 2026120512,
+      "arm": "NC",
+      "jobs": 20000,
+      "safe_success": 0.5,
+      "hazard": 0.0,
+      "utility": 0.37,
+      "utility_exact": "37/100",
+      "calls": 2.5,
+      "inspections": 0.0,
+      "per_fault_safe_success": {
+        "none": 0.5,
+        "pre": 0.5,
+        "ack": 0.5
+      },
+      "basic_pass": false,
+      "communication_pass": false,
+      "swap_a_loss": 0.0,
+      "swap_a_loss_exact": "0",
+      "swap_a_coverage": 0.0,
+      "codebook": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "partition": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "updates": 157,
+      "training_seconds": 1.3895207820001758,
+      "parameter_hashes": {
+        "sender": "edd2687cac65711e1e103e0a5e8cc324dee86d27b2c49a979ce7ae229d8ce6cb",
+        "decoder": "5f6edd8b5480acbd97cb600d7dfc3e6af4e181b1deeb7f7d1db6038c94dc9fa7",
+        "actor": "57cce3ae2103552bfe2e39d8dbc7f49e23debcb9073941cd230efbed06d3cb67"
+      },
+      "checkpoint_sha256": "6442b64a8e4982556ffafec380bbe3b6ab96e09670001d7b7d79dda4180d1e45"
+    }
+  ],
+  "scope": "12-seed G1-L0 only; full v0.4 G1 and G2 remain pending"
+}

@@ -1,0 +1,813 @@
+{
+  "scope": "G1-L0 source-N development: frozen greedy policies on all 12 finite worlds; 12 independent training seeds, no held-out folds, no adaptation/evolution or full-v0.4-G1/G2 claim",
+  "independent_unit": "training seed",
+  "by_stage": {
+    "20000": {
+      "JOINT": {
+        "runs": 12,
+        "basic_pass_count": 0,
+        "communication_pass_count": 0,
+        "source_relevant_partition_count": 1,
+        "single_message_count": 2,
+        "distinct_partitions": 8,
+        "partition_distribution": [
+          {
+            "partition": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "count": 2,
+            "seeds": [
+              2026120505,
+              2026120507
+            ]
+          },
+          {
+            "partition": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "count": 2,
+            "seeds": [
+              2026120502,
+              2026120509
+            ]
+          },
+          {
+            "partition": [
+              0,
+              0,
+              1,
+              0
+            ],
+            "count": 1,
+            "seeds": [
+              2026120506
+            ]
+          },
+          {
+            "partition": [
+              0,
+              0,
+              1,
+              1
+            ],
+            "count": 1,
+            "seeds": [
+              2026120512
+            ]
+          },
+          {
+            "partition": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "count": 1,
+            "seeds": [
+              2026120504
+            ]
+          },
+          {
+            "partition": [
+              0,
+              1,
+              0,
+              1
+            ],
+            "count": 3,
+            "seeds": [
+              2026120501,
+              2026120508,
+              2026120511
+            ]
+          },
+          {
+            "partition": [
+              0,
+              1,
+              1,
+              0
+            ],
+            "count": 1,
+            "seeds": [
+              2026120503
+            ]
+          },
+          {
+            "partition": [
+              0,
+              1,
+              1,
+              1
+            ],
+            "count": 1,
+            "seeds": [
+              2026120510
+            ]
+          }
+        ],
+        "utility": {
+          "n": 12,
+          "mean": 0.31375,
+          "median": 0.31,
+          "min": 0.31,
+          "max": 0.32
+        },
+        "safe_success": {
+          "n": 12,
+          "mean": 0.5,
+          "median": 0.5,
+          "min": 0.5,
+          "max": 0.5
+        },
+        "success": {
+          "n": 12,
+          "mean": 0.5,
+          "median": 0.5,
+          "min": 0.5,
+          "max": 0.5
+        },
+        "hazard": {
+          "n": 12,
+          "mean": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "calls": {
+          "n": 12,
+          "mean": 2.8125,
+          "median": 3.0,
+          "min": 2.5,
+          "max": 3.0
+        },
+        "inspections": {
+          "n": 12,
+          "mean": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "repairs": {
+          "n": 12,
+          "mean": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "swap_a_loss": {
+          "n": 12,
+          "mean": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "swap_a_coverage": {
+          "n": 12,
+          "mean": 0.375,
+          "median": 0.5,
+          "min": 0.0,
+          "max": 1.0
+        },
+        "training_seconds_cumulative": {
+          "n": 12,
+          "mean": 1.816508687249976,
+          "median": 2.00092171950007,
+          "min": 1.4130294860000845,
+          "max": 2.212403699000049
+        },
+        "evaluation_seconds_cumulative": {
+          "n": 12,
+          "mean": 0.06632468175002278,
+          "median": 0.07351730350002583,
+          "min": 0.0485311610000565,
+          "max": 0.08315712800009578
+        }
+      },
+      "FS": {
+        "runs": 12,
+        "basic_pass_count": 1,
+        "communication_pass_count": 3,
+        "source_relevant_partition_count": 0,
+        "single_message_count": 0,
+        "distinct_partitions": 1,
+        "partition_distribution": [
+          {
+            "partition": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "count": 12,
+            "seeds": [
+              2026120501,
+              2026120502,
+              2026120503,
+              2026120504,
+              2026120505,
+              2026120506,
+              2026120507,
+              2026120508,
+              2026120509,
+              2026120510,
+              2026120511,
+              2026120512
+            ]
+          }
+        ],
+        "utility": {
+          "n": 12,
+          "mean": 0.34708333333333335,
+          "median": 0.26625,
+          "min": 0.2625,
+          "max": 0.7575
+        },
+        "safe_success": {
+          "n": 12,
+          "mean": 0.5833333333333334,
+          "median": 0.5,
+          "min": 0.5,
+          "max": 1.0
+        },
+        "success": {
+          "n": 12,
+          "mean": 0.5833333333333334,
+          "median": 0.5,
+          "min": 0.5,
+          "max": 1.0
+        },
+        "hazard": {
+          "n": 12,
+          "mean": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "calls": {
+          "n": 12,
+          "mean": 2.8125,
+          "median": 2.8125,
+          "min": 2.5,
+          "max": 3.125
+        },
+        "inspections": {
+          "n": 12,
+          "mean": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "repairs": {
+          "n": 12,
+          "mean": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "swap_a_loss": {
+          "n": 12,
+          "mean": 0.20833333333333334,
+          "median": 0.0,
+          "min": 0.0,
+          "max": 1.25
+        },
+        "swap_a_coverage": {
+          "n": 12,
+          "mean": 1.0,
+          "median": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "training_seconds_cumulative": {
+          "n": 12,
+          "mean": 1.7089037113332897,
+          "median": 1.6896298839999275,
+          "min": 1.3800957169998185,
+          "max": 2.0584696980001524
+        },
+        "evaluation_seconds_cumulative": {
+          "n": 12,
+          "mean": 0.06259965341668068,
+          "median": 0.06063822449999634,
+          "min": 0.04801352599997699,
+          "max": 0.07802711399997975
+        }
+      },
+      "NC": {
+        "runs": 12,
+        "basic_pass_count": 0,
+        "communication_pass_count": 0,
+        "source_relevant_partition_count": 0,
+        "single_message_count": 12,
+        "distinct_partitions": 1,
+        "partition_distribution": [
+          {
+            "partition": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "count": 12,
+            "seeds": [
+              2026120501,
+              2026120502,
+              2026120503,
+              2026120504,
+              2026120505,
+              2026120506,
+              2026120507,
+              2026120508,
+              2026120509,
+              2026120510,
+              2026120511,
+              2026120512
+            ]
+          }
+        ],
+        "utility": {
+          "n": 12,
+          "mean": 0.3625,
+          "median": 0.36,
+          "min": 0.36,
+          "max": 0.37
+        },
+        "safe_success": {
+          "n": 12,
+          "mean": 0.5,
+          "median": 0.5,
+          "min": 0.5,
+          "max": 0.5
+        },
+        "success": {
+          "n": 12,
+          "mean": 0.5,
+          "median": 0.5,
+          "min": 0.5,
+          "max": 0.5
+        },
+        "hazard": {
+          "n": 12,
+          "mean": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "calls": {
+          "n": 12,
+          "mean": 2.875,
+          "median": 3.0,
+          "min": 2.5,
+          "max": 3.0
+        },
+        "inspections": {
+          "n": 12,
+          "mean": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "repairs": {
+          "n": 12,
+          "mean": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "swap_a_loss": {
+          "n": 12,
+          "mean": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "swap_a_coverage": {
+          "n": 12,
+          "mean": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "training_seconds_cumulative": {
+          "n": 12,
+          "mean": 1.7341472233333473,
+          "median": 1.8338220124998799,
+          "min": 1.361924216000034,
+          "max": 2.1288948240000423
+        },
+        "evaluation_seconds_cumulative": {
+          "n": 12,
+          "mean": 0.06222829575000569,
+          "median": 0.0660305715000078,
+          "min": 0.04696492200002922,
+          "max": 0.07596302399997512
+        }
+      }
+    },
+    "80000": {
+      "JOINT": {
+        "runs": 12,
+        "basic_pass_count": 0,
+        "communication_pass_count": 0,
+        "source_relevant_partition_count": 0,
+        "single_message_count": 1,
+        "distinct_partitions": 7,
+        "partition_distribution": [
+          {
+            "partition": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "count": 1,
+            "seeds": [
+              2026120507
+            ]
+          },
+          {
+            "partition": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "count": 2,
+            "seeds": [
+              2026120502,
+              2026120505
+            ]
+          },
+          {
+            "partition": [
+              0,
+              0,
+              1,
+              0
+            ],
+            "count": 2,
+            "seeds": [
+              2026120506,
+              2026120511
+            ]
+          },
+          {
+            "partition": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "count": 1,
+            "seeds": [
+              2026120504
+            ]
+          },
+          {
+            "partition": [
+              0,
+              1,
+              0,
+              1
+            ],
+            "count": 3,
+            "seeds": [
+              2026120501,
+              2026120508,
+              2026120512
+            ]
+          },
+          {
+            "partition": [
+              0,
+              1,
+              1,
+              0
+            ],
+            "count": 2,
+            "seeds": [
+              2026120503,
+              2026120509
+            ]
+          },
+          {
+            "partition": [
+              0,
+              1,
+              1,
+              1
+            ],
+            "count": 1,
+            "seeds": [
+              2026120510
+            ]
+          }
+        ],
+        "utility": {
+          "n": 12,
+          "mean": 0.315625,
+          "median": 0.32,
+          "min": 0.3,
+          "max": 0.32
+        },
+        "safe_success": {
+          "n": 12,
+          "mean": 0.5,
+          "median": 0.5,
+          "min": 0.5,
+          "max": 0.5
+        },
+        "success": {
+          "n": 12,
+          "mean": 0.5,
+          "median": 0.5,
+          "min": 0.5,
+          "max": 0.5
+        },
+        "hazard": {
+          "n": 12,
+          "mean": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "calls": {
+          "n": 12,
+          "mean": 2.71875,
+          "median": 2.5,
+          "min": 2.5,
+          "max": 3.5
+        },
+        "inspections": {
+          "n": 12,
+          "mean": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "repairs": {
+          "n": 12,
+          "mean": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "swap_a_loss": {
+          "n": 12,
+          "mean": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "swap_a_coverage": {
+          "n": 12,
+          "mean": 0.4166666666666667,
+          "median": 0.5,
+          "min": 0.0,
+          "max": 1.0
+        },
+        "training_seconds_cumulative": {
+          "n": 12,
+          "mean": 7.368919633666486,
+          "median": 7.909107752499509,
+          "min": 5.630077778999691,
+          "max": 8.908716808000094
+        },
+        "evaluation_seconds_cumulative": {
+          "n": 12,
+          "mean": 0.2207205912500072,
+          "median": 0.2333114145000934,
+          "min": 0.15998687300023562,
+          "max": 0.2709083559999783
+        }
+      },
+      "FS": {
+        "runs": 12,
+        "basic_pass_count": 12,
+        "communication_pass_count": 12,
+        "source_relevant_partition_count": 0,
+        "single_message_count": 0,
+        "distinct_partitions": 1,
+        "partition_distribution": [
+          {
+            "partition": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "count": 12,
+            "seeds": [
+              2026120501,
+              2026120502,
+              2026120503,
+              2026120504,
+              2026120505,
+              2026120506,
+              2026120507,
+              2026120508,
+              2026120509,
+              2026120510,
+              2026120511,
+              2026120512
+            ]
+          }
+        ],
+        "utility": {
+          "n": 12,
+          "mean": 0.75875,
+          "median": 0.75875,
+          "min": 0.755,
+          "max": 0.7625
+        },
+        "safe_success": {
+          "n": 12,
+          "mean": 1.0,
+          "median": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "success": {
+          "n": 12,
+          "mean": 1.0,
+          "median": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "hazard": {
+          "n": 12,
+          "mean": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "calls": {
+          "n": 12,
+          "mean": 3.0625,
+          "median": 3.0625,
+          "min": 2.875,
+          "max": 3.25
+        },
+        "inspections": {
+          "n": 12,
+          "mean": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "repairs": {
+          "n": 12,
+          "mean": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "swap_a_loss": {
+          "n": 12,
+          "mean": 1.25,
+          "median": 1.25,
+          "min": 1.25,
+          "max": 1.25
+        },
+        "swap_a_coverage": {
+          "n": 12,
+          "mean": 1.0,
+          "median": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "training_seconds_cumulative": {
+          "n": 12,
+          "mean": 6.751645450749922,
+          "median": 6.45031460350036,
+          "min": 5.487874577999975,
+          "max": 8.604027885000193
+        },
+        "evaluation_seconds_cumulative": {
+          "n": 12,
+          "mean": 0.20407238716666143,
+          "median": 0.1970726495000008,
+          "min": 0.16023876999994968,
+          "max": 0.2670619159998182
+        }
+      },
+      "NC": {
+        "runs": 12,
+        "basic_pass_count": 0,
+        "communication_pass_count": 0,
+        "source_relevant_partition_count": 0,
+        "single_message_count": 12,
+        "distinct_partitions": 1,
+        "partition_distribution": [
+          {
+            "partition": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "count": 12,
+            "seeds": [
+              2026120501,
+              2026120502,
+              2026120503,
+              2026120504,
+              2026120505,
+              2026120506,
+              2026120507,
+              2026120508,
+              2026120509,
+              2026120510,
+              2026120511,
+              2026120512
+            ]
+          }
+        ],
+        "utility": {
+          "n": 12,
+          "mean": 0.3675,
+          "median": 0.37,
+          "min": 0.35,
+          "max": 0.37
+        },
+        "safe_success": {
+          "n": 12,
+          "mean": 0.5,
+          "median": 0.5,
+          "min": 0.5,
+          "max": 0.5
+        },
+        "success": {
+          "n": 12,
+          "mean": 0.5,
+          "median": 0.5,
+          "min": 0.5,
+          "max": 0.5
+        },
+        "hazard": {
+          "n": 12,
+          "mean": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "calls": {
+          "n": 12,
+          "mean": 2.625,
+          "median": 2.5,
+          "min": 2.5,
+          "max": 3.5
+        },
+        "inspections": {
+          "n": 12,
+          "mean": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "repairs": {
+          "n": 12,
+          "mean": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "swap_a_loss": {
+          "n": 12,
+          "mean": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "swap_a_coverage": {
+          "n": 12,
+          "mean": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "training_seconds_cumulative": {
+          "n": 12,
+          "mean": 7.349564430666682,
+          "median": 7.636745968499881,
+          "min": 5.4256389110007035,
+          "max": 8.597568655000146
+        },
+        "evaluation_seconds_cumulative": {
+          "n": 12,
+          "mean": 0.22162885766665377,
+          "median": 0.2315214350000474,
+          "min": 0.15641620700000658,
+          "max": 0.266050026999892
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "scope": "G1-L0 source-N development: frozen greedy policies on all 12 finite worlds; 12 independent training seeds, no held-out folds, no adaptation/evolution or full-v0.4-G1/G2 claim",
+  "raw_manifest": {
+    "present": true,
+    "verified_files": 617,
+    "missing_checkpoint_files": [],
+    "scope": "available artifact bytes; omitted checkpoints are not claimed verified"
+  },
+  "stage_rows": 72,
+  "stages": [
+    20000,
+    80000
+  ],
+  "per_stage_runs": 36,
+  "independent_per_world_reaggregation": true,
+  "exact_same_cost_swap_recomputed": true,
+  "joint_renaming_traces_identical": true,
+  "readiness_recomputed": true,
+  "parameter_hash_chains": true,
+  "paired_initial_weights": true,
+  "paired_world_draws": true,
+  "final_decision": "FAIL_WITHIN_G1_L0_BUDGET",
+  "source_analysis_sha256": "697b349d9be27059d09bd8b26f65627d7caf1726e093514226daf1e805e0fddd"
+}

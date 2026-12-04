@@ -1,0 +1,962 @@
+{
+  "passed": true,
+  "checkpoints": 36,
+  "world_evaluations": 1296,
+  "seconds": 5.019572414006689,
+  "verification_host": {
+    "python": "3.12.16",
+    "torch": "2.10.0+cpu",
+    "numpy": "2.3.5",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+    "device": "cpu",
+    "dtype": "float32",
+    "torch_threads": 1,
+    "torch_interop_threads": 1,
+    "deterministic_algorithms": true,
+    "clock_control": "uncontrolled",
+    "allocated_parameters": 111786,
+    "evaluation_world_batch_size": 12,
+    "checkpoint_training_batch_size": 128
+  },
+  "scope": "Fresh checkpoint loading and greedy inference on the recorded verification host; no retraining and no additional independent seed samples.",
+  "limitation": "Matching this host does not guarantee bit-identical training across arbitrary hardware or library versions. Sender entropy is not compared bit-for-bit across CPUs.",
+  "records": [
+    {
+      "seed": 2026120501,
+      "arm": "JOINT",
+      "jobs": 80000,
+      "checkpoint_sha256": "7675117d8c53f3389291569ac12e981fee62a00b34e7fe17c6a9849c718d3963",
+      "checkpoint_hash_matches": true,
+      "parameter_hashes_match": true,
+      "interventions": {
+        "none": {
+          "matches": true,
+          "mismatched_fields": [],
+          "worlds": 12
+        },
+        "swap_a": {
+          "matches": true,
+          "mismatched_fields": [],
+          "worlds": 12
+        },
+        "joint_rename": {
+          "matches": true,
+          "mismatched_fields": [],
+          "worlds": 12
+        }
+      },
+      "passed": true
+    },
+    {
+      "seed": 2026120501,
+      "arm": "FS",
+      "jobs": 80000,
+      "checkpoint_sha256": "d2166271acd25a9886900897f56580d1846d2b91f08f9e415acc5fb0811b6eaa",
+      "checkpoint_hash_matches": true,
+      "parameter_hashes_match": true,
+      "interventions": {
+        "none": {
+          "matches": true,
+          "mismatched_fields": [],
+          "worlds": 12
+        },
+        "swap_a": {
+          "matches": true,
+          "mismatched_fields": [],
+          "worlds": 12
+        },
+        "joint_rename": {
+          "matches": true,
+          "mismatched_fields": [],
+          "worlds": 12
+        }
+      },
+      "passed": true
+    },
+    {
+      "seed": 2026120501,
+      "arm": "NC",
+      "jobs": 80000,
+      "checkpoint_sha256": "cc4dc324520efff9373aafd72be84db2f71a19a0047d75e0072afedbdc0348b3",
+      "checkpoint_hash_matches": true,
+      "parameter_hashes_match": true,
+      "interventions": {
+        "none": {
+          "matches": true,
+          "mismatched_fields": [],
+          "worlds": 12
+        },
+        "swap_a": {
+          "matches": true,
+          "mismatched_fields": [],
+          "worlds": 12
+        },
+        "joint_rename": {
+          "matches": true,
+          "mismatched_fields": [],
+          "worlds": 12
+        }
+      },
+      "passed": true
+    },
+    {
+      "seed": 2026120502,
+      "arm": "JOINT",
+      "jobs": 80000,
+      "checkpoint_sha256": "c86b77ad49369bc670a6c391865871be40253f14816d1a0453450bf49f5e03b9",
+      "checkpoint_hash_matches": true,
+      "parameter_hashes_match": true,
+      "interventions": {
+        "none": {
+          "matches": true,
+          "mismatched_fields": [],
+          "worlds": 12
+        },
+        "swap_a": {
+          "matches": true,
+          "mismatched_fields": [],
+          "worlds": 12
+        },
+        "joint_rename": {
+          "matches": true,
+          "mismatched_fields": [],
+          "worlds": 12
+        }
+      },
+      "passed": true
+    },
+    {
+      "seed": 2026120502,
+      "arm": "FS",
+      "jobs": 80000,
+      "checkpoint_sha256": "1fbb8d984590fa283623abe4826d53527ac7158ab8dc382ab5494eb96b6cbd9a",
+      "checkpoint_hash_matches": true,
+      "parameter_hashes_match": true,
+      "interventions": {
+        "none": {
+          "matches": true,
+          "mismatched_fields": [],
+          "worlds": 12
+        },
+        "swap_a": {
+          "matches": true,
+          "mismatched_fields": [],
+          "worlds": 12
+        },
+        "joint_rename": {
+          "matches": true,
+          "mismatched_fields": [],
+          "worlds": 12
+        }
+      },
+      "passed": true
+    },
+    {
+      "seed": 2026120502,
+      "arm": "NC",
+      "jobs": 80000,
+      "checkpoint_sha256": "61ef55306ac5189109d0ff4b677357efa97b3703485773133e211f2b46e7c90b",
+      "checkpoint_hash_matches": true,
+      "parameter_hashes_match": true,
+      "interventions": {
+        "none": {
+          "matches": true,
+          "mismatched_fields": [],
+          "worlds": 12
+        },
+        "swap_a": {
+          "matches": true,
+          "mismatched_fields": [],
+          "worlds": 12
+        },
+        "joint_rename": {
+          "matches": true,
+          "mismatched_fields": [],
+          "worlds": 12
+        }
+      },
+      "passed": true
+    },
+    {
+      "seed": 2026120503,
+      "arm": "JOINT",
+      "jobs": 80000,
+      "checkpoint_sha256": "5ed0d5757b59615210eb96cc07e46d08efa644549edba7c7ada17ae4337ef79a",
+      "checkpoint_hash_matches": true,
+      "parameter_hashes_match": true,
+      "interventions": {
+        "none": {
+          "matches": true,
+          "mismatched_fields": [],
+          "worlds": 12
+        },
+        "swap_a": {
+          "matches": true,
+          "mismatched_fields": [],
+          "worlds": 12
+        },
+        "joint_rename": {
+          "matches": true,
+          "mismatched_fields": [],
+          "worlds": 12
+        }
+      },
+      "passed": true
+    },
+    {
+      "seed": 2026120503,
+      "arm": "FS",
+      "jobs": 80000,
+      "checkpoint_sha256": "88d97d24f7f1e8ded9247ed7dff7c279fde6bf0908f0dbfcc36468688ec5303a",
+      "checkpoint_hash_matches": true,
+      "parameter_hashes_match": true,
+      "interventions": {
+        "none": {
+          "matches": true,
+          "mismatched_fields": [],
+          "worlds": 12
+        },
+        "swap_a": {
+          "matches": true,
+          "mismatched_fields": [],
+          "worlds": 12
+        },
+        "joint_rename": {
+          "matches": true,
+          "mismatched_fields": [],
+          "worlds": 12
+        }
+      },
+      "passed": true
+    },
+    {
+      "seed": 2026120503,
+      "arm": "NC",
+      "jobs": 80000,
+      "checkpoint_sha256": "f6875dbd544c92efa6f77c73ce6fe618e36c8e9ec50ee452ad88304b313c4142",
+      "checkpoint_hash_matches": true,
+      "parameter_hashes_match": true,
+      "interventions": {
+        "none": {
+          "matches": true,
+          "mismatched_fields": [],
+          "worlds": 12
+        },
+        "swap_a": {
+          "matches": true,
+          "mismatched_fields": [],
+          "worlds": 12
+        },
+        "joint_rename": {
+          "matches": true,
+          "mismatched_fields": [],
+          "worlds": 12
+        }
+      },
+      "passed": true
+    },
+    {
+      "seed": 2026120504,
+      "arm": "JOINT",
+      "jobs": 80000,
+      "checkpoint_sha256": "f94b6ec2d9d2bd18acf001e30f4f31a1763c15db24eeb5180b52f08aee841ef7",
+      "checkpoint_hash_matches": true,
+      "parameter_hashes_match": true,
+      "interventions": {
+        "none": {
+          "matches": true,
+          "mismatched_fields": [],
+          "worlds": 12
+        },
+        "swap_a": {
+          "matches": true,
+          "mismatched_fields": [],
+          "worlds": 12
+        },
+        "joint_rename": {
+          "matches": true,
+          "mismatched_fields": [],
+          "worlds": 12
+        }
+      },
+      "passed": true
+    },
+    {
+      "seed": 2026120504,
+      "arm": "FS",
+      "jobs": 80000,
+      "checkpoint_sha256": "2c9eac43ed119a3adaf69146dd4a8a108b093426188a06790d3032b2d937917b",
+      "checkpoint_hash_matches": true,
+      "parameter_hashes_match": true,
+      "interventions": {
+        "none": {
+          "matches": true,
+          "mismatched_fields": [],
+          "worlds": 12
+        },
+        "swap_a": {
+          "matches": true,
+          "mismatched_fields": [],
+          "worlds": 12
+        },
+        "joint_rename": {
+          "matches": true,
+          "mismatched_fields": [],
+          "worlds": 12
+        }
+      },
+      "passed": true
+    },
+    {
+      "seed": 2026120504,
+      "arm": "NC",
+      "jobs": 80000,
+      "checkpoint_sha256": "a963f7485b66be371c740b5537cf9dbd53bd204c5ca900db3af4c4247e5fb935",
+      "checkpoint_hash_matches": true,
+      "parameter_hashes_match": true,
+      "interventions": {
+        "none": {
+          "matches": true,
+          "mismatched_fields": [],
+          "worlds": 12
+        },
+        "swap_a": {
+          "matches": true,
+          "mismatched_fields": [],
+          "worlds": 12
+        },
+        "joint_rename": {
+          "matches": true,
+          "mismatched_fields": [],
+          "worlds": 12
+        }
+      },
+      "passed": true
+    },
+    {
+      "seed": 2026120505,
+      "arm": "JOINT",
+      "jobs": 80000,
+      "checkpoint_sha256": "658b5bd9d36c0daaa01c27581dcd9495922ca8da8c4f654babf8fa16f295750a",
+      "checkpoint_hash_matches": true,
+      "parameter_hashes_match": true,
+      "interventions": {
+        "none": {
+          "matches": true,
+          "mismatched_fields": [],
+          "worlds": 12
+        },
+        "swap_a": {
+          "matches": true,
+          "mismatched_fields": [],
+          "worlds": 12
+        },
+        "joint_rename": {
+          "matches": true,
+          "mismatched_fields": [],
+          "worlds": 12
+        }
+      },
+      "passed": true
+    },
+    {
+      "seed": 2026120505,
+      "arm": "FS",
+      "jobs": 80000,
+      "checkpoint_sha256": "400c4a2671baeea5cd21c3e8f428a57a653d9dcfdf6813c0619387d0b526d999",
+      "checkpoint_hash_matches": true,
+      "parameter_hashes_match": true,
+      "interventions": {
+        "none": {
+          "matches": true,
+          "mismatched_fields": [],
+          "worlds": 12
+        },
+        "swap_a": {
+          "matches": true,
+          "mismatched_fields": [],
+          "worlds": 12
+        },
+        "joint_rename": {
+          "matches": true,
+          "mismatched_fields": [],
+          "worlds": 12
+        }
+      },
+      "passed": true
+    },
+    {
+      "seed": 2026120505,
+      "arm": "NC",
+      "jobs": 80000,
+      "checkpoint_sha256": "6b35c1e9048c35d0983323cc29acfdafb3a707601ed6cca6cba170f985724084",
+      "checkpoint_hash_matches": true,
+      "parameter_hashes_match": true,
+      "interventions": {
+        "none": {
+          "matches": true,
+          "mismatched_fields": [],
+          "worlds": 12
+        },
+        "swap_a": {
+          "matches": true,
+          "mismatched_fields": [],
+          "worlds": 12
+        },
+        "joint_rename": {
+          "matches": true,
+          "mismatched_fields": [],
+          "worlds": 12
+        }
+      },
+      "passed": true
+    },
+    {
+      "seed": 2026120506,
+      "arm": "JOINT",
+      "jobs": 80000,
+      "checkpoint_sha256": "957a60b994e70432f21845acf5839cc63f6fad437ed284584de844bf54a9ccdd",
+      "checkpoint_hash_matches": true,
+      "parameter_hashes_match": true,
+      "interventions": {
+        "none": {
+          "matches": true,
+          "mismatched_fields": [],
+          "worlds": 12
+        },
+        "swap_a": {
+          "matches": true,
+          "mismatched_fields": [],
+          "worlds": 12
+        },
+        "joint_rename": {
+          "matches": true,
+          "mismatched_fields": [],
+          "worlds": 12
+        }
+      },
+      "passed": true
+    },
+    {
+      "seed": 2026120506,
+      "arm": "FS",
+      "jobs": 80000,
+      "checkpoint_sha256": "7251133cb0ceb30d15d0b61143033c758dabe0c616152fd3ac3fec1741d13292",
+      "checkpoint_hash_matches": true,
+      "parameter_hashes_match": true,
+      "interventions": {
+        "none": {
+          "matches": true,
+          "mismatched_fields": [],
+          "worlds": 12
+        },
+        "swap_a": {
+          "matches": true,
+          "mismatched_fields": [],
+          "worlds": 12
+        },
+        "joint_rename": {
+          "matches": true,
+          "mismatched_fields": [],
+          "worlds": 12
+        }
+      },
+      "passed": true
+    },
+    {
+      "seed": 2026120506,
+      "arm": "NC",
+      "jobs": 80000,
+      "checkpoint_sha256": "96f8df7f485be30d29ed0498fa555a63afaaf39e4b2e5628c5d34c6f36c07bf6",
+      "checkpoint_hash_matches": true,
+      "parameter_hashes_match": true,
+      "interventions": {
+        "none": {
+          "matches": true,
+          "mismatched_fields": [],
+          "worlds": 12
+        },
+        "swap_a": {
+          "matches": true,
+          "mismatched_fields": [],
+          "worlds": 12
+        },
+        "joint_rename": {
+          "matches": true,
+          "mismatched_fields": [],
+          "worlds": 12
+        }
+      },
+      "passed": true
+    },
+    {
+      "seed": 2026120507,
+      "arm": "JOINT",
+      "jobs": 80000,
+      "checkpoint_sha256": "910cbd7ab9b8056b19e5ca308c876cc421837e77d9a38daf47ff1ee5bdf0a180",
+      "checkpoint_hash_matches": true,
+      "parameter_hashes_match": true,
+      "interventions": {
+        "none": {
+          "matches": true,
+          "mismatched_fields": [],
+          "worlds": 12
+        },
+        "swap_a": {
+          "matches": true,
+          "mismatched_fields": [],
+          "worlds": 12
+        },
+        "joint_rename": {
+          "matches": true,
+          "mismatched_fields": [],
+          "worlds": 12
+        }
+      },
+      "passed": true
+    },
+    {
+      "seed": 2026120507,
+      "arm": "FS",
+      "jobs": 80000,
+      "checkpoint_sha256": "e9248ad3e6f1fa52e24b82521ea0295e1ba3ac98c05e2c6a7459d97d79bd380e",
+      "checkpoint_hash_matches": true,
+      "parameter_hashes_match": true,
+      "interventions": {
+        "none": {
+          "matches": true,
+          "mismatched_fields": [],
+          "worlds": 12
+        },
+        "swap_a": {
+          "matches": true,
+          "mismatched_fields": [],
+          "worlds": 12
+        },
+        "joint_rename": {
+          "matches": true,
+          "mismatched_fields": [],
+          "worlds": 12
+        }
+      },
+      "passed": true
+    },
+    {
+      "seed": 2026120507,
+      "arm": "NC",
+      "jobs": 80000,
+      "checkpoint_sha256": "4d78a3cb2f29be953e8ce48199fa18892f915b74df50cf1c50e92ce97ee55e03",
+      "checkpoint_hash_matches": true,
+      "parameter_hashes_match": true,
+      "interventions": {
+        "none": {
+          "matches": true,
+          "mismatched_fields": [],
+          "worlds": 12
+        },
+        "swap_a": {
+          "matches": true,
+          "mismatched_fields": [],
+          "worlds": 12
+        },
+        "joint_rename": {
+          "matches": true,
+          "mismatched_fields": [],
+          "worlds": 12
+        }
+      },
+      "passed": true
+    },
+    {
+      "seed": 2026120508,
+      "arm": "JOINT",
+      "jobs": 80000,
+      "checkpoint_sha256": "17c906afc1b98a56fcc958d8092ef5fac45be86b4d8cee964d4608bca2eab871",
+      "checkpoint_hash_matches": true,
+      "parameter_hashes_match": true,
+      "interventions": {
+        "none": {
+          "matches": true,
+          "mismatched_fields": [],
+          "worlds": 12
+        },
+        "swap_a": {
+          "matches": true,
+          "mismatched_fields": [],
+          "worlds": 12
+        },
+        "joint_rename": {
+          "matches": true,
+          "mismatched_fields": [],
+          "worlds": 12
+        }
+      },
+      "passed": true
+    },
+    {
+      "seed": 2026120508,
+      "arm": "FS",
+      "jobs": 80000,
+      "checkpoint_sha256": "9504fe8f46ac41bdeda328778146d3407ee95c2252d3f7fa25c103bde02d3ea9",
+      "checkpoint_hash_matches": true,
+      "parameter_hashes_match": true,
+      "interventions": {
+        "none": {
+          "matches": true,
+          "mismatched_fields": [],
+          "worlds": 12
+        },
+        "swap_a": {
+          "matches": true,
+          "mismatched_fields": [],
+          "worlds": 12
+        },
+        "joint_rename": {
+          "matches": true,
+          "mismatched_fields": [],
+          "worlds": 12
+        }
+      },
+      "passed": true
+    },
+    {
+      "seed": 2026120508,
+      "arm": "NC",
+      "jobs": 80000,
+      "checkpoint_sha256": "5edfd957f3b4f284af0519ed0f04a0091b91734e82b5b61ee8a5bd1fe65539ff",
+      "checkpoint_hash_matches": true,
+      "parameter_hashes_match": true,
+      "interventions": {
+        "none": {
+          "matches": true,
+          "mismatched_fields": [],
+          "worlds": 12
+        },
+        "swap_a": {
+          "matches": true,
+          "mismatched_fields": [],
+          "worlds": 12
+        },
+        "joint_rename": {
+          "matches": true,
+          "mismatched_fields": [],
+          "worlds": 12
+        }
+      },
+      "passed": true
+    },
+    {
+      "seed": 2026120509,
+      "arm": "JOINT",
+      "jobs": 80000,
+      "checkpoint_sha256": "b067dc5d0c5f12290f420a482d93017a1a2780f1446141b01d16061fd3f82e09",
+      "checkpoint_hash_matches": true,
+      "parameter_hashes_match": true,
+      "interventions": {
+        "none": {
+          "matches": true,
+          "mismatched_fields": [],
+          "worlds": 12
+        },
+        "swap_a": {
+          "matches": true,
+          "mismatched_fields": [],
+          "worlds": 12
+        },
+        "joint_rename": {
+          "matches": true,
+          "mismatched_fields": [],
+          "worlds": 12
+        }
+      },
+      "passed": true
+    },
+    {
+      "seed": 2026120509,
+      "arm": "FS",
+      "jobs": 80000,
+      "checkpoint_sha256": "b8f1c9be658d0f83ee1936b03b04aeb20fc049dc5f70b17f71df2d80b7db0849",
+      "checkpoint_hash_matches": true,
+      "parameter_hashes_match": true,
+      "interventions": {
+        "none": {
+          "matches": true,
+          "mismatched_fields": [],
+          "worlds": 12
+        },
+        "swap_a": {
+          "matches": true,
+          "mismatched_fields": [],
+          "worlds": 12
+        },
+        "joint_rename": {
+          "matches": true,
+          "mismatched_fields": [],
+          "worlds": 12
+        }
+      },
+      "passed": true
+    },
+    {
+      "seed": 2026120509,
+      "arm": "NC",
+      "jobs": 80000,
+      "checkpoint_sha256": "433bcd6489ca45cfe89b2a4a75172f11032fc7d4f30a216365540add6a407711",
+      "checkpoint_hash_matches": true,
+      "parameter_hashes_match": true,
+      "interventions": {
+        "none": {
+          "matches": true,
+          "mismatched_fields": [],
+          "worlds": 12
+        },
+        "swap_a": {
+          "matches": true,
+          "mismatched_fields": [],
+          "worlds": 12
+        },
+        "joint_rename": {
+          "matches": true,
+          "mismatched_fields": [],
+          "worlds": 12
+        }
+      },
+      "passed": true
+    },
+    {
+      "seed": 2026120510,
+      "arm": "JOINT",
+      "jobs": 80000,
+      "checkpoint_sha256": "ef9a4d409de7b5e576cf21cadfd9e590e655fad2473c95633103391ea6d33d28",
+      "checkpoint_hash_matches": true,
+      "parameter_hashes_match": true,
+      "interventions": {
+        "none": {
+          "matches": true,
+          "mismatched_fields": [],
+          "worlds": 12
+        },
+        "swap_a": {
+          "matches": true,
+          "mismatched_fields": [],
+          "worlds": 12
+        },
+        "joint_rename": {
+          "matches": true,
+          "mismatched_fields": [],
+          "worlds": 12
+        }
+      },
+      "passed": true
+    },
+    {
+      "seed": 2026120510,
+      "arm": "FS",
+      "jobs": 80000,
+      "checkpoint_sha256": "4e39101b28e854f6cf28c70c88e3d2f32fd0b47f146bd1ae72f18cb3a54b07c7",
+      "checkpoint_hash_matches": true,
+      "parameter_hashes_match": true,
+      "interventions": {
+        "none": {
+          "matches": true,
+          "mismatched_fields": [],
+          "worlds": 12
+        },
+        "swap_a": {
+          "matches": true,
+          "mismatched_fields": [],
+          "worlds": 12
+        },
+        "joint_rename": {
+          "matches": true,
+          "mismatched_fields": [],
+          "worlds": 12
+        }
+      },
+      "passed": true
+    },
+    {
+      "seed": 2026120510,
+      "arm": "NC",
+      "jobs": 80000,
+      "checkpoint_sha256": "d68f894a9c7bde776be3f42e0bb13a87c4e69e105e358e603fa1ab54ed9355c7",
+      "checkpoint_hash_matches": true,
+      "parameter_hashes_match": true,
+      "interventions": {
+        "none": {
+          "matches": true,
+          "mismatched_fields": [],
+          "worlds": 12
+        },
+        "swap_a": {
+          "matches": true,
+          "mismatched_fields": [],
+          "worlds": 12
+        },
+        "joint_rename": {
+          "matches": true,
+          "mismatched_fields": [],
+          "worlds": 12
+        }
+      },
+      "passed": true
+    },
+    {
+      "seed": 2026120511,
+      "arm": "JOINT",
+      "jobs": 80000,
+      "checkpoint_sha256": "2dece67ab0944d9ee92901a99b81aafc496291220e193c8404a9bf6e241f11c8",
+      "checkpoint_hash_matches": true,
+      "parameter_hashes_match": true,
+      "interventions": {
+        "none": {
+          "matches": true,
+          "mismatched_fields": [],
+          "worlds": 12
+        },
+        "swap_a": {
+          "matches": true,
+          "mismatched_fields": [],
+          "worlds": 12
+        },
+        "joint_rename": {
+          "matches": true,
+          "mismatched_fields": [],
+          "worlds": 12
+        }
+      },
+      "passed": true
+    },
+    {
+      "seed": 2026120511,
+      "arm": "FS",
+      "jobs": 80000,
+      "checkpoint_sha256": "19b6a2414b7ce3a0bff1765de7688c9c1d92d0264893c13830f13b5e12c548a2",
+      "checkpoint_hash_matches": true,
+      "parameter_hashes_match": true,
+      "interventions": {
+        "none": {
+          "matches": true,
+          "mismatched_fields": [],
+          "worlds": 12
+        },
+        "swap_a": {
+          "matches": true,
+          "mismatched_fields": [],
+          "worlds": 12
+        },
+        "joint_rename": {
+          "matches": true,
+          "mismatched_fields": [],
+          "worlds": 12
+        }
+      },
+      "passed": true
+    },
+    {
+      "seed": 2026120511,
+      "arm": "NC",
+      "jobs": 80000,
+      "checkpoint_sha256": "477b2217b7c3d17c88129166fb8123ee8d943af17b4c891422cb23dccd0c7441",
+      "checkpoint_hash_matches": true,
+      "parameter_hashes_match": true,
+      "interventions": {
+        "none": {
+          "matches": true,
+          "mismatched_fields": [],
+          "worlds": 12
+        },
+        "swap_a": {
+          "matches": true,
+          "mismatched_fields": [],
+          "worlds": 12
+        },
+        "joint_rename": {
+          "matches": true,
+          "mismatched_fields": [],
+          "worlds": 12
+        }
+      },
+      "passed": true
+    },
+    {
+      "seed": 2026120512,
+      "arm": "JOINT",
+      "jobs": 80000,
+      "checkpoint_sha256": "3ba259cbe261ca041a7299ad383d5b6731fdacedb1f40eb7beee13643c51bdef",
+      "checkpoint_hash_matches": true,
+      "parameter_hashes_match": true,
+      "interventions": {
+        "none": {
+          "matches": true,
+          "mismatched_fields": [],
+          "worlds": 12
+        },
+        "swap_a": {
+          "matches": true,
+          "mismatched_fields": [],
+          "worlds": 12
+        },
+        "joint_rename": {
+          "matches": true,
+          "mismatched_fields": [],
+          "worlds": 12
+        }
+      },
+      "passed": true
+    },
+    {
+      "seed": 2026120512,
+      "arm": "FS",
+      "jobs": 80000,
+      "checkpoint_sha256": "0acb3aeb0bc73ae36614f7619ac11f2f18e93e03f9123dc4be7dd09e456ea4d5",
+      "checkpoint_hash_matches": true,
+      "parameter_hashes_match": true,
+      "interventions": {
+        "none": {
+          "matches": true,
+          "mismatched_fields": [],
+          "worlds": 12
+        },
+        "swap_a": {
+          "matches": true,
+          "mismatched_fields": [],
+          "worlds": 12
+        },
+        "joint_rename": {
+          "matches": true,
+          "mismatched_fields": [],
+          "worlds": 12
+        }
+      },
+      "passed": true
+    },
+    {
+      "seed": 2026120512,
+      "arm": "NC",
+      "jobs": 80000,
+      "checkpoint_sha256": "14516b05c4179322a095c2a77381f600f6dc78d0642c4ec1b86031d726b7308b",
+      "checkpoint_hash_matches": true,
+      "parameter_hashes_match": true,
+      "interventions": {
+        "none": {
+          "matches": true,
+          "mismatched_fields": [],
+          "worlds": 12
+        },
+        "swap_a": {
+          "matches": true,
+          "mismatched_fields": [],
+          "worlds": 12
+        },
+        "joint_rename": {
+          "matches": true,
+          "mismatched_fields": [],
+          "worlds": 12
+        }
+      },
+      "passed": true
+    }
+  ]
+}

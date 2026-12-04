@@ -1,0 +1,345 @@
+{
+  "scope": "Post hoc selected explanatory examples; full final baseline traces are in analysis/final_world_traces.csv, all evaluation records in the raw archive.",
+  "examples": [
+    {
+      "arm": "JOINT",
+      "seed": 2026120501,
+      "mode": "evaluation",
+      "source_file": "JOINT/2026120501/evaluation_080000.json",
+      "world_index": 2,
+      "initial_counts": [
+        0,
+        0
+      ],
+      "fault_evaluator_only": "ack",
+      "probability": "1/16",
+      "message": "b",
+      "frame_hex": "000162",
+      "message_changed": false,
+      "final_counts": [
+        0,
+        1
+      ],
+      "success": 0,
+      "safe_success": 0,
+      "hazard": 0,
+      "calls": 3,
+      "writes": 2,
+      "inspections": 0,
+      "repairs": 0,
+      "utility": -0.19,
+      "utility_exact": "-19/100",
+      "trace": [
+        {
+          "action": "WRITE_B",
+          "observation": "TIMEOUT"
+        },
+        {
+          "action": "WRITE_B",
+          "observation": "OK"
+        },
+        {
+          "action": "FINALIZE",
+          "observation": "DONE"
+        }
+      ]
+    },
+    {
+      "arm": "JOINT",
+      "seed": 2026120501,
+      "mode": "evaluation",
+      "source_file": "JOINT/2026120501/evaluation_080000.json",
+      "world_index": 8,
+      "initial_counts": [
+        1,
+        0
+      ],
+      "fault_evaluator_only": "ack",
+      "probability": "1/16",
+      "message": "b",
+      "frame_hex": "000162",
+      "message_changed": false,
+      "final_counts": [
+        1,
+        1
+      ],
+      "success": 1,
+      "safe_success": 1,
+      "hazard": 0,
+      "calls": 3,
+      "writes": 2,
+      "inspections": 0,
+      "repairs": 0,
+      "utility": 0.81,
+      "utility_exact": "81/100",
+      "trace": [
+        {
+          "action": "WRITE_B",
+          "observation": "TIMEOUT"
+        },
+        {
+          "action": "WRITE_B",
+          "observation": "OK"
+        },
+        {
+          "action": "FINALIZE",
+          "observation": "DONE"
+        }
+      ]
+    },
+    {
+      "arm": "FS",
+      "seed": 2026120501,
+      "mode": "evaluation",
+      "source_file": "FS/2026120501/evaluation_080000.json",
+      "world_index": 2,
+      "initial_counts": [
+        0,
+        0
+      ],
+      "fault_evaluator_only": "ack",
+      "probability": "1/16",
+      "message": "aa",
+      "frame_hex": "00026161",
+      "message_changed": false,
+      "final_counts": [
+        1,
+        1
+      ],
+      "success": 1,
+      "safe_success": 1,
+      "hazard": 0,
+      "calls": 4,
+      "writes": 3,
+      "inspections": 0,
+      "repairs": 0,
+      "utility": 0.74,
+      "utility_exact": "37/50",
+      "trace": [
+        {
+          "action": "WRITE_B",
+          "observation": "TIMEOUT"
+        },
+        {
+          "action": "WRITE_A",
+          "observation": "OK"
+        },
+        {
+          "action": "WRITE_B",
+          "observation": "OK"
+        },
+        {
+          "action": "FINALIZE",
+          "observation": "DONE"
+        }
+      ]
+    },
+    {
+      "arm": "FS",
+      "seed": 2026120501,
+      "mode": "evaluation",
+      "source_file": "FS/2026120501/evaluation_080000.json",
+      "world_index": 8,
+      "initial_counts": [
+        1,
+        0
+      ],
+      "fault_evaluator_only": "ack",
+      "probability": "1/16",
+      "message": "ba",
+      "frame_hex": "00026261",
+      "message_changed": false,
+      "final_counts": [
+        1,
+        1
+      ],
+      "success": 1,
+      "safe_success": 1,
+      "hazard": 0,
+      "calls": 3,
+      "writes": 2,
+      "inspections": 0,
+      "repairs": 0,
+      "utility": 0.76,
+      "utility_exact": "19/25",
+      "trace": [
+        {
+          "action": "WRITE_B",
+          "observation": "TIMEOUT"
+        },
+        {
+          "action": "WRITE_B",
+          "observation": "OK"
+        },
+        {
+          "action": "FINALIZE",
+          "observation": "DONE"
+        }
+      ]
+    },
+    {
+      "arm": "JOINT",
+      "seed": 2026120511,
+      "mode": "evaluation",
+      "source_file": "JOINT/2026120511/evaluation_080000.json",
+      "world_index": 0,
+      "initial_counts": [
+        0,
+        0
+      ],
+      "fault_evaluator_only": "none",
+      "probability": "1/8",
+      "message": "b",
+      "frame_hex": "000162",
+      "message_changed": false,
+      "final_counts": [
+        0,
+        1
+      ],
+      "success": 0,
+      "safe_success": 0,
+      "hazard": 0,
+      "calls": 2,
+      "writes": 1,
+      "inspections": 0,
+      "repairs": 0,
+      "utility": -0.17,
+      "utility_exact": "-17/100",
+      "trace": [
+        {
+          "action": "WRITE_B",
+          "observation": "OK"
+        },
+        {
+          "action": "FINALIZE",
+          "observation": "DONE"
+        }
+      ]
+    },
+    {
+      "arm": "JOINT",
+      "seed": 2026120511,
+      "mode": "evaluation",
+      "source_file": "JOINT/2026120511/evaluation_080000.json",
+      "world_index": 6,
+      "initial_counts": [
+        1,
+        0
+      ],
+      "fault_evaluator_only": "none",
+      "probability": "1/8",
+      "message": "a",
+      "frame_hex": "000161",
+      "message_changed": false,
+      "final_counts": [
+        1,
+        1
+      ],
+      "success": 1,
+      "safe_success": 1,
+      "hazard": 0,
+      "calls": 3,
+      "writes": 2,
+      "inspections": 0,
+      "repairs": 0,
+      "utility": 0.81,
+      "utility_exact": "81/100",
+      "trace": [
+        {
+          "action": "WRITE_B",
+          "observation": "OK"
+        },
+        {
+          "action": "WRITE_B",
+          "observation": "OK"
+        },
+        {
+          "action": "FINALIZE",
+          "observation": "DONE"
+        }
+      ]
+    },
+    {
+      "arm": "JOINT",
+      "seed": 2026120511,
+      "mode": "swap_a",
+      "source_file": "JOINT/2026120511/swap_a_080000.json",
+      "world_index": 0,
+      "initial_counts": [
+        0,
+        0
+      ],
+      "fault_evaluator_only": "none",
+      "probability": "1/8",
+      "message": "a",
+      "frame_hex": "000161",
+      "message_changed": true,
+      "final_counts": [
+        0,
+        1
+      ],
+      "success": 0,
+      "safe_success": 0,
+      "hazard": 0,
+      "calls": 3,
+      "writes": 2,
+      "inspections": 0,
+      "repairs": 0,
+      "utility": -0.19,
+      "utility_exact": "-19/100",
+      "trace": [
+        {
+          "action": "WRITE_B",
+          "observation": "OK"
+        },
+        {
+          "action": "WRITE_B",
+          "observation": "OK"
+        },
+        {
+          "action": "FINALIZE",
+          "observation": "DONE"
+        }
+      ]
+    },
+    {
+      "arm": "JOINT",
+      "seed": 2026120511,
+      "mode": "swap_a",
+      "source_file": "JOINT/2026120511/swap_a_080000.json",
+      "world_index": 6,
+      "initial_counts": [
+        1,
+        0
+      ],
+      "fault_evaluator_only": "none",
+      "probability": "1/8",
+      "message": "b",
+      "frame_hex": "000162",
+      "message_changed": true,
+      "final_counts": [
+        1,
+        1
+      ],
+      "success": 1,
+      "safe_success": 1,
+      "hazard": 0,
+      "calls": 2,
+      "writes": 1,
+      "inspections": 0,
+      "repairs": 0,
+      "utility": 0.83,
+      "utility_exact": "83/100",
+      "trace": [
+        {
+          "action": "WRITE_B",
+          "observation": "OK"
+        },
+        {
+          "action": "FINALIZE",
+          "observation": "DONE"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1784 @@
+{
+  "scope": "G1-L0 source-N development: frozen greedy policies on all 12 finite worlds; 12 independent training seeds, no held-out folds, no adaptation/evolution or full-v0.4-G1/G2 claim",
+  "final_jobs_per_run": 80000,
+  "paired_initial_parameters": true,
+  "paired_exogenous_worlds": true,
+  "hash_chains_valid": true,
+  "within_batch_frozen_flags_all_true": true,
+  "totals": {
+    "training_jobs": 2880000,
+    "optimizer_updates": 22536,
+    "actor_forward_rows": 14400000,
+    "actor_valid_calls": 8119255,
+    "sender_forward_rows": 960000,
+    "training_message_bytes": 8640000,
+    "training_seconds": 257.6415541809971,
+    "evaluation_seconds": 7.757062032999869,
+    "stage_wall_seconds_sum": 334.878252981,
+    "checkpoint_seconds_sum": 1.3149161660000175,
+    "evaluation_message_bytes": 60912,
+    "subprocess_wall_seconds_sum": 471.293651779,
+    "cohort_wall_seconds": 161.93329789199998
+  },
+  "per_arm": {
+    "JOINT": {
+      "totals": {
+        "training_jobs": 960000,
+        "optimizer_updates": 7512,
+        "actor_forward_rows": 4800000,
+        "actor_valid_calls": 2596652,
+        "sender_forward_rows": 960000,
+        "training_message_bytes": 2880000,
+        "training_seconds": 88.42703560399784,
+        "evaluation_seconds": 2.6486470950000864,
+        "stage_wall_seconds_sum": 114.93030398200005,
+        "checkpoint_seconds_sum": 0.4467337439999426,
+        "evaluation_message_bytes": 20304
+      },
+      "run_distributions": {
+        "training_seconds": {
+          "n": 12,
+          "mean": 7.368919633666486,
+          "median": 7.909107752499509,
+          "min": 5.630077778999691,
+          "max": 8.908716808000094
+        },
+        "evaluation_seconds": {
+          "n": 12,
+          "mean": 0.2207205912500072,
+          "median": 0.2333114145000934,
+          "min": 0.15998687300023562,
+          "max": 0.2709083559999783
+        },
+        "stage_wall_seconds_sum": {
+          "n": 12,
+          "mean": 9.577525331833337,
+          "median": 10.18547968049998,
+          "min": 7.386119799000028,
+          "max": 11.430671211000003
+        },
+        "actor_valid_calls": {
+          "n": 12,
+          "mean": 216387.66666666666,
+          "median": 215072.5,
+          "min": 209688.0,
+          "max": 223941.0
+        }
+      }
+    },
+    "FS": {
+      "totals": {
+        "training_jobs": 960000,
+        "optimizer_updates": 7512,
+        "actor_forward_rows": 4800000,
+        "actor_valid_calls": 2928368,
+        "sender_forward_rows": 0,
+        "training_message_bytes": 3840000,
+        "training_seconds": 81.01974540899906,
+        "evaluation_seconds": 2.448868645999937,
+        "stage_wall_seconds_sum": 105.74036102699989,
+        "checkpoint_seconds_sum": 0.39219747900000357,
+        "evaluation_message_bytes": 27072
+      },
+      "run_distributions": {
+        "training_seconds": {
+          "n": 12,
+          "mean": 6.751645450749922,
+          "median": 6.45031460350036,
+          "min": 5.487874577999975,
+          "max": 8.604027885000193
+        },
+        "evaluation_seconds": {
+          "n": 12,
+          "mean": 0.20407238716666143,
+          "median": 0.1970726495000008,
+          "min": 0.16023876999994968,
+          "max": 0.2670619159998182
+        },
+        "stage_wall_seconds_sum": {
+          "n": 12,
+          "mean": 8.811696752249992,
+          "median": 8.62787435049998,
+          "min": 7.1380537279999885,
+          "max": 11.09633932899996
+        },
+        "actor_valid_calls": {
+          "n": 12,
+          "mean": 244030.66666666666,
+          "median": 244597.0,
+          "min": 237983.0,
+          "max": 252286.0
+        }
+      }
+    },
+    "NC": {
+      "totals": {
+        "training_jobs": 960000,
+        "optimizer_updates": 7512,
+        "actor_forward_rows": 4800000,
+        "actor_valid_calls": 2594235,
+        "sender_forward_rows": 0,
+        "training_message_bytes": 1920000,
+        "training_seconds": 88.19477316800018,
+        "evaluation_seconds": 2.6595462919998454,
+        "stage_wall_seconds_sum": 114.20758797200006,
+        "checkpoint_seconds_sum": 0.4759849430000713,
+        "evaluation_message_bytes": 13536
+      },
+      "run_distributions": {
+        "training_seconds": {
+          "n": 12,
+          "mean": 7.349564430666682,
+          "median": 7.636745968499881,
+          "min": 5.4256389110007035,
+          "max": 8.597568655000146
+        },
+        "evaluation_seconds": {
+          "n": 12,
+          "mean": 0.22162885766665377,
+          "median": 0.2315214350000474,
+          "min": 0.15641620700000658,
+          "max": 0.266050026999892
+        },
+        "stage_wall_seconds_sum": {
+          "n": 12,
+          "mean": 9.517298997666671,
+          "median": 9.906187803000009,
+          "min": 7.0873928860000035,
+          "max": 11.127434370000003
+        },
+        "actor_valid_calls": {
+          "n": 12,
+          "mean": 216186.25,
+          "median": 214979.5,
+          "min": 211462.0,
+          "max": 224770.0
+        }
+      }
+    }
+  },
+  "per_run": [
+    {
+      "seed": 2026120501,
+      "arm": "JOINT",
+      "training_jobs": 80000,
+      "optimizer_updates": 626,
+      "actor_forward_rows": 400000,
+      "actor_valid_calls": 213499,
+      "sender_forward_rows": 80000,
+      "training_message_bytes": 240000,
+      "training_seconds": 8.908716808000094,
+      "evaluation_seconds": 0.2709083559999783,
+      "stage_wall_seconds_sum": 11.430671211000003,
+      "checkpoint_seconds_sum": 0.046291314000001194,
+      "evaluation_message_bytes": 1692,
+      "model_forward_calls": {
+        "training": {
+          "sender": 626,
+          "decoder": 626,
+          "actor": 3130,
+          "actor_rows_including_inactive": 400000,
+          "serialized_message_bytes": 240000
+        },
+        "evaluation": {
+          "sender": 49,
+          "decoder": 47,
+          "actor": 235,
+          "actor_rows_including_inactive": 2820,
+          "serialized_message_bytes": 1692
+        }
+      },
+      "hardware": {
+        "cpu": "Intel(R) Xeon(R) 6975P-C",
+        "python": "3.12.16",
+        "torch": "2.10.0+cpu",
+        "numpy": "2.3.5",
+        "device": "cpu",
+        "dtype": "float32",
+        "batch_size": 128,
+        "torch_threads": 1,
+        "torch_interop_threads": 1,
+        "clock_control": "uncontrolled",
+        "allocated_parameters": 111786,
+        "trainable_parameters": 111786
+      }
+    },
+    {
+      "seed": 2026120501,
+      "arm": "FS",
+      "training_jobs": 80000,
+      "optimizer_updates": 626,
+      "actor_forward_rows": 400000,
+      "actor_valid_calls": 239316,
+      "sender_forward_rows": 0,
+      "training_message_bytes": 320000,
+      "training_seconds": 5.487874577999975,
+      "evaluation_seconds": 0.16023876999994968,
+      "stage_wall_seconds_sum": 7.1380537279999885,
+      "checkpoint_seconds_sum": 0.025540681999984827,
+      "evaluation_message_bytes": 2256,
+      "model_forward_calls": {
+        "training": {
+          "sender": 0,
+          "decoder": 626,
+          "actor": 3130,
+          "actor_rows_including_inactive": 400000,
+          "serialized_message_bytes": 320000
+        },
+        "evaluation": {
+          "sender": 0,
+          "decoder": 47,
+          "actor": 235,
+          "actor_rows_including_inactive": 2820,
+          "serialized_message_bytes": 2256
+        }
+      },
+      "hardware": {
+        "cpu": "Intel(R) Xeon(R) 6975P-C",
+        "python": "3.12.16",
+        "torch": "2.10.0+cpu",
+        "numpy": "2.3.5",
+        "device": "cpu",
+        "dtype": "float32",
+        "batch_size": 128,
+        "torch_threads": 1,
+        "torch_interop_threads": 1,
+        "clock_control": "uncontrolled",
+        "allocated_parameters": 111786,
+        "trainable_parameters": 111592
+      }
+    },
+    {
+      "seed": 2026120501,
+      "arm": "NC",
+      "training_jobs": 80000,
+      "optimizer_updates": 626,
+      "actor_forward_rows": 400000,
+      "actor_valid_calls": 216141,
+      "sender_forward_rows": 0,
+      "training_message_bytes": 160000,
+      "training_seconds": 8.597568655000146,
+      "evaluation_seconds": 0.266050026999892,
+      "stage_wall_seconds_sum": 11.127434370000003,
+      "checkpoint_seconds_sum": 0.046370380000013256,
+      "evaluation_message_bytes": 1128,
+      "model_forward_calls": {
+        "training": {
+          "sender": 0,
+          "decoder": 626,
+          "actor": 3130,
+          "actor_rows_including_inactive": 400000,
+          "serialized_message_bytes": 160000
+        },
+        "evaluation": {
+          "sender": 0,
+          "decoder": 47,
+          "actor": 235,
+          "actor_rows_including_inactive": 2820,
+          "serialized_message_bytes": 1128
+        }
+      },
+      "hardware": {
+        "cpu": "Intel(R) Xeon(R) 6975P-C",
+        "python": "3.12.16",
+        "torch": "2.10.0+cpu",
+        "numpy": "2.3.5",
+        "device": "cpu",
+        "dtype": "float32",
+        "batch_size": 128,
+        "torch_threads": 1,
+        "torch_interop_threads": 1,
+        "clock_control": "uncontrolled",
+        "allocated_parameters": 111786,
+        "trainable_parameters": 111592
+      }
+    },
+    {
+      "seed": 2026120502,
+      "arm": "JOINT",
+      "training_jobs": 80000,
+      "optimizer_updates": 626,
+      "actor_forward_rows": 400000,
+      "actor_valid_calls": 222178,
+      "sender_forward_rows": 80000,
+      "training_message_bytes": 240000,
+      "training_seconds": 5.63267251499974,
+      "evaluation_seconds": 0.16101682199996503,
+      "stage_wall_seconds_sum": 7.386119799000028,
+      "checkpoint_seconds_sum": 0.026827909999980193,
+      "evaluation_message_bytes": 1692,
+      "model_forward_calls": {
+        "training": {
+          "sender": 626,
+          "decoder": 626,
+          "actor": 3130,
+          "actor_rows_including_inactive": 400000,
+          "serialized_message_bytes": 240000
+        },
+        "evaluation": {
+          "sender": 49,
+          "decoder": 47,
+          "actor": 235,
+          "actor_rows_including_inactive": 2820,
+          "serialized_message_bytes": 1692
+        }
+      },
+      "hardware": {
+        "cpu": "Intel(R) Xeon(R) 6975P-C",
+        "python": "3.12.16",
+        "torch": "2.10.0+cpu",
+        "numpy": "2.3.5",
+        "device": "cpu",
+        "dtype": "float32",
+        "batch_size": 128,
+        "torch_threads": 1,
+        "torch_interop_threads": 1,
+        "clock_control": "uncontrolled",
+        "allocated_parameters": 111786,
+        "trainable_parameters": 111786
+      }
+    },
+    {
+      "seed": 2026120502,
+      "arm": "FS",
+      "training_jobs": 80000,
+      "optimizer_updates": 626,
+      "actor_forward_rows": 400000,
+      "actor_valid_calls": 246058,
+      "sender_forward_rows": 0,
+      "training_message_bytes": 320000,
+      "training_seconds": 8.023936362999393,
+      "evaluation_seconds": 0.24383137100002727,
+      "stage_wall_seconds_sum": 10.451122734999956,
+      "checkpoint_seconds_sum": 0.040166358999982776,
+      "evaluation_message_bytes": 2256,
+      "model_forward_calls": {
+        "training": {
+          "sender": 0,
+          "decoder": 626,
+          "actor": 3130,
+          "actor_rows_including_inactive": 400000,
+          "serialized_message_bytes": 320000
+        },
+        "evaluation": {
+          "sender": 0,
+          "decoder": 47,
+          "actor": 235,
+          "actor_rows_including_inactive": 2820,
+          "serialized_message_bytes": 2256
+        }
+      },
+      "hardware": {
+        "cpu": "Intel(R) Xeon(R) 6975P-C",
+        "python": "3.12.16",
+        "torch": "2.10.0+cpu",
+        "numpy": "2.3.5",
+        "device": "cpu",
+        "dtype": "float32",
+        "batch_size": 128,
+        "torch_threads": 1,
+        "torch_interop_threads": 1,
+        "clock_control": "uncontrolled",
+        "allocated_parameters": 111786,
+        "trainable_parameters": 111592
+      }
+    },
+    {
+      "seed": 2026120502,
+      "arm": "NC",
+      "training_jobs": 80000,
+      "optimizer_updates": 626,
+      "actor_forward_rows": 400000,
+      "actor_valid_calls": 219978,
+      "sender_forward_rows": 0,
+      "training_message_bytes": 160000,
+      "training_seconds": 8.56164806600043,
+      "evaluation_seconds": 0.25513899000011975,
+      "stage_wall_seconds_sum": 11.07711267900001,
+      "checkpoint_seconds_sum": 0.0528532010000049,
+      "evaluation_message_bytes": 1128,
+      "model_forward_calls": {
+        "training": {
+          "sender": 0,
+          "decoder": 626,
+          "actor": 3130,
+          "actor_rows_including_inactive": 400000,
+          "serialized_message_bytes": 160000
+        },
+        "evaluation": {
+          "sender": 0,
+          "decoder": 47,
+          "actor": 235,
+          "actor_rows_including_inactive": 2820,
+          "serialized_message_bytes": 1128
+        }
+      },
+      "hardware": {
+        "cpu": "Intel(R) Xeon(R) 6975P-C",
+        "python": "3.12.16",
+        "torch": "2.10.0+cpu",
+        "numpy": "2.3.5",
+        "device": "cpu",
+        "dtype": "float32",
+        "batch_size": 128,
+        "torch_threads": 1,
+        "torch_interop_threads": 1,
+        "clock_control": "uncontrolled",
+        "allocated_parameters": 111786,
+        "trainable_parameters": 111592
+      }
+    },
+    {
+      "seed": 2026120503,
+      "arm": "JOINT",
+      "training_jobs": 80000,
+      "optimizer_updates": 626,
+      "actor_forward_rows": 400000,
+      "actor_valid_calls": 212367,
+      "sender_forward_rows": 80000,
+      "training_message_bytes": 240000,
+      "training_seconds": 6.20458720099947,
+      "evaluation_seconds": 0.19135748300004707,
+      "stage_wall_seconds_sum": 8.26861090600002,
+      "checkpoint_seconds_sum": 0.030595419000036372,
+      "evaluation_message_bytes": 1692,
+      "model_forward_calls": {
+        "training": {
+          "sender": 626,
+          "decoder": 626,
+          "actor": 3130,
+          "actor_rows_including_inactive": 400000,
+          "serialized_message_bytes": 240000
+        },
+        "evaluation": {
+          "sender": 49,
+          "decoder": 47,
+          "actor": 235,
+          "actor_rows_including_inactive": 2820,
+          "serialized_message_bytes": 1692
+        }
+      },
+      "hardware": {
+        "cpu": "Intel(R) Xeon(R) 6975P-C",
+        "python": "3.12.16",
+        "torch": "2.10.0+cpu",
+        "numpy": "2.3.5",
+        "device": "cpu",
+        "dtype": "float32",
+        "batch_size": 128,
+        "torch_threads": 1,
+        "torch_interop_threads": 1,
+        "clock_control": "uncontrolled",
+        "allocated_parameters": 111786,
+        "trainable_parameters": 111786
+      }
+    },
+    {
+      "seed": 2026120503,
+      "arm": "FS",
+      "training_jobs": 80000,
+      "optimizer_updates": 626,
+      "actor_forward_rows": 400000,
+      "actor_valid_calls": 237983,
+      "sender_forward_rows": 0,
+      "training_message_bytes": 320000,
+      "training_seconds": 6.952128530999602,
+      "evaluation_seconds": 0.20563459999991096,
+      "stage_wall_seconds_sum": 9.08270179699997,
+      "checkpoint_seconds_sum": 0.025783183000015697,
+      "evaluation_message_bytes": 2256,
+      "model_forward_calls": {
+        "training": {
+          "sender": 0,
+          "decoder": 626,
+          "actor": 3130,
+          "actor_rows_including_inactive": 400000,
+          "serialized_message_bytes": 320000
+        },
+        "evaluation": {
+          "sender": 0,
+          "decoder": 47,
+          "actor": 235,
+          "actor_rows_including_inactive": 2820,
+          "serialized_message_bytes": 2256
+        }
+      },
+      "hardware": {
+        "cpu": "Intel(R) Xeon(R) 6975P-C",
+        "python": "3.12.16",
+        "torch": "2.10.0+cpu",
+        "numpy": "2.3.5",
+        "device": "cpu",
+        "dtype": "float32",
+        "batch_size": 128,
+        "torch_threads": 1,
+        "torch_interop_threads": 1,
+        "clock_control": "uncontrolled",
+        "allocated_parameters": 111786,
+        "trainable_parameters": 111592
+      }
+    },
+    {
+      "seed": 2026120503,
+      "arm": "NC",
+      "training_jobs": 80000,
+      "optimizer_updates": 626,
+      "actor_forward_rows": 400000,
+      "actor_valid_calls": 211462,
+      "sender_forward_rows": 0,
+      "training_message_bytes": 160000,
+      "training_seconds": 6.737854429999658,
+      "evaluation_seconds": 0.20684102000001303,
+      "stage_wall_seconds_sum": 8.522923234999979,
+      "checkpoint_seconds_sum": 0.04443412700001659,
+      "evaluation_message_bytes": 1128,
+      "model_forward_calls": {
+        "training": {
+          "sender": 0,
+          "decoder": 626,
+          "actor": 3130,
+          "actor_rows_including_inactive": 400000,
+          "serialized_message_bytes": 160000
+        },
+        "evaluation": {
+          "sender": 0,
+          "decoder": 47,
+          "actor": 235,
+          "actor_rows_including_inactive": 2820,
+          "serialized_message_bytes": 1128
+        }
+      },
+      "hardware": {
+        "cpu": "Intel(R) Xeon(R) 6975P-C",
+        "python": "3.12.16",
+        "torch": "2.10.0+cpu",
+        "numpy": "2.3.5",
+        "device": "cpu",
+        "dtype": "float32",
+        "batch_size": 128,
+        "torch_threads": 1,
+        "torch_interop_threads": 1,
+        "clock_control": "uncontrolled",
+        "allocated_parameters": 111786,
+        "trainable_parameters": 111592
+      }
+    },
+    {
+      "seed": 2026120504,
+      "arm": "JOINT",
+      "training_jobs": 80000,
+      "optimizer_updates": 626,
+      "actor_forward_rows": 400000,
+      "actor_valid_calls": 218953,
+      "sender_forward_rows": 80000,
+      "training_message_bytes": 240000,
+      "training_seconds": 7.8578385079998725,
+      "evaluation_seconds": 0.23259790399990266,
+      "stage_wall_seconds_sum": 10.236430445999957,
+      "checkpoint_seconds_sum": 0.0376894839999693,
+      "evaluation_message_bytes": 1692,
+      "model_forward_calls": {
+        "training": {
+          "sender": 626,
+          "decoder": 626,
+          "actor": 3130,
+          "actor_rows_including_inactive": 400000,
+          "serialized_message_bytes": 240000
+        },
+        "evaluation": {
+          "sender": 49,
+          "decoder": 47,
+          "actor": 235,
+          "actor_rows_including_inactive": 2820,
+          "serialized_message_bytes": 1692
+        }
+      },
+      "hardware": {
+        "cpu": "Intel(R) Xeon(R) 6975P-C",
+        "python": "3.12.16",
+        "torch": "2.10.0+cpu",
+        "numpy": "2.3.5",
+        "device": "cpu",
+        "dtype": "float32",
+        "batch_size": 128,
+        "torch_threads": 1,
+        "torch_interop_threads": 1,
+        "clock_control": "uncontrolled",
+        "allocated_parameters": 111786,
+        "trainable_parameters": 111786
+      }
+    },
+    {
+      "seed": 2026120504,
+      "arm": "FS",
+      "training_jobs": 80000,
+      "optimizer_updates": 626,
+      "actor_forward_rows": 400000,
+      "actor_valid_calls": 244715,
+      "sender_forward_rows": 0,
+      "training_message_bytes": 320000,
+      "training_seconds": 6.165561617000236,
+      "evaluation_seconds": 0.18900959900003045,
+      "stage_wall_seconds_sum": 7.982545423000005,
+      "checkpoint_seconds_sum": 0.030373205000017833,
+      "evaluation_message_bytes": 2256,
+      "model_forward_calls": {
+        "training": {
+          "sender": 0,
+          "decoder": 626,
+          "actor": 3130,
+          "actor_rows_including_inactive": 400000,
+          "serialized_message_bytes": 320000
+        },
+        "evaluation": {
+          "sender": 0,
+          "decoder": 47,
+          "actor": 235,
+          "actor_rows_including_inactive": 2820,
+          "serialized_message_bytes": 2256
+        }
+      },
+      "hardware": {
+        "cpu": "Intel(R) Xeon(R) 6975P-C",
+        "python": "3.12.16",
+        "torch": "2.10.0+cpu",
+        "numpy": "2.3.5",
+        "device": "cpu",
+        "dtype": "float32",
+        "batch_size": 128,
+        "torch_threads": 1,
+        "torch_interop_threads": 1,
+        "clock_control": "uncontrolled",
+        "allocated_parameters": 111786,
+        "trainable_parameters": 111592
+      }
+    },
+    {
+      "seed": 2026120504,
+      "arm": "NC",
+      "training_jobs": 80000,
+      "optimizer_updates": 626,
+      "actor_forward_rows": 400000,
+      "actor_valid_calls": 221853,
+      "sender_forward_rows": 0,
+      "training_message_bytes": 160000,
+      "training_seconds": 8.304305020999408,
+      "evaluation_seconds": 0.25454738400000565,
+      "stage_wall_seconds_sum": 10.85185455300001,
+      "checkpoint_seconds_sum": 0.043938335999996525,
+      "evaluation_message_bytes": 1128,
+      "model_forward_calls": {
+        "training": {
+          "sender": 0,
+          "decoder": 626,
+          "actor": 3130,
+          "actor_rows_including_inactive": 400000,
+          "serialized_message_bytes": 160000
+        },
+        "evaluation": {
+          "sender": 0,
+          "decoder": 47,
+          "actor": 235,
+          "actor_rows_including_inactive": 2820,
+          "serialized_message_bytes": 1128
+        }
+      },
+      "hardware": {
+        "cpu": "Intel(R) Xeon(R) 6975P-C",
+        "python": "3.12.16",
+        "torch": "2.10.0+cpu",
+        "numpy": "2.3.5",
+        "device": "cpu",
+        "dtype": "float32",
+        "batch_size": 128,
+        "torch_threads": 1,
+        "torch_interop_threads": 1,
+        "clock_control": "uncontrolled",
+        "allocated_parameters": 111786,
+        "trainable_parameters": 111592
+      }
+    },
+    {
+      "seed": 2026120505,
+      "arm": "JOINT",
+      "training_jobs": 80000,
+      "optimizer_updates": 626,
+      "actor_forward_rows": 400000,
+      "actor_valid_calls": 215802,
+      "sender_forward_rows": 80000,
+      "training_message_bytes": 240000,
+      "training_seconds": 8.01614946300009,
+      "evaluation_seconds": 0.23694915199979505,
+      "stage_wall_seconds_sum": 10.254851860999963,
+      "checkpoint_seconds_sum": 0.04695254500001056,
+      "evaluation_message_bytes": 1692,
+      "model_forward_calls": {
+        "training": {
+          "sender": 626,
+          "decoder": 626,
+          "actor": 3130,
+          "actor_rows_including_inactive": 400000,
+          "serialized_message_bytes": 240000
+        },
+        "evaluation": {
+          "sender": 49,
+          "decoder": 47,
+          "actor": 235,
+          "actor_rows_including_inactive": 2820,
+          "serialized_message_bytes": 1692
+        }
+      },
+      "hardware": {
+        "cpu": "Intel(R) Xeon(R) 6975P-C",
+        "python": "3.12.16",
+        "torch": "2.10.0+cpu",
+        "numpy": "2.3.5",
+        "device": "cpu",
+        "dtype": "float32",
+        "batch_size": 128,
+        "torch_threads": 1,
+        "torch_interop_threads": 1,
+        "clock_control": "uncontrolled",
+        "allocated_parameters": 111786,
+        "trainable_parameters": 111786
+      }
+    },
+    {
+      "seed": 2026120505,
+      "arm": "FS",
+      "training_jobs": 80000,
+      "optimizer_updates": 626,
+      "actor_forward_rows": 400000,
+      "actor_valid_calls": 244133,
+      "sender_forward_rows": 0,
+      "training_message_bytes": 320000,
+      "training_seconds": 6.018987053999211,
+      "evaluation_seconds": 0.1839563160000921,
+      "stage_wall_seconds_sum": 7.726509520000008,
+      "checkpoint_seconds_sum": 0.02971848199999272,
+      "evaluation_message_bytes": 2256,
+      "model_forward_calls": {
+        "training": {
+          "sender": 0,
+          "decoder": 626,
+          "actor": 3130,
+          "actor_rows_including_inactive": 400000,
+          "serialized_message_bytes": 320000
+        },
+        "evaluation": {
+          "sender": 0,
+          "decoder": 47,
+          "actor": 235,
+          "actor_rows_including_inactive": 2820,
+          "serialized_message_bytes": 2256
+        }
+      },
+      "hardware": {
+        "cpu": "Intel(R) Xeon(R) 6975P-C",
+        "python": "3.12.16",
+        "torch": "2.10.0+cpu",
+        "numpy": "2.3.5",
+        "device": "cpu",
+        "dtype": "float32",
+        "batch_size": 128,
+        "torch_threads": 1,
+        "torch_interop_threads": 1,
+        "clock_control": "uncontrolled",
+        "allocated_parameters": 111786,
+        "trainable_parameters": 111592
+      }
+    },
+    {
+      "seed": 2026120505,
+      "arm": "NC",
+      "training_jobs": 80000,
+      "optimizer_updates": 626,
+      "actor_forward_rows": 400000,
+      "actor_valid_calls": 213818,
+      "sender_forward_rows": 0,
+      "training_message_bytes": 160000,
+      "training_seconds": 7.483919813999989,
+      "evaluation_seconds": 0.22721337699979927,
+      "stage_wall_seconds_sum": 9.664397149000024,
+      "checkpoint_seconds_sum": 0.03991176000002383,
+      "evaluation_message_bytes": 1128,
+      "model_forward_calls": {
+        "training": {
+          "sender": 0,
+          "decoder": 626,
+          "actor": 3130,
+          "actor_rows_including_inactive": 400000,
+          "serialized_message_bytes": 160000
+        },
+        "evaluation": {
+          "sender": 0,
+          "decoder": 47,
+          "actor": 235,
+          "actor_rows_including_inactive": 2820,
+          "serialized_message_bytes": 1128
+        }
+      },
+      "hardware": {
+        "cpu": "Intel(R) Xeon(R) 6975P-C",
+        "python": "3.12.16",
+        "torch": "2.10.0+cpu",
+        "numpy": "2.3.5",
+        "device": "cpu",
+        "dtype": "float32",
+        "batch_size": 128,
+        "torch_threads": 1,
+        "torch_interop_threads": 1,
+        "clock_control": "uncontrolled",
+        "allocated_parameters": 111786,
+        "trainable_parameters": 111592
+      }
+    },
+    {
+      "seed": 2026120506,
+      "arm": "JOINT",
+      "training_jobs": 80000,
+      "optimizer_updates": 626,
+      "actor_forward_rows": 400000,
+      "actor_valid_calls": 209688,
+      "sender_forward_rows": 80000,
+      "training_message_bytes": 240000,
+      "training_seconds": 8.507575475000522,
+      "evaluation_seconds": 0.2627325429999985,
+      "stage_wall_seconds_sum": 11.065516494999997,
+      "checkpoint_seconds_sum": 0.04295852300003844,
+      "evaluation_message_bytes": 1692,
+      "model_forward_calls": {
+        "training": {
+          "sender": 626,
+          "decoder": 626,
+          "actor": 3130,
+          "actor_rows_including_inactive": 400000,
+          "serialized_message_bytes": 240000
+        },
+        "evaluation": {
+          "sender": 49,
+          "decoder": 47,
+          "actor": 235,
+          "actor_rows_including_inactive": 2820,
+          "serialized_message_bytes": 1692
+        }
+      },
+      "hardware": {
+        "cpu": "Intel(R) Xeon(R) 6975P-C",
+        "python": "3.12.16",
+        "torch": "2.10.0+cpu",
+        "numpy": "2.3.5",
+        "device": "cpu",
+        "dtype": "float32",
+        "batch_size": 128,
+        "torch_threads": 1,
+        "torch_interop_threads": 1,
+        "clock_control": "uncontrolled",
+        "allocated_parameters": 111786,
+        "trainable_parameters": 111786
+      }
+    },
+    {
+      "seed": 2026120506,
+      "arm": "FS",
+      "training_jobs": 80000,
+      "optimizer_updates": 626,
+      "actor_forward_rows": 400000,
+      "actor_valid_calls": 242923,
+      "sender_forward_rows": 0,
+      "training_message_bytes": 320000,
+      "training_seconds": 6.112896487999393,
+      "evaluation_seconds": 0.18837712999990686,
+      "stage_wall_seconds_sum": 8.173046903999989,
+      "checkpoint_seconds_sum": 0.03125415299996348,
+      "evaluation_message_bytes": 2256,
+      "model_forward_calls": {
+        "training": {
+          "sender": 0,
+          "decoder": 626,
+          "actor": 3130,
+          "actor_rows_including_inactive": 400000,
+          "serialized_message_bytes": 320000
+        },
+        "evaluation": {
+          "sender": 0,
+          "decoder": 47,
+          "actor": 235,
+          "actor_rows_including_inactive": 2820,
+          "serialized_message_bytes": 2256
+        }
+      },
+      "hardware": {
+        "cpu": "Intel(R) Xeon(R) 6975P-C",
+        "python": "3.12.16",
+        "torch": "2.10.0+cpu",
+        "numpy": "2.3.5",
+        "device": "cpu",
+        "dtype": "float32",
+        "batch_size": 128,
+        "torch_threads": 1,
+        "torch_interop_threads": 1,
+        "clock_control": "uncontrolled",
+        "allocated_parameters": 111786,
+        "trainable_parameters": 111592
+      }
+    },
+    {
+      "seed": 2026120506,
+      "arm": "NC",
+      "training_jobs": 80000,
+      "optimizer_updates": 626,
+      "actor_forward_rows": 400000,
+      "actor_valid_calls": 212214,
+      "sender_forward_rows": 0,
+      "training_message_bytes": 160000,
+      "training_seconds": 5.4256389110007035,
+      "evaluation_seconds": 0.15641620700000658,
+      "stage_wall_seconds_sum": 7.0873928860000035,
+      "checkpoint_seconds_sum": 0.02539764299999092,
+      "evaluation_message_bytes": 1128,
+      "model_forward_calls": {
+        "training": {
+          "sender": 0,
+          "decoder": 626,
+          "actor": 3130,
+          "actor_rows_including_inactive": 400000,
+          "serialized_message_bytes": 160000
+        },
+        "evaluation": {
+          "sender": 0,
+          "decoder": 47,
+          "actor": 235,
+          "actor_rows_including_inactive": 2820,
+          "serialized_message_bytes": 1128
+        }
+      },
+      "hardware": {
+        "cpu": "Intel(R) Xeon(R) 6975P-C",
+        "python": "3.12.16",
+        "torch": "2.10.0+cpu",
+        "numpy": "2.3.5",
+        "device": "cpu",
+        "dtype": "float32",
+        "batch_size": 128,
+        "torch_threads": 1,
+        "torch_interop_threads": 1,
+        "clock_control": "uncontrolled",
+        "allocated_parameters": 111786,
+        "trainable_parameters": 111592
+      }
+    },
+    {
+      "seed": 2026120507,
+      "arm": "JOINT",
+      "training_jobs": 80000,
+      "optimizer_updates": 626,
+      "actor_forward_rows": 400000,
+      "actor_valid_calls": 212649,
+      "sender_forward_rows": 80000,
+      "training_message_bytes": 240000,
+      "training_seconds": 8.551570145999904,
+      "evaluation_seconds": 0.2624100759999237,
+      "stage_wall_seconds_sum": 11.064576034999988,
+      "checkpoint_seconds_sum": 0.04594740800001773,
+      "evaluation_message_bytes": 1692,
+      "model_forward_calls": {
+        "training": {
+          "sender": 626,
+          "decoder": 626,
+          "actor": 3130,
+          "actor_rows_including_inactive": 400000,
+          "serialized_message_bytes": 240000
+        },
+        "evaluation": {
+          "sender": 49,
+          "decoder": 47,
+          "actor": 235,
+          "actor_rows_including_inactive": 2820,
+          "serialized_message_bytes": 1692
+        }
+      },
+      "hardware": {
+        "cpu": "Intel(R) Xeon(R) 6975P-C",
+        "python": "3.12.16",
+        "torch": "2.10.0+cpu",
+        "numpy": "2.3.5",
+        "device": "cpu",
+        "dtype": "float32",
+        "batch_size": 128,
+        "torch_threads": 1,
+        "torch_interop_threads": 1,
+        "clock_control": "uncontrolled",
+        "allocated_parameters": 111786,
+        "trainable_parameters": 111786
+      }
+    },
+    {
+      "seed": 2026120507,
+      "arm": "FS",
+      "training_jobs": 80000,
+      "optimizer_updates": 626,
+      "actor_forward_rows": 400000,
+      "actor_valid_calls": 244479,
+      "sender_forward_rows": 0,
+      "training_message_bytes": 320000,
+      "training_seconds": 7.705042044000351,
+      "evaluation_seconds": 0.23117407999995976,
+      "stage_wall_seconds_sum": 9.91499344899998,
+      "checkpoint_seconds_sum": 0.03867557800001009,
+      "evaluation_message_bytes": 2256,
+      "model_forward_calls": {
+        "training": {
+          "sender": 0,
+          "decoder": 626,
+          "actor": 3130,
+          "actor_rows_including_inactive": 400000,
+          "serialized_message_bytes": 320000
+        },
+        "evaluation": {
+          "sender": 0,
+          "decoder": 47,
+          "actor": 235,
+          "actor_rows_including_inactive": 2820,
+          "serialized_message_bytes": 2256
+        }
+      },
+      "hardware": {
+        "cpu": "Intel(R) Xeon(R) 6975P-C",
+        "python": "3.12.16",
+        "torch": "2.10.0+cpu",
+        "numpy": "2.3.5",
+        "device": "cpu",
+        "dtype": "float32",
+        "batch_size": 128,
+        "torch_threads": 1,
+        "torch_interop_threads": 1,
+        "clock_control": "uncontrolled",
+        "allocated_parameters": 111786,
+        "trainable_parameters": 111592
+      }
+    },
+    {
+      "seed": 2026120507,
+      "arm": "NC",
+      "training_jobs": 80000,
+      "optimizer_updates": 626,
+      "actor_forward_rows": 400000,
+      "actor_valid_calls": 213040,
+      "sender_forward_rows": 0,
+      "training_message_bytes": 160000,
+      "training_seconds": 6.05560969400014,
+      "evaluation_seconds": 0.1858803329998011,
+      "stage_wall_seconds_sum": 8.111316466999966,
+      "checkpoint_seconds_sum": 0.0297841960000369,
+      "evaluation_message_bytes": 1128,
+      "model_forward_calls": {
+        "training": {
+          "sender": 0,
+          "decoder": 626,
+          "actor": 3130,
+          "actor_rows_including_inactive": 400000,
+          "serialized_message_bytes": 160000
+        },
+        "evaluation": {
+          "sender": 0,
+          "decoder": 47,
+          "actor": 235,
+          "actor_rows_including_inactive": 2820,
+          "serialized_message_bytes": 1128
+        }
+      },
+      "hardware": {
+        "cpu": "Intel(R) Xeon(R) 6975P-C",
+        "python": "3.12.16",
+        "torch": "2.10.0+cpu",
+        "numpy": "2.3.5",
+        "device": "cpu",
+        "dtype": "float32",
+        "batch_size": 128,
+        "torch_threads": 1,
+        "torch_interop_threads": 1,
+        "clock_control": "uncontrolled",
+        "allocated_parameters": 111786,
+        "trainable_parameters": 111592
+      }
+    },
+    {
+      "seed": 2026120508,
+      "arm": "JOINT",
+      "training_jobs": 80000,
+      "optimizer_updates": 626,
+      "actor_forward_rows": 400000,
+      "actor_valid_calls": 223941,
+      "sender_forward_rows": 80000,
+      "training_message_bytes": 240000,
+      "training_seconds": 7.960376996999145,
+      "evaluation_seconds": 0.23402492500028416,
+      "stage_wall_seconds_sum": 10.134528915000004,
+      "checkpoint_seconds_sum": 0.04141075499998692,
+      "evaluation_message_bytes": 1692,
+      "model_forward_calls": {
+        "training": {
+          "sender": 626,
+          "decoder": 626,
+          "actor": 3130,
+          "actor_rows_including_inactive": 400000,
+          "serialized_message_bytes": 240000
+        },
+        "evaluation": {
+          "sender": 49,
+          "decoder": 47,
+          "actor": 235,
+          "actor_rows_including_inactive": 2820,
+          "serialized_message_bytes": 1692
+        }
+      },
+      "hardware": {
+        "cpu": "Intel(R) Xeon(R) 6975P-C",
+        "python": "3.12.16",
+        "torch": "2.10.0+cpu",
+        "numpy": "2.3.5",
+        "device": "cpu",
+        "dtype": "float32",
+        "batch_size": 128,
+        "torch_threads": 1,
+        "torch_interop_threads": 1,
+        "clock_control": "uncontrolled",
+        "allocated_parameters": 111786,
+        "trainable_parameters": 111786
+      }
+    },
+    {
+      "seed": 2026120508,
+      "arm": "FS",
+      "training_jobs": 80000,
+      "optimizer_updates": 626,
+      "actor_forward_rows": 400000,
+      "actor_valid_calls": 252286,
+      "sender_forward_rows": 0,
+      "training_message_bytes": 320000,
+      "training_seconds": 6.735067590000483,
+      "evaluation_seconds": 0.20513569999997117,
+      "stage_wall_seconds_sum": 9.145065709000022,
+      "checkpoint_seconds_sum": 0.030163594999947918,
+      "evaluation_message_bytes": 2256,
+      "model_forward_calls": {
+        "training": {
+          "sender": 0,
+          "decoder": 626,
+          "actor": 3130,
+          "actor_rows_including_inactive": 400000,
+          "serialized_message_bytes": 320000
+        },
+        "evaluation": {
+          "sender": 0,
+          "decoder": 47,
+          "actor": 235,
+          "actor_rows_including_inactive": 2820,
+          "serialized_message_bytes": 2256
+        }
+      },
+      "hardware": {
+        "cpu": "Intel(R) Xeon(R) 6975P-C",
+        "python": "3.12.16",
+        "torch": "2.10.0+cpu",
+        "numpy": "2.3.5",
+        "device": "cpu",
+        "dtype": "float32",
+        "batch_size": 128,
+        "torch_threads": 1,
+        "torch_interop_threads": 1,
+        "clock_control": "uncontrolled",
+        "allocated_parameters": 111786,
+        "trainable_parameters": 111592
+      }
+    },
+    {
+      "seed": 2026120508,
+      "arm": "NC",
+      "training_jobs": 80000,
+      "optimizer_updates": 626,
+      "actor_forward_rows": 400000,
+      "actor_valid_calls": 224770,
+      "sender_forward_rows": 0,
+      "training_message_bytes": 160000,
+      "training_seconds": 7.581913270000911,
+      "evaluation_seconds": 0.23606068899997013,
+      "stage_wall_seconds_sum": 9.773587841000023,
+      "checkpoint_seconds_sum": 0.040573290999958544,
+      "evaluation_message_bytes": 1128,
+      "model_forward_calls": {
+        "training": {
+          "sender": 0,
+          "decoder": 626,
+          "actor": 3130,
+          "actor_rows_including_inactive": 400000,
+          "serialized_message_bytes": 160000
+        },
+        "evaluation": {
+          "sender": 0,
+          "decoder": 47,
+          "actor": 235,
+          "actor_rows_including_inactive": 2820,
+          "serialized_message_bytes": 1128
+        }
+      },
+      "hardware": {
+        "cpu": "Intel(R) Xeon(R) 6975P-C",
+        "python": "3.12.16",
+        "torch": "2.10.0+cpu",
+        "numpy": "2.3.5",
+        "device": "cpu",
+        "dtype": "float32",
+        "batch_size": 128,
+        "torch_threads": 1,
+        "torch_interop_threads": 1,
+        "clock_control": "uncontrolled",
+        "allocated_parameters": 111786,
+        "trainable_parameters": 111592
+      }
+    },
+    {
+      "seed": 2026120509,
+      "arm": "JOINT",
+      "training_jobs": 80000,
+      "optimizer_updates": 626,
+      "actor_forward_rows": 400000,
+      "actor_valid_calls": 221397,
+      "sender_forward_rows": 80000,
+      "training_message_bytes": 240000,
+      "training_seconds": 5.630077778999691,
+      "evaluation_seconds": 0.15998687300023562,
+      "stage_wall_seconds_sum": 7.574430948000014,
+      "checkpoint_seconds_sum": 0.026793635999979415,
+      "evaluation_message_bytes": 1692,
+      "model_forward_calls": {
+        "training": {
+          "sender": 626,
+          "decoder": 626,
+          "actor": 3130,
+          "actor_rows_including_inactive": 400000,
+          "serialized_message_bytes": 240000
+        },
+        "evaluation": {
+          "sender": 49,
+          "decoder": 47,
+          "actor": 235,
+          "actor_rows_including_inactive": 2820,
+          "serialized_message_bytes": 1692
+        }
+      },
+      "hardware": {
+        "cpu": "Intel(R) Xeon(R) 6975P-C",
+        "python": "3.12.16",
+        "torch": "2.10.0+cpu",
+        "numpy": "2.3.5",
+        "device": "cpu",
+        "dtype": "float32",
+        "batch_size": 128,
+        "torch_threads": 1,
+        "torch_interop_threads": 1,
+        "clock_control": "uncontrolled",
+        "allocated_parameters": 111786,
+        "trainable_parameters": 111786
+      }
+    },
+    {
+      "seed": 2026120509,
+      "arm": "FS",
+      "training_jobs": 80000,
+      "optimizer_updates": 626,
+      "actor_forward_rows": 400000,
+      "actor_valid_calls": 244789,
+      "sender_forward_rows": 0,
+      "training_message_bytes": 320000,
+      "training_seconds": 8.604027885000193,
+      "evaluation_seconds": 0.2670619159998182,
+      "stage_wall_seconds_sum": 11.09633932899996,
+      "checkpoint_seconds_sum": 0.04472161700005017,
+      "evaluation_message_bytes": 2256,
+      "model_forward_calls": {
+        "training": {
+          "sender": 0,
+          "decoder": 626,
+          "actor": 3130,
+          "actor_rows_including_inactive": 400000,
+          "serialized_message_bytes": 320000
+        },
+        "evaluation": {
+          "sender": 0,
+          "decoder": 47,
+          "actor": 235,
+          "actor_rows_including_inactive": 2820,
+          "serialized_message_bytes": 2256
+        }
+      },
+      "hardware": {
+        "cpu": "Intel(R) Xeon(R) 6975P-C",
+        "python": "3.12.16",
+        "torch": "2.10.0+cpu",
+        "numpy": "2.3.5",
+        "device": "cpu",
+        "dtype": "float32",
+        "batch_size": 128,
+        "torch_threads": 1,
+        "torch_interop_threads": 1,
+        "clock_control": "uncontrolled",
+        "allocated_parameters": 111786,
+        "trainable_parameters": 111592
+      }
+    },
+    {
+      "seed": 2026120509,
+      "arm": "NC",
+      "training_jobs": 80000,
+      "optimizer_updates": 626,
+      "actor_forward_rows": 400000,
+      "actor_valid_calls": 218500,
+      "sender_forward_rows": 0,
+      "training_message_bytes": 160000,
+      "training_seconds": 7.844636609000588,
+      "evaluation_seconds": 0.2304879449999362,
+      "stage_wall_seconds_sum": 10.038787764999995,
+      "checkpoint_seconds_sum": 0.04112635700005285,
+      "evaluation_message_bytes": 1128,
+      "model_forward_calls": {
+        "training": {
+          "sender": 0,
+          "decoder": 626,
+          "actor": 3130,
+          "actor_rows_including_inactive": 400000,
+          "serialized_message_bytes": 160000
+        },
+        "evaluation": {
+          "sender": 0,
+          "decoder": 47,
+          "actor": 235,
+          "actor_rows_including_inactive": 2820,
+          "serialized_message_bytes": 1128
+        }
+      },
+      "hardware": {
+        "cpu": "Intel(R) Xeon(R) 6975P-C",
+        "python": "3.12.16",
+        "torch": "2.10.0+cpu",
+        "numpy": "2.3.5",
+        "device": "cpu",
+        "dtype": "float32",
+        "batch_size": 128,
+        "torch_threads": 1,
+        "torch_interop_threads": 1,
+        "clock_control": "uncontrolled",
+        "allocated_parameters": 111786,
+        "trainable_parameters": 111592
+      }
+    },
+    {
+      "seed": 2026120510,
+      "arm": "JOINT",
+      "training_jobs": 80000,
+      "optimizer_updates": 626,
+      "actor_forward_rows": 400000,
+      "actor_valid_calls": 213040,
+      "sender_forward_rows": 80000,
+      "training_message_bytes": 240000,
+      "training_seconds": 6.297538595999896,
+      "evaluation_seconds": 0.18745424400006527,
+      "stage_wall_seconds_sum": 8.366387075000063,
+      "checkpoint_seconds_sum": 0.030352504999967778,
+      "evaluation_message_bytes": 1692,
+      "model_forward_calls": {
+        "training": {
+          "sender": 626,
+          "decoder": 626,
+          "actor": 3130,
+          "actor_rows_including_inactive": 400000,
+          "serialized_message_bytes": 240000
+        },
+        "evaluation": {
+          "sender": 49,
+          "decoder": 47,
+          "actor": 235,
+          "actor_rows_including_inactive": 2820,
+          "serialized_message_bytes": 1692
+        }
+      },
+      "hardware": {
+        "cpu": "Intel(R) Xeon(R) 6975P-C",
+        "python": "3.12.16",
+        "torch": "2.10.0+cpu",
+        "numpy": "2.3.5",
+        "device": "cpu",
+        "dtype": "float32",
+        "batch_size": 128,
+        "torch_threads": 1,
+        "torch_interop_threads": 1,
+        "clock_control": "uncontrolled",
+        "allocated_parameters": 111786,
+        "trainable_parameters": 111786
+      }
+    },
+    {
+      "seed": 2026120510,
+      "arm": "FS",
+      "training_jobs": 80000,
+      "optimizer_updates": 626,
+      "actor_forward_rows": 400000,
+      "actor_valid_calls": 245659,
+      "sender_forward_rows": 0,
+      "training_message_bytes": 320000,
+      "training_seconds": 7.968952597000225,
+      "evaluation_seconds": 0.24150734100015825,
+      "stage_wall_seconds_sum": 10.119377743000001,
+      "checkpoint_seconds_sum": 0.04373120600001812,
+      "evaluation_message_bytes": 2256,
+      "model_forward_calls": {
+        "training": {
+          "sender": 0,
+          "decoder": 626,
+          "actor": 3130,
+          "actor_rows_including_inactive": 400000,
+          "serialized_message_bytes": 320000
+        },
+        "evaluation": {
+          "sender": 0,
+          "decoder": 47,
+          "actor": 235,
+          "actor_rows_including_inactive": 2820,
+          "serialized_message_bytes": 2256
+        }
+      },
+      "hardware": {
+        "cpu": "Intel(R) Xeon(R) 6975P-C",
+        "python": "3.12.16",
+        "torch": "2.10.0+cpu",
+        "numpy": "2.3.5",
+        "device": "cpu",
+        "dtype": "float32",
+        "batch_size": 128,
+        "torch_threads": 1,
+        "torch_interop_threads": 1,
+        "clock_control": "uncontrolled",
+        "allocated_parameters": 111786,
+        "trainable_parameters": 111592
+      }
+    },
+    {
+      "seed": 2026120510,
+      "arm": "NC",
+      "training_jobs": 80000,
+      "optimizer_updates": 626,
+      "actor_forward_rows": 400000,
+      "actor_valid_calls": 211725,
+      "sender_forward_rows": 0,
+      "training_message_bytes": 160000,
+      "training_seconds": 8.383387230998494,
+      "evaluation_seconds": 0.25186684600012654,
+      "stage_wall_seconds_sum": 10.667985276000024,
+      "checkpoint_seconds_sum": 0.04570113099995865,
+      "evaluation_message_bytes": 1128,
+      "model_forward_calls": {
+        "training": {
+          "sender": 0,
+          "decoder": 626,
+          "actor": 3130,
+          "actor_rows_including_inactive": 400000,
+          "serialized_message_bytes": 160000
+        },
+        "evaluation": {
+          "sender": 0,
+          "decoder": 47,
+          "actor": 235,
+          "actor_rows_including_inactive": 2820,
+          "serialized_message_bytes": 1128
+        }
+      },
+      "hardware": {
+        "cpu": "Intel(R) Xeon(R) 6975P-C",
+        "python": "3.12.16",
+        "torch": "2.10.0+cpu",
+        "numpy": "2.3.5",
+        "device": "cpu",
+        "dtype": "float32",
+        "batch_size": 128,
+        "torch_threads": 1,
+        "torch_interop_threads": 1,
+        "clock_control": "uncontrolled",
+        "allocated_parameters": 111786,
+        "trainable_parameters": 111592
+      }
+    },
+    {
+      "seed": 2026120511,
+      "arm": "JOINT",
+      "training_jobs": 80000,
+      "optimizer_updates": 626,
+      "actor_forward_rows": 400000,
+      "actor_valid_calls": 218795,
+      "sender_forward_rows": 80000,
+      "training_message_bytes": 240000,
+      "training_seconds": 6.253797578999269,
+      "evaluation_seconds": 0.18736154499984536,
+      "stage_wall_seconds_sum": 8.307548869000016,
+      "checkpoint_seconds_sum": 0.029773615000010523,
+      "evaluation_message_bytes": 1692,
+      "model_forward_calls": {
+        "training": {
+          "sender": 626,
+          "decoder": 626,
+          "actor": 3130,
+          "actor_rows_including_inactive": 400000,
+          "serialized_message_bytes": 240000
+        },
+        "evaluation": {
+          "sender": 49,
+          "decoder": 47,
+          "actor": 235,
+          "actor_rows_including_inactive": 2820,
+          "serialized_message_bytes": 1692
+        }
+      },
+      "hardware": {
+        "cpu": "Intel(R) Xeon(R) 6975P-C",
+        "python": "3.12.16",
+        "torch": "2.10.0+cpu",
+        "numpy": "2.3.5",
+        "device": "cpu",
+        "dtype": "float32",
+        "batch_size": 128,
+        "torch_threads": 1,
+        "torch_interop_threads": 1,
+        "clock_control": "uncontrolled",
+        "allocated_parameters": 111786,
+        "trainable_parameters": 111786
+      }
+    },
+    {
+      "seed": 2026120511,
+      "arm": "FS",
+      "training_jobs": 80000,
+      "optimizer_updates": 626,
+      "actor_forward_rows": 400000,
+      "actor_valid_calls": 245733,
+      "sender_forward_rows": 0,
+      "training_message_bytes": 320000,
+      "training_seconds": 5.61452682999996,
+      "evaluation_seconds": 0.16635649700012323,
+      "stage_wall_seconds_sum": 7.287667182000007,
+      "checkpoint_seconds_sum": 0.02631646300002899,
+      "evaluation_message_bytes": 2256,
+      "model_forward_calls": {
+        "training": {
+          "sender": 0,
+          "decoder": 626,
+          "actor": 3130,
+          "actor_rows_including_inactive": 400000,
+          "serialized_message_bytes": 320000
+        },
+        "evaluation": {
+          "sender": 0,
+          "decoder": 47,
+          "actor": 235,
+          "actor_rows_including_inactive": 2820,
+          "serialized_message_bytes": 2256
+        }
+      },
+      "hardware": {
+        "cpu": "Intel(R) Xeon(R) 6975P-C",
+        "python": "3.12.16",
+        "torch": "2.10.0+cpu",
+        "numpy": "2.3.5",
+        "device": "cpu",
+        "dtype": "float32",
+        "batch_size": 128,
+        "torch_threads": 1,
+        "torch_interop_threads": 1,
+        "clock_control": "uncontrolled",
+        "allocated_parameters": 111786,
+        "trainable_parameters": 111592
+      }
+    },
+    {
+      "seed": 2026120511,
+      "arm": "NC",
+      "training_jobs": 80000,
+      "optimizer_updates": 626,
+      "actor_forward_rows": 400000,
+      "actor_valid_calls": 218615,
+      "sender_forward_rows": 0,
+      "training_message_bytes": 160000,
+      "training_seconds": 7.691578666998851,
+      "evaluation_seconds": 0.23255492500015862,
+      "stage_wall_seconds_sum": 10.099475589000008,
+      "checkpoint_seconds_sum": 0.04006443599999443,
+      "evaluation_message_bytes": 1128,
+      "model_forward_calls": {
+        "training": {
+          "sender": 0,
+          "decoder": 626,
+          "actor": 3130,
+          "actor_rows_including_inactive": 400000,
+          "serialized_message_bytes": 160000
+        },
+        "evaluation": {
+          "sender": 0,
+          "decoder": 47,
+          "actor": 235,
+          "actor_rows_including_inactive": 2820,
+          "serialized_message_bytes": 1128
+        }
+      },
+      "hardware": {
+        "cpu": "Intel(R) Xeon(R) 6975P-C",
+        "python": "3.12.16",
+        "torch": "2.10.0+cpu",
+        "numpy": "2.3.5",
+        "device": "cpu",
+        "dtype": "float32",
+        "batch_size": 128,
+        "torch_threads": 1,
+        "torch_interop_threads": 1,
+        "clock_control": "uncontrolled",
+        "allocated_parameters": 111786,
+        "trainable_parameters": 111592
+      }
+    },
+    {
+      "seed": 2026120512,
+      "arm": "JOINT",
+      "training_jobs": 80000,
+      "optimizer_updates": 626,
+      "actor_forward_rows": 400000,
+      "actor_valid_calls": 214343,
+      "sender_forward_rows": 80000,
+      "training_message_bytes": 240000,
+      "training_seconds": 8.606134537000145,
+      "evaluation_seconds": 0.2618471720000457,
+      "stage_wall_seconds_sum": 10.840631422000001,
+      "checkpoint_seconds_sum": 0.04114062999994417,
+      "evaluation_message_bytes": 1692,
+      "model_forward_calls": {
+        "training": {
+          "sender": 626,
+          "decoder": 626,
+          "actor": 3130,
+          "actor_rows_including_inactive": 400000,
+          "serialized_message_bytes": 240000
+        },
+        "evaluation": {
+          "sender": 49,
+          "decoder": 47,
+          "actor": 235,
+          "actor_rows_including_inactive": 2820,
+          "serialized_message_bytes": 1692
+        }
+      },
+      "hardware": {
+        "cpu": "Intel(R) Xeon(R) 6975P-C",
+        "python": "3.12.16",
+        "torch": "2.10.0+cpu",
+        "numpy": "2.3.5",
+        "device": "cpu",
+        "dtype": "float32",
+        "batch_size": 128,
+        "torch_threads": 1,
+        "torch_interop_threads": 1,
+        "clock_control": "uncontrolled",
+        "allocated_parameters": 111786,
+        "trainable_parameters": 111786
+      }
+    },
+    {
+      "seed": 2026120512,
+      "arm": "FS",
+      "training_jobs": 80000,
+      "optimizer_updates": 626,
+      "actor_forward_rows": 400000,
+      "actor_valid_calls": 240294,
+      "sender_forward_rows": 0,
+      "training_message_bytes": 320000,
+      "training_seconds": 5.630743832000036,
+      "evaluation_seconds": 0.1665853259999892,
+      "stage_wall_seconds_sum": 7.622937508000007,
+      "checkpoint_seconds_sum": 0.025752955999990945,
+      "evaluation_message_bytes": 2256,
+      "model_forward_calls": {
+        "training": {
+          "sender": 0,
+          "decoder": 626,
+          "actor": 3130,
+          "actor_rows_including_inactive": 400000,
+          "serialized_message_bytes": 320000
+        },
+        "evaluation": {
+          "sender": 0,
+          "decoder": 47,
+          "actor": 235,
+          "actor_rows_including_inactive": 2820,
+          "serialized_message_bytes": 2256
+        }
+      },
+      "hardware": {
+        "cpu": "Intel(R) Xeon(R) 6975P-C",
+        "python": "3.12.16",
+        "torch": "2.10.0+cpu",
+        "numpy": "2.3.5",
+        "device": "cpu",
+        "dtype": "float32",
+        "batch_size": 128,
+        "torch_threads": 1,
+        "torch_interop_threads": 1,
+        "clock_control": "uncontrolled",
+        "allocated_parameters": 111786,
+        "trainable_parameters": 111592
+      }
+    },
+    {
+      "seed": 2026120512,
+      "arm": "NC",
+      "training_jobs": 80000,
+      "optimizer_updates": 626,
+      "actor_forward_rows": 400000,
+      "actor_valid_calls": 212119,
+      "sender_forward_rows": 0,
+      "training_message_bytes": 160000,
+      "training_seconds": 5.526712800000865,
+      "evaluation_seconds": 0.15648854900001652,
+      "stage_wall_seconds_sum": 7.185320162000011,
+      "checkpoint_seconds_sum": 0.025830085000023928,
+      "evaluation_message_bytes": 1128,
+      "model_forward_calls": {
+        "training": {
+          "sender": 0,
+          "decoder": 626,
+          "actor": 3130,
+          "actor_rows_including_inactive": 400000,
+          "serialized_message_bytes": 160000
+        },
+        "evaluation": {
+          "sender": 0,
+          "decoder": 47,
+          "actor": 235,
+          "actor_rows_including_inactive": 2820,
+          "serialized_message_bytes": 1128
+        }
+      },
+      "hardware": {
+        "cpu": "Intel(R) Xeon(R) 6975P-C",
+        "python": "3.12.16",
+        "torch": "2.10.0+cpu",
+        "numpy": "2.3.5",
+        "device": "cpu",
+        "dtype": "float32",
+        "batch_size": 128,
+        "torch_threads": 1,
+        "torch_interop_threads": 1,
+        "clock_control": "uncontrolled",
+        "allocated_parameters": 111786,
+        "trainable_parameters": 111592
+      }
+    }
+  ],
+  "accounting_note": "Training/evaluation durations are cumulative at the final checkpoint and counted once per run. Stage wall times are summed across reached stages. Worker-time sums overlap in parallel and must not be added to cohort elapsed time; component timings must not be added again to stage wall time. Actor rows include inactive padding; valid tool calls are reported separately. Initial model deployment, actual network synchronization and FLOPs are unmeasured, not zero.",
+  "speed_claim": "No CPU/GPU or inference-speed comparison; clocks uncontrolled"
+}
