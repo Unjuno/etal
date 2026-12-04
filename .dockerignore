@@ -1,5 +1,9 @@
 **
 !Dockerfile
+!Dockerfile.learning
+!requirements-learning.txt
+!scripts/
+!scripts/run_g1_cohort.py
 !src/
 !src/**
 !tests/

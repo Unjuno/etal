@@ -78,7 +78,7 @@
   },
   "evaluation": {
     "policy": "frozen greedy sender and actor; exact weighted evaluation of all12 finite initial worlds",
-    "frequency": "zero and stage endpoints; no evaluation-driven per-seed stopping",
+    "frequency": "zero, approximately every2000 completed jobs for diagnostic curves, and stage endpoints; only20k/80k whole-cohort gates affect continuation, never per-seed stopping",
     "metrics": ["safe_success", "success", "hazard", "modeled_utility", "calls", "inspections", "code_partition", "sender_entropy"],
     "fault_breakdown": ["none", "pre", "ack"],
     "communication_intervention": "replace message by greedy message of receipt index XOR2 (same B, changed source-relevant A), identical actual world and message cost",
@@ -97,12 +97,17 @@
     "adaptation_study": "do not start G2 or claim AA/FA evidence based on this source-skill cohort"
   },
   "runtime": {
+    "primary_execution": "GitHub Actions Docker container, pinned Python base and hash-locked CPU dependencies; no local research cohort",
     "device": "CPU",
     "dtype": "float32",
     "torch_version": "2.10.0+cpu",
     "numpy_version": "2.3.5",
     "torch_threads_per_worker": 1,
     "maximum_parallel_workers": 3,
+    "container_cpu_limit": 3,
+    "container_memory_gib": 4,
+    "container_network": "disabled during training",
+    "container_timeout_minutes": 55,
     "deterministic_algorithms": true,
     "clock": "uncontrolled; record hardware and wall time; no CPU/GPU speed comparison",
     "other_costs": "log optimizer updates, forward calls, processed jobs and serialized message bytes; unmeasured FLOPs/synchronization are unknown, not zero"

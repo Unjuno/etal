@@ -1,0 +1,31 @@
+name: G1-L0 neural learning cohort
+on: [push, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  learn:
+    if: github.event_name == 'workflow_dispatch' || contains(github.event.head_commit.message, '[run-g1-l0]')
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build hash-locked CPU learning image
+        run: |
+          docker build -f Dockerfile.learning -t etal-g1-l0:run .
+          docker image inspect etal-g1-l0:run --format '{{.Id}}'
+      - name: Validate learning and information boundaries before the cohort
+        run: docker run --rm --network=none --read-only --cpus=1 --memory=2g --tmpfs /tmp:rw,nosuid,nodev,size=512m etal-g1-l0:run python -m unittest discover -s tests -v
+      - name: Execute complete prospective cohort in container
+        run: |
+          mkdir -p "$RUNNER_TEMP/g1-l0-records"
+          chmod 777 "$RUNNER_TEMP/g1-l0-records"
+          docker run --rm --network=none --read-only --cpus=3 --memory=4g --tmpfs /tmp:rw,nosuid,nodev,size=512m -v "$RUNNER_TEMP/g1-l0-records:/outputs" etal-g1-l0:run
+      - name: Preserve all results, failed runs and resumable checkpoints
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: g1-l0-complete-cohort
+          path: ${{ runner.temp }}/g1-l0-records/
+          if-no-files-found: warn
+          retention-days: 90
+          compression-level: 6
