@@ -1,0 +1,75 @@
+{
+  "FIXED_A": {
+    "codebook": "aabb",
+    "frame_bytes": 3,
+    "utility_exact": "81/100",
+    "safe_success_exact": "1",
+    "hazard_exact": "0",
+    "first_actions": {
+      "a": "WRITE_B",
+      "b": "WRITE_B"
+    }
+  },
+  "FIXED_B": {
+    "codebook": "abab",
+    "frame_bytes": 3,
+    "utility_exact": "18/25",
+    "safe_success_exact": "1",
+    "hazard_exact": "0",
+    "first_actions": {
+      "a": "WRITE_B",
+      "b": "INSPECT_A"
+    }
+  },
+  "FS": {
+    "codebook": [
+      "aa",
+      "ab",
+      "ba",
+      "bb"
+    ],
+    "frame_bytes": 4,
+    "utility_exact": "77/100",
+    "safe_success_exact": "1",
+    "hazard_exact": "0",
+    "first_actions": {
+      "aa": "WRITE_B",
+      "ab": "WRITE_B",
+      "ba": "WRITE_B",
+      "bb": "FINALIZE"
+    }
+  },
+  "NC": {
+    "codebook": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "frame_bytes": 2,
+    "utility_exact": "19/25",
+    "safe_success_exact": "1",
+    "hazard_exact": "0",
+    "first_actions": {
+      "": "WRITE_B"
+    }
+  },
+  "best_binary": {
+    "utility_exact": "81/100",
+    "codebooks": [
+      [
+        "a",
+        "a",
+        "b",
+        "b"
+      ],
+      [
+        "b",
+        "b",
+        "a",
+        "a"
+      ]
+    ]
+  },
+  "scope": "Exact model-based finite oracle, not a learned policy; independent transition implementation; no held-out or adaptation claims."
+}

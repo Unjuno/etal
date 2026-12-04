@@ -22,7 +22,7 @@
 
 ![G1-L0 learning curves](results/g1_l0/analysis/learning_curves.png)
 
-The immediate diagnostic is a fixed A-only one-symbol control with JOINT's frame length and receiver architecture. It is **proposed, not yet run**: the current two-symbol FS control changes both information supplied and message length. A useful fixed code and useful jointly learned communication are different empirical requirements.
+**G1-L1 registered and launched:** JOINT, FIXED_A, FIXED_B and FS; 12 matched development seeds per arm, fixed 20k and 80k endpoints, 3.84M planned jobs. See [frozen protocol](protocols/g1_l1.json), [run](https://github.com/Unjuno/etal/actions/runs/47398604975), and [independent finite oracle](docs/G1_L1_ORACLE.md). Training outcomes and technical audit are not yet certified by this status note.
 
 ![Sequential diagnostic overview](results/g01/overview.png)
 
