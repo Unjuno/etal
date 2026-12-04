@@ -1,0 +1,36 @@
+name: G1-L1 matched one-symbol diagnostic
+on: [push, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  learn:
+    if: github.event_name == 'workflow_dispatch' || contains(github.event.head_commit.message, '[run-g1-l1]')
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build unchanged hash-locked CPU image
+        run: |
+          docker build -f Dockerfile.learning -t etal-g1-l1:run .
+          docker image inspect etal-g1-l1:run --format '{{.Id}}'
+      - name: Original and matched-control tests
+        run: |
+          docker run --rm --network=none --read-only --cpus=1 --memory=2g --tmpfs /tmp:rw,nosuid,nodev,size=512m etal-g1-l1:run python -m unittest discover -s tests -v
+          docker run --rm --network=none --read-only --cpus=1 --memory=2g --tmpfs /tmp:rw,nosuid,nodev,size=512m -v "$PWD/scripts:/app/scripts:ro" etal-g1-l1:run python scripts/check_g1_l1.py --smoke
+      - name: Execute all 48 models and both fixed endpoints
+        run: |
+          mkdir -p "$RUNNER_TEMP/g1-l1-records"
+          chmod 777 "$RUNNER_TEMP/g1-l1-records"
+          docker run --rm --network=none --read-only --cpus=3 --memory=4g --tmpfs /tmp:rw,nosuid,nodev,size=512m -v "$PWD/scripts:/app/scripts:ro" -v "$RUNNER_TEMP/g1-l1-records:/outputs" etal-g1-l1:run python scripts/run_g1_l1_cohort.py --out /outputs --workers 3
+      - name: Independent SQLite replay and fresh checkpoint inference
+        run: |
+          docker run --rm --network=none --read-only --cpus=1 --memory=2g --tmpfs /tmp:rw,nosuid,nodev,size=512m -v "$PWD/scripts:/app/scripts:ro" -v "$RUNNER_TEMP/g1-l1-records:/outputs" etal-g1-l1:run python scripts/check_g1_l1.py --raw /outputs
+      - name: Preserve all results and checkpoints
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: g1-l1-complete-cohort
+          path: ${{ runner.temp }}/g1-l1-records/
+          if-no-files-found: warn
+          retention-days: 90
+          compression-level: 6

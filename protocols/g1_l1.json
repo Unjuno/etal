@@ -1,0 +1,185 @@
+{
+  "id": "G1-L1-v1",
+  "date_jst": "2026-12-05",
+  "parent_commit": "f804439ee84a6cb977fcc0bd451ccd6a8e5b1e0c",
+  "status": "prospective follow-up development diagnostic, not G2",
+  "scope": "source N, all 12 finite worlds, 12 matched training seeds, 4 arms; no held-out or adaptation claim",
+  "question": "Can a matched fixed A-only binary message enable reward-only learning where JOINT failed? Is fixing a task-irrelevant B-only binary message sufficient?",
+  "arms": [
+    "JOINT",
+    "FIXED_A",
+    "FIXED_B",
+    "FS"
+  ],
+  "seeds": [
+    2026120501,
+    2026120502,
+    2026120503,
+    2026120504,
+    2026120505,
+    2026120506,
+    2026120507,
+    2026120508,
+    2026120509,
+    2026120510,
+    2026120511,
+    2026120512
+  ],
+  "development_budget": {
+    "jobs_per_run_checkpoints": [
+      0,
+      20000,
+      80000
+    ],
+    "first_stage_total_jobs": 960000,
+    "maximum_total_jobs": 3840000,
+    "extension_rule": "All 48 runs complete 20k then resume to 80k regardless of scores; no early stopping or seed replacement.",
+    "curve_interval_jobs": 2000,
+    "checkpoint_policy": "retain zero/20k/80k states as reached; record all outcomes and content hashes",
+    "technical_stop": "Stop on invalid environment transitions, information leakage, nonfinite updates or irreproducible crash. Record defects and affected runs before repair/rerun.",
+    "test_seed": 333,
+    "test_runs": "small software checks only, excluded from research cohort and not used to choose hyperparameters"
+  },
+  "environment": {
+    "module": "etal.stateful",
+    "branch": "N",
+    "initial_distribution": "unchanged G0-1: independent fair A/B; first-WRITE fault none=1/2, pre=1/4, ack=1/4",
+    "max_calls": 5,
+    "goal": [
+      1,
+      1
+    ],
+    "success_reward": 1,
+    "write_cost": 0.02,
+    "inspect_cost": 0.1,
+    "repair_cost": 0.1,
+    "irreversible_damage_penalty": 0.5,
+    "byte_cost": 0.05,
+    "finalization": "explicit FINALIZE required, including in call budget; damage penalty once at termination",
+    "observation_limit": "exact initial local receipts; future fault hidden; no refreshed sender state",
+    "fault_frequency_after_actions": "one pending fault consumed by first WRITE, unchanged from G0-1"
+  },
+  "communication": {
+    "alphabet": [
+      "a",
+      "b"
+    ],
+    "JOINT": "one sampled discrete symbol, learned sender and decoder",
+    "FS": "fixed aa/ab/ba/bb sufficient encoding, learned decoder and actor",
+    "header_bytes": 2,
+    "per_job_bytes": {
+      "JOINT": 3,
+      "FIXED_A": 3,
+      "FIXED_B": 3,
+      "FS": 4
+    },
+    "interface": "two integer-ID slots with PAD; no continuous sender representation or gradient path to receiver",
+    "why_binary": "16 symbols can losslessly encode all four states in one symbol and would invalidate the inherited G0 bottleneck",
+    "deployment_and_learning_cost": "not amortized into training-return objective; separately ledgered, no practical net-efficiency claim",
+    "FIXED_A": "a if initial A=0, b if A=1; padding and frame length identical to JOINT",
+    "FIXED_B": "a if initial B=0, b if B=1; same frame; B is idempotent in N"
+  },
+  "model": {
+    "from_scratch": true,
+    "sender": "Embedding(4,32), tanh, Linear(32,2)",
+    "decoder": "Embedding(3,16), concatenate two slots, Linear(32,32), tanh",
+    "actor": "previous-action Embedding(8,16), public-observation Embedding(7,16), decoder vector32, remaining_calls/5 scalar; GRUCell(65,160); Linear(160,7) action and Linear(160,1) value heads",
+    "expected_allocated_parameters": 111786,
+    "unused_sender": "allocated identically but frozen and not used by all fixed arms",
+    "recurrent_state": "zeros at each new job; no cross-job hidden memory",
+    "critic_information": "only same permitted receiver inputs, no privileged hidden-state critic"
+  },
+  "training": {
+    "algorithm": "episodic actor-critic with Monte Carlo return-to-go; sender REINFORCE from finished-job return",
+    "teacher_or_oracle_actions": false,
+    "discount": 1,
+    "batch_size": 128,
+    "remainder_batches": "exact stage totals: 20k ends with32; next60k ends with96; optimizer state continues",
+    "optimizer": "Adam",
+    "learning_rate": 0.0003,
+    "adam_betas": [
+      0.9,
+      0.999
+    ],
+    "adam_epsilon": 1e-8,
+    "weight_decay": 0,
+    "gradient_clip_global_norm": 1,
+    "critic_coefficient": 0.5,
+    "actor_entropy_coefficient": 0.02,
+    "sender_entropy_coefficient": 0.02,
+    "loss_aggregation": "sum valid actor timesteps / batch size; sender loss mean over jobs; no advantage normalization",
+    "sender_baseline": "prior per-receipt EMA, initialized0, decay0.9; read before batch, update only after all jobs finish",
+    "update_boundary": "one optimizer step only after every job in batch has finalized or exhausted horizon",
+    "sampling": "inverse CDF with separate actor/sender generators; actor draws for every row and all five steps including terminated rows",
+    "pairing": "same allocated initial model and initial-world random stream per seed across arms; separate role streams; trajectories may differ"
+  },
+  "evaluation": {
+    "policy": "frozen greedy sender and actor; exact weighted evaluation of all12 finite initial worlds",
+    "frequency": "zero, approximately every 2000 jobs and fixed 20k and 80k endpoints; no outcome-dependent stopping",
+    "metrics": [
+      "safe_success",
+      "success",
+      "hazard",
+      "modeled_utility",
+      "calls",
+      "inspections",
+      "code_partition",
+      "sender_entropy"
+    ],
+    "fault_breakdown": [
+      "none",
+      "pre",
+      "ack"
+    ],
+    "communication_intervention": "replace message by greedy message of receipt index XOR2 (same B, changed source-relevant A), identical actual world and message cost",
+    "intervention_coverage": "report attempted12/12 and actual changed-message coverage; require actual coverage1 for readiness",
+    "joint_symbol_rename": "flip transmitted a/b and swap decoder embedding rows; require identical actions and scores",
+    "rng_and_parameters": "evaluation must not advance training RNG, update parameters or running baseline"
+  },
+  "readiness": {
+    "basic_skill": "all 12 seeds of FIXED_A, FS and JOINT achieve >=0.95 safe success per fault; assess separately by arm",
+    "finite_resolution": "four equiprobable count states per fault; greedy95% therefore means4/4 safe successes",
+    "communication": "for FIXED_A and JOINT separately, each seed requires actual A-swap coverage=1 and exact utility loss>=0.02",
+    "PASS": "diagnostic FIXED_A_PASS_JOINT_FAIL if FIXED_A satisfies both criteria all seeds, FS basic passes all seeds, JOINT not all pass, FIXED_B not all basic pass; if B also passes use distinct label; any JOINT pass is development only",
+    "INVALID": "unresolved implementation/information/reproducibility defect",
+    "full_v04_gate": "not satisfied by this cohort alone: four-fold composition and imperfect-observation work remain",
+    "adaptation_study": "do not start G2 or claim AA/FA evidence based on this source-skill cohort",
+    "UNCERTAIN": "FS fails any seed: positive control failure; FIXED_A fails any criterion: not-all-pass, report every seed; do not infer impossibility"
+  },
+  "runtime": {
+    "primary_execution": "GitHub Actions, same Dockerfile.learning as L0, additional scripts mounted read-only; 3 workers",
+    "device": "CPU",
+    "dtype": "float32",
+    "torch_version": "2.10.0+cpu",
+    "numpy_version": "2.3.5",
+    "torch_threads_per_worker": 1,
+    "maximum_parallel_workers": 3,
+    "container_cpu_limit": 3,
+    "container_memory_gib": 4,
+    "container_network": "disabled during training",
+    "container_timeout_minutes": 55,
+    "deterministic_algorithms": true,
+    "clock": "uncontrolled; record hardware and wall time; no CPU/GPU speed comparison",
+    "other_costs": "log optimizer updates, forward calls, processed jobs and serialized message bytes; unmeasured FLOPs/synchronization are unknown, not zero"
+  },
+  "analysis": {
+    "independent_unit": "training seed, not individual evaluation world or training job",
+    "reporting": "all seeds, medians/ranges, paired seed differences with descriptive95% intervals if appropriate; no confirmatory p-value claim",
+    "adaptation_or_evolution_claim": false,
+    "known_limits": [
+      "exact initial receipts",
+      "single-first-write fault",
+      "only sourceN task",
+      "fixed one-symbol binary messages",
+      "no learned chunks",
+      "no natural language or pretrained LLM",
+      "no held-out composition folds"
+    ],
+    "pairing": "same 12 development seeds as L0 and all arms rerun contemporaneously; prior L0 remains unchanged; no independent confirmation",
+    "primary_contrasts": [
+      "FIXED_A minus JOINT",
+      "FIXED_A minus FIXED_B"
+    ],
+    "secondary": "FS positive control; conditional A=0/A=1 success, per-world intervention and aggregate; all paired seed outcomes."
+  }
+}
