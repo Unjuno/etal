@@ -22,7 +22,7 @@
 
 ![G1-L0 learning curves](results/g1_l0/analysis/learning_curves.png)
 
-**G1-L1 completed — FIXED_A_PASS_JOINT_FAIL:** 48 models / 3.84M jobs. FIXED_A and FS: 12/12 seeds 100% safe success; JOINT and FIXED_B: all 50%. Independent SQLite and fresh checkpoint audit passed. [Report](docs/G1_L1_REPORT.md) · [summary](results/g1_l1/final_summary.json) · [run](https://github.com/Unjuno/etal/actions/runs/47398604975). G1-L2 warm-receiver follow-up is [registered](protocols/g1_l2_warm.json) before new training; not G2.
+**G1-L1 completed — FIXED_A_PASS_JOINT_FAIL:** 48 models / 3.84M jobs. FIXED_A and FS: 12/12 seeds 100% safe success; JOINT and FIXED_B: all 50%. Independent SQLite and fresh checkpoint audit passed. [Report](docs/G1_L1_REPORT.md) · [summary](results/g1_l1/final_summary.json) · [run](https://github.com/Unjuno/etal/actions/runs/47398604975). **G1-L2 / L2B completed:** 1.2M new simulated jobs. Fixed receiver + sender-only learning 9/12; joint warm 5/12; uniform reward regression with neural sender 10/12 and 8-value table 12/12. Exploration incurred 24.70% simulated hazard. [Report and reproduction](docs/G1_L2_REPORT.md) · [all compact results](results/g1_l2/). Human-specified receiver prior; no autonomous consequence-shift adaptation or full G1/G2.
 
 ![Sequential diagnostic overview](results/g01/overview.png)
 

@@ -1,0 +1,69 @@
+name: G1-L2 local-result container reproduction
+on: [push, workflow_dispatch]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  reproduce:
+    if: github.event_name == 'workflow_dispatch' || contains(github.event.head_commit.message, '[reproduce-g1-l2]')
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download exact previous run artifact
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p "$RUNNER_TEMP/l2-input" "$RUNNER_TEMP/l2-output"
+          curl --fail --silent --show-error --location --header "Authorization: Bearer $GH_TOKEN" --header "Accept: application/vnd.github+json" "https://api.github.com/repos/Unjuno/etal/actions/artifacts/15876509009/zip" --output "$RUNNER_TEMP/l2-input/parent.zip"
+          echo "9c325caf8a90ade80c54765344cd9bd2abafc3c2a911e7bbb34807a82bac35fd  $RUNNER_TEMP/l2-input/parent.zip" | sha256sum -c
+          chmod 644 "$RUNNER_TEMP/l2-input/parent.zip"
+          chmod 777 "$RUNNER_TEMP/l2-output"
+          cp scripts/g1_l2/*.py "$RUNNER_TEMP/l2-output/"
+      - name: Build pinned learning image
+        run: |
+          docker build -f Dockerfile.learning -t etal-g1-l2:repro .
+          docker image inspect etal-g1-l2:repro --format '{{.Id}}'
+      - name: Re-run all 12 paired development seeds for both diagnostics
+        run: |
+          docker run --rm --network=none --read-only --cpus=3 --memory=4g --tmpfs /tmp:rw,nosuid,nodev,size=512m -v "$RUNNER_TEMP/l2-input:/input:ro" -v "$RUNNER_TEMP/l2-output:/out" etal-g1-l2:repro sh -c 'cd /out && python run_l2.py --archive /input/parent.zip --out cohort --workers 3 && python run_l2b.py --archive /input/parent.zip --out cohort_q --warm-summary cohort/summary.json --workers 3 && python audit_l2.py'
+      - name: Compare all saved seed-level finite evaluations with local run
+        run: |
+          python - <<'PY'
+          import csv,json,os,ast
+          from pathlib import Path
+          out=Path(os.environ['RUNNER_TEMP'])/'l2-output'
+          fields=('safe_success','hazard','utility','A_swap_loss','A_swap_coverage','B_swap_loss','B_swap_coverage','codebook')
+          def read(path,q):
+              v=json.loads(path.read_text())
+              rows={}
+              for r in v['rows']:
+                  entries=r['curves'].items() if q else [(r['arm'],r['curve'])]
+                  for arm,curve in entries:
+                      for e in curve: rows[(str(r['seed']),arm,str(e['jobs']))]=e
+              return rows
+          mismatches=[]; checked=0
+          for name,path,q in [('warm',out/'cohort/summary.json',False),('q',out/'cohort_q/summary.json',True)]:
+              got=read(path,q)
+              with open('results/g1_l2/'+name+'_per_seed.csv') as f: expected=list(csv.DictReader(f))
+              assert len(got)==len(expected)
+              for row in expected:
+                  key=tuple(row[k] for k in ('seed','arm','jobs'))
+                  e=got[key]
+                  for k in fields:
+                      same=(row[k]==e[k]) if k=='codebook' else abs(float(row[k])-e[k])<1e-10
+                      checked+=1
+                      if not same:mismatches.append(dict(key=key,field=k,local=row[k],container=e[k]))
+          status=dict(checks=checked,mismatches=mismatches,exact_discrete_and_metric_agreement=not mismatches,scope='Cross-environment development retraining; retain disagreements; not independent seeds or confirmatory study')
+          (out/'cross_environment_comparison.json').write_text(json.dumps(status,indent=2)+'\n')
+          print('L2_REPRO_COMPARISON '+json.dumps(status))
+          PY
+      - name: Preserve complete output even on failure
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: g1-l2-container-reproduction
+          path: ${{ runner.temp }}/l2-output/
+          if-no-files-found: warn
+          retention-days: 90
+          compression-level: 4
