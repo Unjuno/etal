@@ -1,0 +1,15 @@
+{
+  "id": "G1-L2B-UNIFORM-Q-v1",
+  "date_jst": "2026-12-07",
+  "status": "prospective post-L2 development follow-up, not confirmation",
+  "motivation": "L2 S_ONLY passed 9/12, JOINT_WARM 5/12, RECEIVER_ONLY 0/12, FROZEN 1/12. Distinguish availability of reward signal under persistent exploration from function approximation failure.",
+  "source": "same exact FIXED_A checkpoint per 12 development seeds; inherited receiver semantics are human-specified; reset Q optimizer",
+  "arms": [
+    "Q_NEURAL",
+    "Q_TABLE"
+  ],
+  "budget": "20000 completed jobs per seed, both methods see identical shared training trajectories, 240000 actual simulator jobs, 480000 method-job exposures; no adaptive stopping; all seeds retained",
+  "training": "uniform independent a/b per job, stochastic frozen receiver with same world/actor/sender streams as L2; observe only receipt and realized completed reward; no teacher labels, no oracle action values, no interventions used for training. Q_NEURAL same 194-parameter sender network raw outputs interpreted as value estimates; Adam 3e-4, batch128, MSE of selected symbol against actual episode return, clip norm1. Q_TABLE empirical cumulative mean return per receipt and symbol, 8 scalar estimates plus counts; zero for unvisited. Both update only after completed batches, no gradients into receiver.",
+  "eval": "0, first batch endpoints at/after 2k, 5k, 10k, 20k; same exact 12-world greedy evaluator and swap/rename controls as L2. PASS each method only if all 12 seeds reach per-fault safe success >=.95, zero hazard, actual A swap coverage1, A swap loss >=.02. Record training hazard and utility under uniform exploration; no real-world safety claim.",
+  "interpretation": "Comparison changes objective and exploration jointly vs L2, so cannot isolate either change alone. Q_TABLE is capacity-unmatched diagnostic only, not a model efficiency comparison. Shared data removes variation in trajectory exposure between Q methods. Full G1, consequence adaptation, and G2 remain blocked."
+}
