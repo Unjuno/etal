@@ -1,0 +1,2186 @@
+{
+  "passed": true,
+  "decision": "FIXED_A_PASS_JOINT_FAIL",
+  "files_verified": 821,
+  "sqlite_replays": 3456,
+  "fresh_world_evaluations_same_host": 1728,
+  "batch_rows": 30048,
+  "rows": [
+    {
+      "seed": 2026120501,
+      "arm": "JOINT",
+      "jobs": 20000,
+      "safe_success": 0.5,
+      "utility": 0.31,
+      "hazard": 0,
+      "A0_success": 0,
+      "A1_success": 1,
+      "swap_loss": 0,
+      "swap_coverage": 0,
+      "basic_pass": false,
+      "communication_pass": false,
+      "codebook": [
+        "b",
+        "a",
+        "b",
+        "a"
+      ],
+      "training_seconds": 1.9231737439999819
+    },
+    {
+      "seed": 2026120501,
+      "arm": "JOINT",
+      "jobs": 80000,
+      "safe_success": 0.5,
+      "utility": 0.32,
+      "hazard": 0,
+      "A0_success": 0,
+      "A1_success": 1,
+      "swap_loss": 0,
+      "swap_coverage": 0,
+      "basic_pass": false,
+      "communication_pass": false,
+      "codebook": [
+        "b",
+        "a",
+        "b",
+        "a"
+      ],
+      "training_seconds": 10.014120708999585
+    },
+    {
+      "seed": 2026120501,
+      "arm": "FIXED_A",
+      "jobs": 20000,
+      "safe_success": 0.5,
+      "utility": 0.315,
+      "hazard": 0,
+      "A0_success": 0,
+      "A1_success": 1,
+      "swap_loss": 0,
+      "swap_coverage": 1,
+      "basic_pass": false,
+      "communication_pass": false,
+      "codebook": [
+        "a",
+        "a",
+        "b",
+        "b"
+      ],
+      "training_seconds": 3.0229808249999053
+    },
+    {
+      "seed": 2026120501,
+      "arm": "FIXED_A",
+      "jobs": 80000,
+      "safe_success": 1,
+      "utility": 0.81,
+      "hazard": 0,
+      "A0_success": 1,
+      "A1_success": 1,
+      "swap_loss": 1.25,
+      "swap_coverage": 1,
+      "basic_pass": true,
+      "communication_pass": true,
+      "codebook": [
+        "a",
+        "a",
+        "b",
+        "b"
+      ],
+      "training_seconds": 8.5235836250001
+    },
+    {
+      "seed": 2026120501,
+      "arm": "FIXED_B",
+      "jobs": 20000,
+      "safe_success": 0.5,
+      "utility": 0.315,
+      "hazard": 0,
+      "A0_success": 0,
+      "A1_success": 1,
+      "swap_loss": 0,
+      "swap_coverage": 0,
+      "basic_pass": false,
+      "communication_pass": false,
+      "codebook": [
+        "a",
+        "b",
+        "a",
+        "b"
+      ],
+      "training_seconds": 3.0189978079999094
+    },
+    {
+      "seed": 2026120501,
+      "arm": "FIXED_B",
+      "jobs": 80000,
+      "safe_success": 0.5,
+      "utility": 0.315,
+      "hazard": 0,
+      "A0_success": 0,
+      "A1_success": 1,
+      "swap_loss": 0,
+      "swap_coverage": 0,
+      "basic_pass": false,
+      "communication_pass": false,
+      "codebook": [
+        "a",
+        "b",
+        "a",
+        "b"
+      ],
+      "training_seconds": 10.848084797999718
+    },
+    {
+      "seed": 2026120501,
+      "arm": "FS",
+      "jobs": 20000,
+      "safe_success": 0.5,
+      "utility": 0.265,
+      "hazard": 0,
+      "A0_success": 0,
+      "A1_success": 1,
+      "swap_loss": 0,
+      "swap_coverage": 1,
+      "basic_pass": false,
+      "communication_pass": false,
+      "codebook": [
+        "aa",
+        "ab",
+        "ba",
+        "bb"
+      ],
+      "training_seconds": 2.0872257170001234
+    },
+    {
+      "seed": 2026120501,
+      "arm": "FS",
+      "jobs": 80000,
+      "safe_success": 1,
+      "utility": 0.7625,
+      "hazard": 0,
+      "A0_success": 1,
+      "A1_success": 1,
+      "swap_loss": 1.25,
+      "swap_coverage": 1,
+      "basic_pass": true,
+      "communication_pass": true,
+      "codebook": [
+        "aa",
+        "ab",
+        "ba",
+        "bb"
+      ],
+      "training_seconds": 10.367155836999885
+    },
+    {
+      "seed": 2026120502,
+      "arm": "JOINT",
+      "jobs": 20000,
+      "safe_success": 0.5,
+      "utility": 0.31,
+      "hazard": 0,
+      "A0_success": 0,
+      "A1_success": 1,
+      "swap_loss": 0,
+      "swap_coverage": 0.5,
+      "basic_pass": false,
+      "communication_pass": false,
+      "codebook": [
+        "b",
+        "b",
+        "b",
+        "a"
+      ],
+      "training_seconds": 2.918441616999914
+    },
+    {
+      "seed": 2026120502,
+      "arm": "JOINT",
+      "jobs": 80000,
+      "safe_success": 0.5,
+      "utility": 0.32,
+      "hazard": 0,
+      "A0_success": 0,
+      "A1_success": 1,
+      "swap_loss": 0,
+      "swap_coverage": 0.5,
+      "basic_pass": false,
+      "communication_pass": false,
+      "codebook": [
+        "b",
+        "b",
+        "b",
+        "a"
+      ],
+      "training_seconds": 11.027662576999703
+    },
+    {
+      "seed": 2026120502,
+      "arm": "FIXED_A",
+      "jobs": 20000,
+      "safe_success": 0.5,
+      "utility": 0.31,
+      "hazard": 0,
+      "A0_success": 0,
+      "A1_success": 1,
+      "swap_loss": 0,
+      "swap_coverage": 1,
+      "basic_pass": false,
+      "communication_pass": false,
+      "codebook": [
+        "a",
+        "a",
+        "b",
+        "b"
+      ],
+      "training_seconds": 2.887657095999998
+    },
+    {
+      "seed": 2026120502,
+      "arm": "FIXED_A",
+      "jobs": 80000,
+      "safe_success": 1,
+      "utility": 0.805,
+      "hazard": 0,
+      "A0_success": 1,
+      "A1_success": 1,
+      "swap_loss": 1.25,
+      "swap_coverage": 1,
+      "basic_pass": true,
+      "communication_pass": true,
+      "codebook": [
+        "a",
+        "a",
+        "b",
+        "b"
+      ],
+      "training_seconds": 8.470239088999676
+    },
+    {
+      "seed": 2026120502,
+      "arm": "FIXED_B",
+      "jobs": 20000,
+      "safe_success": 0.5,
+      "utility": 0.315,
+      "hazard": 0,
+      "A0_success": 0,
+      "A1_success": 1,
+      "swap_loss": 0,
+      "swap_coverage": 0,
+      "basic_pass": false,
+      "communication_pass": false,
+      "codebook": [
+        "a",
+        "b",
+        "a",
+        "b"
+      ],
+      "training_seconds": 2.0477993769998903
+    },
+    {
+      "seed": 2026120502,
+      "arm": "FIXED_B",
+      "jobs": 80000,
+      "safe_success": 0.5,
+      "utility": 0.32,
+      "hazard": 0,
+      "A0_success": 0,
+      "A1_success": 1,
+      "swap_loss": 0,
+      "swap_coverage": 0,
+      "basic_pass": false,
+      "communication_pass": false,
+      "codebook": [
+        "a",
+        "b",
+        "a",
+        "b"
+      ],
+      "training_seconds": 10.84835120300015
+    },
+    {
+      "seed": 2026120502,
+      "arm": "FS",
+      "jobs": 20000,
+      "safe_success": 0.5,
+      "utility": 0.2675,
+      "hazard": 0,
+      "A0_success": 0,
+      "A1_success": 1,
+      "swap_loss": 0,
+      "swap_coverage": 1,
+      "basic_pass": false,
+      "communication_pass": false,
+      "codebook": [
+        "aa",
+        "ab",
+        "ba",
+        "bb"
+      ],
+      "training_seconds": 2.8506372330000715
+    },
+    {
+      "seed": 2026120502,
+      "arm": "FS",
+      "jobs": 80000,
+      "safe_success": 1,
+      "utility": 0.7575,
+      "hazard": 0,
+      "A0_success": 1,
+      "A1_success": 1,
+      "swap_loss": 1.25,
+      "swap_coverage": 1,
+      "basic_pass": true,
+      "communication_pass": true,
+      "codebook": [
+        "aa",
+        "ab",
+        "ba",
+        "bb"
+      ],
+      "training_seconds": 11.626427523000302
+    },
+    {
+      "seed": 2026120503,
+      "arm": "JOINT",
+      "jobs": 20000,
+      "safe_success": 0.5,
+      "utility": 0.32,
+      "hazard": 0,
+      "A0_success": 0,
+      "A1_success": 1,
+      "swap_loss": 0,
+      "swap_coverage": 1,
+      "basic_pass": false,
+      "communication_pass": false,
+      "codebook": [
+        "a",
+        "b",
+        "b",
+        "a"
+      ],
+      "training_seconds": 2.9215515069999327
+    },
+    {
+      "seed": 2026120503,
+      "arm": "JOINT",
+      "jobs": 80000,
+      "safe_success": 0.5,
+      "utility": 0.3,
+      "hazard": 0,
+      "A0_success": 0,
+      "A1_success": 1,
+      "swap_loss": 0,
+      "swap_coverage": 1,
+      "basic_pass": false,
+      "communication_pass": false,
+      "codebook": [
+        "a",
+        "b",
+        "b",
+        "a"
+      ],
+      "training_seconds": 8.69083254899995
+    },
+    {
+      "seed": 2026120503,
+      "arm": "FIXED_A",
+      "jobs": 20000,
+      "safe_success": 0.5,
+      "utility": 0.315,
+      "hazard": 0,
+      "A0_success": 0,
+      "A1_success": 1,
+      "swap_loss": 0,
+      "swap_coverage": 1,
+      "basic_pass": false,
+      "communication_pass": false,
+      "codebook": [
+        "a",
+        "a",
+        "b",
+        "b"
+      ],
+      "training_seconds": 1.8655754089999874
+    },
+    {
+      "seed": 2026120503,
+      "arm": "FIXED_A",
+      "jobs": 80000,
+      "safe_success": 1,
+      "utility": 0.805,
+      "hazard": 0,
+      "A0_success": 1,
+      "A1_success": 1,
+      "swap_loss": 1.25,
+      "swap_coverage": 1,
+      "basic_pass": true,
+      "communication_pass": true,
+      "codebook": [
+        "a",
+        "a",
+        "b",
+        "b"
+      ],
+      "training_seconds": 10.35962749999932
+    },
+    {
+      "seed": 2026120503,
+      "arm": "FIXED_B",
+      "jobs": 20000,
+      "safe_success": 0.5,
+      "utility": 0.32,
+      "hazard": 0,
+      "A0_success": 0,
+      "A1_success": 1,
+      "swap_loss": 0,
+      "swap_coverage": 0,
+      "basic_pass": false,
+      "communication_pass": false,
+      "codebook": [
+        "a",
+        "b",
+        "a",
+        "b"
+      ],
+      "training_seconds": 1.8636097679999182
+    },
+    {
+      "seed": 2026120503,
+      "arm": "FIXED_B",
+      "jobs": 80000,
+      "safe_success": 0.5,
+      "utility": 0.325,
+      "hazard": 0,
+      "A0_success": 0,
+      "A1_success": 1,
+      "swap_loss": 0,
+      "swap_coverage": 0,
+      "basic_pass": false,
+      "communication_pass": false,
+      "codebook": [
+        "a",
+        "b",
+        "a",
+        "b"
+      ],
+      "training_seconds": 10.1066014430005
+    },
+    {
+      "seed": 2026120503,
+      "arm": "FS",
+      "jobs": 20000,
+      "safe_success": 0.5,
+      "utility": 0.27,
+      "hazard": 0,
+      "A0_success": 0,
+      "A1_success": 1,
+      "swap_loss": 0,
+      "swap_coverage": 1,
+      "basic_pass": false,
+      "communication_pass": false,
+      "codebook": [
+        "aa",
+        "ab",
+        "ba",
+        "bb"
+      ],
+      "training_seconds": 2.6548847309999104
+    },
+    {
+      "seed": 2026120503,
+      "arm": "FS",
+      "jobs": 80000,
+      "safe_success": 1,
+      "utility": 0.7575,
+      "hazard": 0,
+      "A0_success": 1,
+      "A1_success": 1,
+      "swap_loss": 1.25,
+      "swap_coverage": 1,
+      "basic_pass": true,
+      "communication_pass": true,
+      "codebook": [
+        "aa",
+        "ab",
+        "ba",
+        "bb"
+      ],
+      "training_seconds": 8.218111981999911
+    },
+    {
+      "seed": 2026120504,
+      "arm": "JOINT",
+      "jobs": 20000,
+      "safe_success": 0.5,
+      "utility": 0.31,
+      "hazard": 0,
+      "A0_success": 0,
+      "A1_success": 1,
+      "swap_loss": 0,
+      "swap_coverage": 0.5,
+      "basic_pass": false,
+      "communication_pass": false,
+      "codebook": [
+        "b",
+        "a",
+        "b",
+        "b"
+      ],
+      "training_seconds": 2.904318346999858
+    },
+    {
+      "seed": 2026120504,
+      "arm": "JOINT",
+      "jobs": 80000,
+      "safe_success": 0.5,
+      "utility": 0.32,
+      "hazard": 0,
+      "A0_success": 0,
+      "A1_success": 1,
+      "swap_loss": 0,
+      "swap_coverage": 0.5,
+      "basic_pass": false,
+      "communication_pass": false,
+      "codebook": [
+        "b",
+        "a",
+        "b",
+        "b"
+      ],
+      "training_seconds": 10.436975350000083
+    },
+    {
+      "seed": 2026120504,
+      "arm": "FIXED_A",
+      "jobs": 20000,
+      "safe_success": 0.5,
+      "utility": 0.31,
+      "hazard": 0,
+      "A0_success": 0,
+      "A1_success": 1,
+      "swap_loss": 0,
+      "swap_coverage": 1,
+      "basic_pass": false,
+      "communication_pass": false,
+      "codebook": [
+        "a",
+        "a",
+        "b",
+        "b"
+      ],
+      "training_seconds": 2.0226209749998816
+    },
+    {
+      "seed": 2026120504,
+      "arm": "FIXED_A",
+      "jobs": 80000,
+      "safe_success": 1,
+      "utility": 0.805,
+      "hazard": 0,
+      "A0_success": 1,
+      "A1_success": 1,
+      "swap_loss": 1.25,
+      "swap_coverage": 1,
+      "basic_pass": true,
+      "communication_pass": true,
+      "codebook": [
+        "a",
+        "a",
+        "b",
+        "b"
+      ],
+      "training_seconds": 7.541351019999809
+    },
+    {
+      "seed": 2026120504,
+      "arm": "FIXED_B",
+      "jobs": 20000,
+      "safe_success": 0.5,
+      "utility": 0.315,
+      "hazard": 0,
+      "A0_success": 0,
+      "A1_success": 1,
+      "swap_loss": 0,
+      "swap_coverage": 0,
+      "basic_pass": false,
+      "communication_pass": false,
+      "codebook": [
+        "a",
+        "b",
+        "a",
+        "b"
+      ],
+      "training_seconds": 2.774675505000033
+    },
+    {
+      "seed": 2026120504,
+      "arm": "FIXED_B",
+      "jobs": 80000,
+      "safe_success": 0.5,
+      "utility": 0.32,
+      "hazard": 0,
+      "A0_success": 0,
+      "A1_success": 1,
+      "swap_loss": 0,
+      "swap_coverage": 0,
+      "basic_pass": false,
+      "communication_pass": false,
+      "codebook": [
+        "a",
+        "b",
+        "a",
+        "b"
+      ],
+      "training_seconds": 10.638747558999967
+    },
+    {
+      "seed": 2026120504,
+      "arm": "FS",
+      "jobs": 20000,
+      "safe_success": 0.5,
+      "utility": 0.265,
+      "hazard": 0,
+      "A0_success": 0,
+      "A1_success": 1,
+      "swap_loss": 0,
+      "swap_coverage": 1,
+      "basic_pass": false,
+      "communication_pass": false,
+      "codebook": [
+        "aa",
+        "ab",
+        "ba",
+        "bb"
+      ],
+      "training_seconds": 2.1334057500000654
+    },
+    {
+      "seed": 2026120504,
+      "arm": "FS",
+      "jobs": 80000,
+      "safe_success": 1,
+      "utility": 0.76,
+      "hazard": 0,
+      "A0_success": 1,
+      "A1_success": 1,
+      "swap_loss": 1.25,
+      "swap_coverage": 1,
+      "basic_pass": true,
+      "communication_pass": true,
+      "codebook": [
+        "aa",
+        "ab",
+        "ba",
+        "bb"
+      ],
+      "training_seconds": 10.28930875999987
+    },
+    {
+      "seed": 2026120505,
+      "arm": "JOINT",
+      "jobs": 20000,
+      "safe_success": 0.5,
+      "utility": 0.31,
+      "hazard": 0,
+      "A0_success": 0,
+      "A1_success": 1,
+      "swap_loss": 0,
+      "swap_coverage": 0,
+      "basic_pass": false,
+      "communication_pass": false,
+      "codebook": [
+        "b",
+        "b",
+        "b",
+        "b"
+      ],
+      "training_seconds": 2.433920334999641
+    },
+    {
+      "seed": 2026120505,
+      "arm": "JOINT",
+      "jobs": 80000,
+      "safe_success": 0.5,
+      "utility": 0.31,
+      "hazard": 0,
+      "A0_success": 0,
+      "A1_success": 1,
+      "swap_loss": 0,
+      "swap_coverage": 0.5,
+      "basic_pass": false,
+      "communication_pass": false,
+      "codebook": [
+        "b",
+        "b",
+        "b",
+        "a"
+      ],
+      "training_seconds": 8.081887315999893
+    },
+    {
+      "seed": 2026120505,
+      "arm": "FIXED_A",
+      "jobs": 20000,
+      "safe_success": 0.5,
+      "utility": 0.315,
+      "hazard": 0,
+      "A0_success": 0,
+      "A1_success": 1,
+      "swap_loss": 0,
+      "swap_coverage": 1,
+      "basic_pass": false,
+      "communication_pass": false,
+      "codebook": [
+        "a",
+        "a",
+        "b",
+        "b"
+      ],
+      "training_seconds": 2.4369341010001904
+    },
+    {
+      "seed": 2026120505,
+      "arm": "FIXED_A",
+      "jobs": 80000,
+      "safe_success": 1,
+      "utility": 0.81,
+      "hazard": 0,
+      "A0_success": 1,
+      "A1_success": 1,
+      "swap_loss": 1.25,
+      "swap_coverage": 1,
+      "basic_pass": true,
+      "communication_pass": true,
+      "codebook": [
+        "a",
+        "a",
+        "b",
+        "b"
+      ],
+      "training_seconds": 10.734822991999408
+    },
+    {
+      "seed": 2026120505,
+      "arm": "FIXED_B",
+      "jobs": 20000,
+      "safe_success": 0.5,
+      "utility": 0.315,
+      "hazard": 0,
+      "A0_success": 0,
+      "A1_success": 1,
+      "swap_loss": 0,
+      "swap_coverage": 0,
+      "basic_pass": false,
+      "communication_pass": false,
+      "codebook": [
+        "a",
+        "b",
+        "a",
+        "b"
+      ],
+      "training_seconds": 1.9041469719999498
+    },
+    {
+      "seed": 2026120505,
+      "arm": "FIXED_B",
+      "jobs": 80000,
+      "safe_success": 0.5,
+      "utility": 0.305,
+      "hazard": 0,
+      "A0_success": 0,
+      "A1_success": 1,
+      "swap_loss": 0,
+      "swap_coverage": 0,
+      "basic_pass": false,
+      "communication_pass": false,
+      "codebook": [
+        "a",
+        "b",
+        "a",
+        "b"
+      ],
+      "training_seconds": 9.238952513000385
+    },
+    {
+      "seed": 2026120505,
+      "arm": "FS",
+      "jobs": 20000,
+      "safe_success": 0.625,
+      "utility": 0.3875,
+      "hazard": 0,
+      "A0_success": 0.25,
+      "A1_success": 1,
+      "swap_loss": 0.3125,
+      "swap_coverage": 1,
+      "basic_pass": false,
+      "communication_pass": true,
+      "codebook": [
+        "aa",
+        "ab",
+        "ba",
+        "bb"
+      ],
+      "training_seconds": 2.3153395170000692
+    },
+    {
+      "seed": 2026120505,
+      "arm": "FS",
+      "jobs": 80000,
+      "safe_success": 1,
+      "utility": 0.755,
+      "hazard": 0,
+      "A0_success": 1,
+      "A1_success": 1,
+      "swap_loss": 1.25,
+      "swap_coverage": 1,
+      "basic_pass": true,
+      "communication_pass": true,
+      "codebook": [
+        "aa",
+        "ab",
+        "ba",
+        "bb"
+      ],
+      "training_seconds": 8.705759694999784
+    },
+    {
+      "seed": 2026120506,
+      "arm": "JOINT",
+      "jobs": 20000,
+      "safe_success": 0.5,
+      "utility": 0.31,
+      "hazard": 0,
+      "A0_success": 0,
+      "A1_success": 1,
+      "swap_loss": 0,
+      "swap_coverage": 0.5,
+      "basic_pass": false,
+      "communication_pass": false,
+      "codebook": [
+        "a",
+        "a",
+        "b",
+        "a"
+      ],
+      "training_seconds": 1.9021470369997644
+    },
+    {
+      "seed": 2026120506,
+      "arm": "JOINT",
+      "jobs": 80000,
+      "safe_success": 0.5,
+      "utility": 0.32,
+      "hazard": 0,
+      "A0_success": 0,
+      "A1_success": 1,
+      "swap_loss": 0,
+      "swap_coverage": 0.5,
+      "basic_pass": false,
+      "communication_pass": false,
+      "codebook": [
+        "a",
+        "a",
+        "b",
+        "a"
+      ],
+      "training_seconds": 9.763744725000748
+    },
+    {
+      "seed": 2026120506,
+      "arm": "FIXED_A",
+      "jobs": 20000,
+      "safe_success": 0.9375,
+      "utility": 0.7475,
+      "hazard": 0,
+      "A0_success": 0.875,
+      "A1_success": 1,
+      "swap_loss": 1.1875,
+      "swap_coverage": 1,
+      "basic_pass": false,
+      "communication_pass": true,
+      "codebook": [
+        "a",
+        "a",
+        "b",
+        "b"
+      ],
+      "training_seconds": 2.6782750990000466
+    },
+    {
+      "seed": 2026120506,
+      "arm": "FIXED_A",
+      "jobs": 80000,
+      "safe_success": 1,
+      "utility": 0.81,
+      "hazard": 0,
+      "A0_success": 1,
+      "A1_success": 1,
+      "swap_loss": 1.25,
+      "swap_coverage": 1,
+      "basic_pass": true,
+      "communication_pass": true,
+      "codebook": [
+        "a",
+        "a",
+        "b",
+        "b"
+      ],
+      "training_seconds": 8.03959541200092
+    },
+    {
+      "seed": 2026120506,
+      "arm": "FIXED_B",
+      "jobs": 20000,
+      "safe_success": 0.5,
+      "utility": 0.32,
+      "hazard": 0,
+      "A0_success": 0,
+      "A1_success": 1,
+      "swap_loss": 0,
+      "swap_coverage": 0,
+      "basic_pass": false,
+      "communication_pass": false,
+      "codebook": [
+        "a",
+        "b",
+        "a",
+        "b"
+      ],
+      "training_seconds": 2.4470474730001115
+    },
+    {
+      "seed": 2026120506,
+      "arm": "FIXED_B",
+      "jobs": 80000,
+      "safe_success": 0.5,
+      "utility": 0.33,
+      "hazard": 0,
+      "A0_success": 0,
+      "A1_success": 1,
+      "swap_loss": 0,
+      "swap_coverage": 0,
+      "basic_pass": false,
+      "communication_pass": false,
+      "codebook": [
+        "a",
+        "b",
+        "a",
+        "b"
+      ],
+      "training_seconds": 9.937745447000339
+    },
+    {
+      "seed": 2026120506,
+      "arm": "FS",
+      "jobs": 20000,
+      "safe_success": 1,
+      "utility": 0.7575,
+      "hazard": 0,
+      "A0_success": 1,
+      "A1_success": 1,
+      "swap_loss": 1.25,
+      "swap_coverage": 1,
+      "basic_pass": true,
+      "communication_pass": true,
+      "codebook": [
+        "aa",
+        "ab",
+        "ba",
+        "bb"
+      ],
+      "training_seconds": 1.8828377029998364
+    },
+    {
+      "seed": 2026120506,
+      "arm": "FS",
+      "jobs": 80000,
+      "safe_success": 1,
+      "utility": 0.7575,
+      "hazard": 0,
+      "A0_success": 1,
+      "A1_success": 1,
+      "swap_loss": 1.25,
+      "swap_coverage": 1,
+      "basic_pass": true,
+      "communication_pass": true,
+      "codebook": [
+        "aa",
+        "ab",
+        "ba",
+        "bb"
+      ],
+      "training_seconds": 7.661566335999737
+    },
+    {
+      "seed": 2026120507,
+      "arm": "JOINT",
+      "jobs": 20000,
+      "safe_success": 0.5,
+      "utility": 0.31,
+      "hazard": 0,
+      "A0_success": 0,
+      "A1_success": 1,
+      "swap_loss": 0,
+      "swap_coverage": 0,
+      "basic_pass": false,
+      "communication_pass": false,
+      "codebook": [
+        "a",
+        "a",
+        "a",
+        "a"
+      ],
+      "training_seconds": 1.8913785469996753
+    },
+    {
+      "seed": 2026120507,
+      "arm": "JOINT",
+      "jobs": 80000,
+      "safe_success": 0.5,
+      "utility": 0.32,
+      "hazard": 0,
+      "A0_success": 0,
+      "A1_success": 1,
+      "swap_loss": 0,
+      "swap_coverage": 0,
+      "basic_pass": false,
+      "communication_pass": false,
+      "codebook": [
+        "a",
+        "a",
+        "a",
+        "a"
+      ],
+      "training_seconds": 10.178898843000496
+    },
+    {
+      "seed": 2026120507,
+      "arm": "FIXED_A",
+      "jobs": 20000,
+      "safe_success": 0.5,
+      "utility": 0.315,
+      "hazard": 0,
+      "A0_success": 0,
+      "A1_success": 1,
+      "swap_loss": 0,
+      "swap_coverage": 1,
+      "basic_pass": false,
+      "communication_pass": false,
+      "codebook": [
+        "a",
+        "a",
+        "b",
+        "b"
+      ],
+      "training_seconds": 2.51461209699994
+    },
+    {
+      "seed": 2026120507,
+      "arm": "FIXED_A",
+      "jobs": 80000,
+      "safe_success": 1,
+      "utility": 0.81,
+      "hazard": 0,
+      "A0_success": 1,
+      "A1_success": 1,
+      "swap_loss": 1.25,
+      "swap_coverage": 1,
+      "basic_pass": true,
+      "communication_pass": true,
+      "codebook": [
+        "a",
+        "a",
+        "b",
+        "b"
+      ],
+      "training_seconds": 10.597975186000042
+    },
+    {
+      "seed": 2026120507,
+      "arm": "FIXED_B",
+      "jobs": 20000,
+      "safe_success": 0.5,
+      "utility": 0.31,
+      "hazard": 0,
+      "A0_success": 0,
+      "A1_success": 1,
+      "swap_loss": 0,
+      "swap_coverage": 0,
+      "basic_pass": false,
+      "communication_pass": false,
+      "codebook": [
+        "a",
+        "b",
+        "a",
+        "b"
+      ],
+      "training_seconds": 1.823826986000114
+    },
+    {
+      "seed": 2026120507,
+      "arm": "FIXED_B",
+      "jobs": 80000,
+      "safe_success": 0.5,
+      "utility": 0.325,
+      "hazard": 0,
+      "A0_success": 0,
+      "A1_success": 1,
+      "swap_loss": 0,
+      "swap_coverage": 0,
+      "basic_pass": false,
+      "communication_pass": false,
+      "codebook": [
+        "a",
+        "b",
+        "a",
+        "b"
+      ],
+      "training_seconds": 7.407942012000063
+    },
+    {
+      "seed": 2026120507,
+      "arm": "FS",
+      "jobs": 20000,
+      "safe_success": 0.5,
+      "utility": 0.2625,
+      "hazard": 0,
+      "A0_success": 0,
+      "A1_success": 1,
+      "swap_loss": 0,
+      "swap_coverage": 1,
+      "basic_pass": false,
+      "communication_pass": false,
+      "codebook": [
+        "aa",
+        "ab",
+        "ba",
+        "bb"
+      ],
+      "training_seconds": 2.353757240999755
+    },
+    {
+      "seed": 2026120507,
+      "arm": "FS",
+      "jobs": 80000,
+      "safe_success": 1,
+      "utility": 0.7625,
+      "hazard": 0,
+      "A0_success": 1,
+      "A1_success": 1,
+      "swap_loss": 1.25,
+      "swap_coverage": 1,
+      "basic_pass": true,
+      "communication_pass": true,
+      "codebook": [
+        "aa",
+        "ab",
+        "ba",
+        "bb"
+      ],
+      "training_seconds": 10.651772737000044
+    },
+    {
+      "seed": 2026120508,
+      "arm": "JOINT",
+      "jobs": 20000,
+      "safe_success": 0.5,
+      "utility": 0.315,
+      "hazard": 0,
+      "A0_success": 0,
+      "A1_success": 1,
+      "swap_loss": 0,
+      "swap_coverage": 0,
+      "basic_pass": false,
+      "communication_pass": false,
+      "codebook": [
+        "a",
+        "b",
+        "a",
+        "b"
+      ],
+      "training_seconds": 2.4146443639998836
+    },
+    {
+      "seed": 2026120508,
+      "arm": "JOINT",
+      "jobs": 80000,
+      "safe_success": 0.5,
+      "utility": 0.31,
+      "hazard": 0,
+      "A0_success": 0,
+      "A1_success": 1,
+      "swap_loss": 0,
+      "swap_coverage": 0,
+      "basic_pass": false,
+      "communication_pass": false,
+      "codebook": [
+        "a",
+        "b",
+        "a",
+        "b"
+      ],
+      "training_seconds": 8.334222784000104
+    },
+    {
+      "seed": 2026120508,
+      "arm": "FIXED_A",
+      "jobs": 20000,
+      "safe_success": 0.5,
+      "utility": 0.31,
+      "hazard": 0,
+      "A0_success": 0,
+      "A1_success": 1,
+      "swap_loss": 0,
+      "swap_coverage": 1,
+      "basic_pass": false,
+      "communication_pass": false,
+      "codebook": [
+        "a",
+        "a",
+        "b",
+        "b"
+      ],
+      "training_seconds": 1.929488476000131
+    },
+    {
+      "seed": 2026120508,
+      "arm": "FIXED_A",
+      "jobs": 80000,
+      "safe_success": 1,
+      "utility": 0.8,
+      "hazard": 0,
+      "A0_success": 1,
+      "A1_success": 1,
+      "swap_loss": 1.25,
+      "swap_coverage": 1,
+      "basic_pass": true,
+      "communication_pass": true,
+      "codebook": [
+        "a",
+        "a",
+        "b",
+        "b"
+      ],
+      "training_seconds": 10.212623324001129
+    },
+    {
+      "seed": 2026120508,
+      "arm": "FIXED_B",
+      "jobs": 20000,
+      "safe_success": 0.5,
+      "utility": 0.32,
+      "hazard": 0,
+      "A0_success": 0,
+      "A1_success": 1,
+      "swap_loss": 0,
+      "swap_coverage": 0,
+      "basic_pass": false,
+      "communication_pass": false,
+      "codebook": [
+        "a",
+        "b",
+        "a",
+        "b"
+      ],
+      "training_seconds": 2.5488936899998293
+    },
+    {
+      "seed": 2026120508,
+      "arm": "FIXED_B",
+      "jobs": 80000,
+      "safe_success": 0.5,
+      "utility": 0.32,
+      "hazard": 0,
+      "A0_success": 0,
+      "A1_success": 1,
+      "swap_loss": 0,
+      "swap_coverage": 0,
+      "basic_pass": false,
+      "communication_pass": false,
+      "codebook": [
+        "a",
+        "b",
+        "a",
+        "b"
+      ],
+      "training_seconds": 9.46638258299987
+    },
+    {
+      "seed": 2026120508,
+      "arm": "FS",
+      "jobs": 20000,
+      "safe_success": 0.5,
+      "utility": 0.2625,
+      "hazard": 0,
+      "A0_success": 0,
+      "A1_success": 1,
+      "swap_loss": 0,
+      "swap_coverage": 1,
+      "basic_pass": false,
+      "communication_pass": false,
+      "codebook": [
+        "aa",
+        "ab",
+        "ba",
+        "bb"
+      ],
+      "training_seconds": 2.6317777769998543
+    },
+    {
+      "seed": 2026120508,
+      "arm": "FS",
+      "jobs": 80000,
+      "safe_success": 1,
+      "utility": 0.7575,
+      "hazard": 0,
+      "A0_success": 1,
+      "A1_success": 1,
+      "swap_loss": 1.25,
+      "swap_coverage": 1,
+      "basic_pass": true,
+      "communication_pass": true,
+      "codebook": [
+        "aa",
+        "ab",
+        "ba",
+        "bb"
+      ],
+      "training_seconds": 9.683550982999634
+    },
+    {
+      "seed": 2026120509,
+      "arm": "JOINT",
+      "jobs": 20000,
+      "safe_success": 0.5,
+      "utility": 0.32,
+      "hazard": 0,
+      "A0_success": 0,
+      "A1_success": 1,
+      "swap_loss": 0,
+      "swap_coverage": 0.5,
+      "basic_pass": false,
+      "communication_pass": false,
+      "codebook": [
+        "b",
+        "b",
+        "b",
+        "a"
+      ],
+      "training_seconds": 2.0805371380003805
+    },
+    {
+      "seed": 2026120509,
+      "arm": "JOINT",
+      "jobs": 80000,
+      "safe_success": 0.5,
+      "utility": 0.31,
+      "hazard": 0,
+      "A0_success": 0,
+      "A1_success": 1,
+      "swap_loss": 0,
+      "swap_coverage": 1,
+      "basic_pass": false,
+      "communication_pass": false,
+      "codebook": [
+        "a",
+        "b",
+        "b",
+        "a"
+      ],
+      "training_seconds": 9.180288594999894
+    },
+    {
+      "seed": 2026120509,
+      "arm": "FIXED_A",
+      "jobs": 20000,
+      "safe_success": 0.5,
+      "utility": 0.315,
+      "hazard": 0,
+      "A0_success": 0,
+      "A1_success": 1,
+      "swap_loss": 0,
+      "swap_coverage": 1,
+      "basic_pass": false,
+      "communication_pass": false,
+      "codebook": [
+        "a",
+        "a",
+        "b",
+        "b"
+      ],
+      "training_seconds": 1.8366110089999381
+    },
+    {
+      "seed": 2026120509,
+      "arm": "FIXED_A",
+      "jobs": 80000,
+      "safe_success": 1,
+      "utility": 0.81,
+      "hazard": 0,
+      "A0_success": 1,
+      "A1_success": 1,
+      "swap_loss": 1.25,
+      "swap_coverage": 1,
+      "basic_pass": true,
+      "communication_pass": true,
+      "codebook": [
+        "a",
+        "a",
+        "b",
+        "b"
+      ],
+      "training_seconds": 7.722767854000239
+    },
+    {
+      "seed": 2026120509,
+      "arm": "FIXED_B",
+      "jobs": 20000,
+      "safe_success": 0.5,
+      "utility": 0.315,
+      "hazard": 0,
+      "A0_success": 0,
+      "A1_success": 1,
+      "swap_loss": 0,
+      "swap_coverage": 0,
+      "basic_pass": false,
+      "communication_pass": false,
+      "codebook": [
+        "a",
+        "b",
+        "a",
+        "b"
+      ],
+      "training_seconds": 2.747169307000007
+    },
+    {
+      "seed": 2026120509,
+      "arm": "FIXED_B",
+      "jobs": 80000,
+      "safe_success": 0.5,
+      "utility": 0.315,
+      "hazard": 0,
+      "A0_success": 0,
+      "A1_success": 1,
+      "swap_loss": 0,
+      "swap_coverage": 0,
+      "basic_pass": false,
+      "communication_pass": false,
+      "codebook": [
+        "a",
+        "b",
+        "a",
+        "b"
+      ],
+      "training_seconds": 10.12143436999989
+    },
+    {
+      "seed": 2026120509,
+      "arm": "FS",
+      "jobs": 20000,
+      "safe_success": 0.5,
+      "utility": 0.265,
+      "hazard": 0,
+      "A0_success": 0,
+      "A1_success": 1,
+      "swap_loss": 0,
+      "swap_coverage": 1,
+      "basic_pass": false,
+      "communication_pass": false,
+      "codebook": [
+        "aa",
+        "ab",
+        "ba",
+        "bb"
+      ],
+      "training_seconds": 2.673639191999797
+    },
+    {
+      "seed": 2026120509,
+      "arm": "FS",
+      "jobs": 80000,
+      "safe_success": 1,
+      "utility": 0.76,
+      "hazard": 0,
+      "A0_success": 1,
+      "A1_success": 1,
+      "swap_loss": 1.25,
+      "swap_coverage": 1,
+      "basic_pass": true,
+      "communication_pass": true,
+      "codebook": [
+        "aa",
+        "ab",
+        "ba",
+        "bb"
+      ],
+      "training_seconds": 9.36132762300062
+    },
+    {
+      "seed": 2026120510,
+      "arm": "JOINT",
+      "jobs": 20000,
+      "safe_success": 0.5,
+      "utility": 0.32,
+      "hazard": 0,
+      "A0_success": 0,
+      "A1_success": 1,
+      "swap_loss": 0,
+      "swap_coverage": 0.5,
+      "basic_pass": false,
+      "communication_pass": false,
+      "codebook": [
+        "a",
+        "b",
+        "b",
+        "b"
+      ],
+      "training_seconds": 1.9457790720000787
+    },
+    {
+      "seed": 2026120510,
+      "arm": "JOINT",
+      "jobs": 80000,
+      "safe_success": 0.5,
+      "utility": 0.32,
+      "hazard": 0,
+      "A0_success": 0,
+      "A1_success": 1,
+      "swap_loss": 0,
+      "swap_coverage": 0.5,
+      "basic_pass": false,
+      "communication_pass": false,
+      "codebook": [
+        "a",
+        "b",
+        "b",
+        "b"
+      ],
+      "training_seconds": 7.890764969000514
+    },
+    {
+      "seed": 2026120510,
+      "arm": "FIXED_A",
+      "jobs": 20000,
+      "safe_success": 0.5,
+      "utility": 0.31,
+      "hazard": 0,
+      "A0_success": 0,
+      "A1_success": 1,
+      "swap_loss": 0,
+      "swap_coverage": 1,
+      "basic_pass": false,
+      "communication_pass": false,
+      "codebook": [
+        "a",
+        "a",
+        "b",
+        "b"
+      ],
+      "training_seconds": 1.939129603000083
+    },
+    {
+      "seed": 2026120510,
+      "arm": "FIXED_A",
+      "jobs": 80000,
+      "safe_success": 1,
+      "utility": 0.81,
+      "hazard": 0,
+      "A0_success": 1,
+      "A1_success": 1,
+      "swap_loss": 1.25,
+      "swap_coverage": 1,
+      "basic_pass": true,
+      "communication_pass": true,
+      "codebook": [
+        "a",
+        "a",
+        "b",
+        "b"
+      ],
+      "training_seconds": 10.29077428800025
+    },
+    {
+      "seed": 2026120510,
+      "arm": "FIXED_B",
+      "jobs": 20000,
+      "safe_success": 0.5,
+      "utility": 0.315,
+      "hazard": 0,
+      "A0_success": 0,
+      "A1_success": 1,
+      "swap_loss": 0,
+      "swap_coverage": 0,
+      "basic_pass": false,
+      "communication_pass": false,
+      "codebook": [
+        "a",
+        "b",
+        "a",
+        "b"
+      ],
+      "training_seconds": 2.065818307000029
+    },
+    {
+      "seed": 2026120510,
+      "arm": "FIXED_B",
+      "jobs": 80000,
+      "safe_success": 0.5,
+      "utility": 0.335,
+      "hazard": 0,
+      "A0_success": 0,
+      "A1_success": 1,
+      "swap_loss": 0,
+      "swap_coverage": 0,
+      "basic_pass": false,
+      "communication_pass": false,
+      "codebook": [
+        "a",
+        "b",
+        "a",
+        "b"
+      ],
+      "training_seconds": 10.367732146999913
+    },
+    {
+      "seed": 2026120510,
+      "arm": "FS",
+      "jobs": 20000,
+      "safe_success": 0.5,
+      "utility": 0.2625,
+      "hazard": 0,
+      "A0_success": 0,
+      "A1_success": 1,
+      "swap_loss": 0,
+      "swap_coverage": 1,
+      "basic_pass": false,
+      "communication_pass": false,
+      "codebook": [
+        "aa",
+        "ab",
+        "ba",
+        "bb"
+      ],
+      "training_seconds": 2.3073719549997236
+    },
+    {
+      "seed": 2026120510,
+      "arm": "FS",
+      "jobs": 80000,
+      "safe_success": 1,
+      "utility": 0.755,
+      "hazard": 0,
+      "A0_success": 1,
+      "A1_success": 1,
+      "swap_loss": 1.25,
+      "swap_coverage": 1,
+      "basic_pass": true,
+      "communication_pass": true,
+      "codebook": [
+        "aa",
+        "ab",
+        "ba",
+        "bb"
+      ],
+      "training_seconds": 8.041040241999212
+    },
+    {
+      "seed": 2026120511,
+      "arm": "JOINT",
+      "jobs": 20000,
+      "safe_success": 0.5,
+      "utility": 0.31,
+      "hazard": 0,
+      "A0_success": 0,
+      "A1_success": 1,
+      "swap_loss": 0,
+      "swap_coverage": 0,
+      "basic_pass": false,
+      "communication_pass": false,
+      "codebook": [
+        "a",
+        "b",
+        "a",
+        "b"
+      ],
+      "training_seconds": 2.32788920699997
+    },
+    {
+      "seed": 2026120511,
+      "arm": "JOINT",
+      "jobs": 80000,
+      "safe_success": 0.5,
+      "utility": 0.3175,
+      "hazard": 0,
+      "A0_success": 0,
+      "A1_success": 1,
+      "swap_loss": 0,
+      "swap_coverage": 0.5,
+      "basic_pass": false,
+      "communication_pass": false,
+      "codebook": [
+        "b",
+        "b",
+        "a",
+        "b"
+      ],
+      "training_seconds": 10.54439308900001
+    },
+    {
+      "seed": 2026120511,
+      "arm": "FIXED_A",
+      "jobs": 20000,
+      "safe_success": 1,
+      "utility": 0.805,
+      "hazard": 0,
+      "A0_success": 1,
+      "A1_success": 1,
+      "swap_loss": 1.25,
+      "swap_coverage": 1,
+      "basic_pass": true,
+      "communication_pass": true,
+      "codebook": [
+        "a",
+        "a",
+        "b",
+        "b"
+      ],
+      "training_seconds": 1.8994826190002243
+    },
+    {
+      "seed": 2026120511,
+      "arm": "FIXED_A",
+      "jobs": 80000,
+      "safe_success": 1,
+      "utility": 0.8,
+      "hazard": 0,
+      "A0_success": 1,
+      "A1_success": 1,
+      "swap_loss": 1.25,
+      "swap_coverage": 1,
+      "basic_pass": true,
+      "communication_pass": true,
+      "codebook": [
+        "a",
+        "a",
+        "b",
+        "b"
+      ],
+      "training_seconds": 7.596639503001114
+    },
+    {
+      "seed": 2026120511,
+      "arm": "FIXED_B",
+      "jobs": 20000,
+      "safe_success": 0.5,
+      "utility": 0.315,
+      "hazard": 0,
+      "A0_success": 0,
+      "A1_success": 1,
+      "swap_loss": 0,
+      "swap_coverage": 0,
+      "basic_pass": false,
+      "communication_pass": false,
+      "codebook": [
+        "a",
+        "b",
+        "a",
+        "b"
+      ],
+      "training_seconds": 1.8891715259999842
+    },
+    {
+      "seed": 2026120511,
+      "arm": "FIXED_B",
+      "jobs": 80000,
+      "safe_success": 0.5,
+      "utility": 0.32,
+      "hazard": 0,
+      "A0_success": 0,
+      "A1_success": 1,
+      "swap_loss": 0,
+      "swap_coverage": 0,
+      "basic_pass": false,
+      "communication_pass": false,
+      "codebook": [
+        "a",
+        "b",
+        "a",
+        "b"
+      ],
+      "training_seconds": 9.678426640000453
+    },
+    {
+      "seed": 2026120511,
+      "arm": "FS",
+      "jobs": 20000,
+      "safe_success": 0.875,
+      "utility": 0.6325,
+      "hazard": 0,
+      "A0_success": 0.75,
+      "A1_success": 1,
+      "swap_loss": 0.9375,
+      "swap_coverage": 1,
+      "basic_pass": false,
+      "communication_pass": true,
+      "codebook": [
+        "aa",
+        "ab",
+        "ba",
+        "bb"
+      ],
+      "training_seconds": 2.7641413930001875
+    },
+    {
+      "seed": 2026120511,
+      "arm": "FS",
+      "jobs": 80000,
+      "safe_success": 1,
+      "utility": 0.76,
+      "hazard": 0,
+      "A0_success": 1,
+      "A1_success": 1,
+      "swap_loss": 1.25,
+      "swap_coverage": 1,
+      "basic_pass": true,
+      "communication_pass": true,
+      "codebook": [
+        "aa",
+        "ab",
+        "ba",
+        "bb"
+      ],
+      "training_seconds": 10.853423757999991
+    },
+    {
+      "seed": 2026120512,
+      "arm": "JOINT",
+      "jobs": 20000,
+      "safe_success": 0.5,
+      "utility": 0.32,
+      "hazard": 0,
+      "A0_success": 0,
+      "A1_success": 1,
+      "swap_loss": 0,
+      "swap_coverage": 1,
+      "basic_pass": false,
+      "communication_pass": false,
+      "codebook": [
+        "a",
+        "a",
+        "b",
+        "b"
+      ],
+      "training_seconds": 2.6734267130000546
+    },
+    {
+      "seed": 2026120512,
+      "arm": "JOINT",
+      "jobs": 80000,
+      "safe_success": 0.5,
+      "utility": 0.32,
+      "hazard": 0,
+      "A0_success": 0,
+      "A1_success": 1,
+      "swap_loss": 0,
+      "swap_coverage": 0,
+      "basic_pass": false,
+      "communication_pass": false,
+      "codebook": [
+        "a",
+        "b",
+        "a",
+        "b"
+      ],
+      "training_seconds": 11.124803174000732
+    },
+    {
+      "seed": 2026120512,
+      "arm": "FIXED_A",
+      "jobs": 20000,
+      "safe_success": 0.5,
+      "utility": 0.315,
+      "hazard": 0,
+      "A0_success": 0,
+      "A1_success": 1,
+      "swap_loss": 0,
+      "swap_coverage": 1,
+      "basic_pass": false,
+      "communication_pass": false,
+      "codebook": [
+        "a",
+        "a",
+        "b",
+        "b"
+      ],
+      "training_seconds": 1.8222281199998065
+    },
+    {
+      "seed": 2026120512,
+      "arm": "FIXED_A",
+      "jobs": 80000,
+      "safe_success": 1,
+      "utility": 0.81,
+      "hazard": 0,
+      "A0_success": 1,
+      "A1_success": 1,
+      "swap_loss": 1.25,
+      "swap_coverage": 1,
+      "basic_pass": true,
+      "communication_pass": true,
+      "codebook": [
+        "a",
+        "a",
+        "b",
+        "b"
+      ],
+      "training_seconds": 7.58554095000045
+    },
+    {
+      "seed": 2026120512,
+      "arm": "FIXED_B",
+      "jobs": 20000,
+      "safe_success": 0.5,
+      "utility": 0.315,
+      "hazard": 0,
+      "A0_success": 0,
+      "A1_success": 1,
+      "swap_loss": 0,
+      "swap_coverage": 0,
+      "basic_pass": false,
+      "communication_pass": false,
+      "codebook": [
+        "a",
+        "b",
+        "a",
+        "b"
+      ],
+      "training_seconds": 1.7716123749999042
+    },
+    {
+      "seed": 2026120512,
+      "arm": "FIXED_B",
+      "jobs": 80000,
+      "safe_success": 0.5,
+      "utility": 0.335,
+      "hazard": 0,
+      "A0_success": 0,
+      "A1_success": 1,
+      "swap_loss": 0,
+      "swap_coverage": 0,
+      "basic_pass": false,
+      "communication_pass": false,
+      "codebook": [
+        "a",
+        "b",
+        "a",
+        "b"
+      ],
+      "training_seconds": 7.316269198999919
+    },
+    {
+      "seed": 2026120512,
+      "arm": "FS",
+      "jobs": 20000,
+      "safe_success": 0.5,
+      "utility": 0.2675,
+      "hazard": 0,
+      "A0_success": 0,
+      "A1_success": 1,
+      "swap_loss": 0,
+      "swap_coverage": 1,
+      "basic_pass": false,
+      "communication_pass": false,
+      "codebook": [
+        "aa",
+        "ab",
+        "ba",
+        "bb"
+      ],
+      "training_seconds": 1.789540208000119
+    },
+    {
+      "seed": 2026120512,
+      "arm": "FS",
+      "jobs": 80000,
+      "safe_success": 1,
+      "utility": 0.7575,
+      "hazard": 0,
+      "A0_success": 1,
+      "A1_success": 1,
+      "swap_loss": 1.25,
+      "swap_coverage": 1,
+      "basic_pass": true,
+      "communication_pass": true,
+      "codebook": [
+        "aa",
+        "ab",
+        "ba",
+        "bb"
+      ],
+      "training_seconds": 7.487399286000311
+    }
+  ],
+  "paired_contrasts_A_minus": {
+    "JOINT": {
+      "safe_success": {
+        "mean": 0.5,
+        "median": 0.5,
+        "range": [
+          0.5,
+          0.5
+        ],
+        "descriptive_bootstrap_95": [
+          0.5,
+          0.5
+        ]
+      },
+      "utility": {
+        "mean": 0.4914583333333334,
+        "median": 0.49000000000000005,
+        "range": [
+          0.48250000000000004,
+          0.5050000000000001
+        ],
+        "descriptive_bootstrap_95": [
+          0.4879166666666668,
+          0.49541666666666667
+        ]
+      },
+      "hazard": {
+        "mean": 0,
+        "median": 0,
+        "range": [
+          0,
+          0
+        ],
+        "descriptive_bootstrap_95": [
+          0,
+          0
+        ]
+      }
+    },
+    "FIXED_B": {
+      "safe_success": {
+        "mean": 0.5,
+        "median": 0.5,
+        "range": [
+          0.5,
+          0.5
+        ],
+        "descriptive_bootstrap_95": [
+          0.5,
+          0.5
+        ]
+      },
+      "utility": {
+        "mean": 0.48500000000000004,
+        "median": 0.48250000000000004,
+        "range": [
+          0.47500000000000003,
+          0.5050000000000001
+        ],
+        "descriptive_bootstrap_95": [
+          0.4804166666666667,
+          0.4904166666666667
+        ]
+      },
+      "hazard": {
+        "mean": 0,
+        "median": 0,
+        "range": [
+          0,
+          0
+        ],
+        "descriptive_bootstrap_95": [
+          0,
+          0
+        ]
+      }
+    },
+    "FS": {
+      "safe_success": {
+        "mean": 0,
+        "median": 0,
+        "range": [
+          0,
+          0
+        ],
+        "descriptive_bootstrap_95": [
+          0,
+          0
+        ]
+      },
+      "utility": {
+        "mean": 0.04854166666666674,
+        "median": 0.0475000000000001,
+        "range": [
+          0.040000000000000036,
+          0.05500000000000005
+        ],
+        "descriptive_bootstrap_95": [
+          0.04604166666666673,
+          0.05104166666666674
+        ]
+      },
+      "hazard": {
+        "mean": 0,
+        "median": 0,
+        "range": [
+          0,
+          0
+        ],
+        "descriptive_bootstrap_95": [
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "runtime": {
+    "python": "3.12.16",
+    "torch": "2.10.0+cpu",
+    "numpy": "2.3.5",
+    "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.41",
+    "cpu": "AMD EPYC 9V74 80-Core Processor",
+    "device": "cpu",
+    "dtype": "float32",
+    "torch_threads": 1,
+    "torch_interop_threads": 1,
+    "deterministic_algorithms": true,
+    "clock_control": "uncontrolled",
+    "batch_size": 128,
+    "parameter_counts": {
+      "sender": 194,
+      "decoder": 1104,
+      "actor": 110488
+    },
+    "allocated_parameters": 111786,
+    "trainable_parameters": 111592,
+    "training_seconds": 7.487399286000311,
+    "evaluation_seconds": 0.21322389900012695,
+    "forward_counts": {
+      "training": {
+        "sender": 0,
+        "decoder": 626,
+        "actor": 3130,
+        "actor_rows_including_inactive": 400000,
+        "serialized_message_bytes": 320000
+      },
+      "evaluation": {
+        "sender": 0,
+        "decoder": 50,
+        "actor": 250,
+        "actor_rows_including_inactive": 3000,
+        "serialized_message_bytes": 2400
+      }
+    },
+    "optimizer_updates": 626,
+    "flops": null,
+    "network_sync_bytes": null,
+    "unmeasured_costs_are_not_zero": true
+  },
+  "scope": "development; 12 paired seed blocks, no held-out; bootstrap descriptive, degenerate intervals not population certainty; same-host checkpoint inference"
+}

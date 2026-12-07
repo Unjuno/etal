@@ -22,7 +22,7 @@
 
 ![G1-L0 learning curves](results/g1_l0/analysis/learning_curves.png)
 
-**G1-L1 registered and launched:** JOINT, FIXED_A, FIXED_B and FS; 12 matched development seeds per arm, fixed 20k and 80k endpoints, 3.84M planned jobs. See [frozen protocol](protocols/g1_l1.json), [run](https://github.com/Unjuno/etal/actions/runs/47398604975), and [independent finite oracle](docs/G1_L1_ORACLE.md). Training outcomes and technical audit are not yet certified by this status note.
+**G1-L1 completed — FIXED_A_PASS_JOINT_FAIL:** 48 models / 3.84M jobs. FIXED_A and FS: 12/12 seeds 100% safe success; JOINT and FIXED_B: all 50%. Independent SQLite and fresh checkpoint audit passed. [Report](docs/G1_L1_REPORT.md) · [summary](results/g1_l1/final_summary.json) · [run](https://github.com/Unjuno/etal/actions/runs/47398604975). G1-L2 warm-receiver follow-up is [registered](protocols/g1_l2_warm.json) before new training; not G2.
 
 ![Sequential diagnostic overview](results/g01/overview.png)
 

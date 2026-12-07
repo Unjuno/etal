@@ -1,0 +1,57 @@
+{
+  "id": "G1-L2-WARM-v1",
+  "status": "prospective development diagnostic; no G2",
+  "date_jst": "2026-12-07",
+  "parent": {
+    "run": 47398604975,
+    "artifact": 15876509009,
+    "zip_sha256": "sha256:9c325caf8a90ade80c54765344cd9bd2abafc3c2a911e7bbb34807a82bac35fd",
+    "checkpoint": "FIXED_A/<seed>/checkpoint_080000.pt",
+    "scope": "receiver pretrained on human-fixed A-only symbol semantics; sender frozen and unused during L1"
+  },
+  "seeds": [
+    2026120501,
+    2026120502,
+    2026120503,
+    2026120504,
+    2026120505,
+    2026120506,
+    2026120507,
+    2026120508,
+    2026120509,
+    2026120510,
+    2026120511,
+    2026120512
+  ],
+  "arms": [
+    "S_ONLY",
+    "JOINT_WARM",
+    "RECEIVER_ONLY",
+    "FROZEN"
+  ],
+  "initialization": "All four branches load the exact full FIXED_A end checkpoint for each seed, including original unused randomly initialized sender. Reset all optimizers and per-receipt baseline to zero; no selection or replacement. Verify stored baseline greedy behavior before new training.",
+  "update_modes": {
+    "S_ONLY": [
+      "sender"
+    ],
+    "JOINT_WARM": [
+      "sender",
+      "decoder",
+      "actor"
+    ],
+    "RECEIVER_ONLY": [
+      "decoder",
+      "actor"
+    ],
+    "FROZEN": []
+  },
+  "experiment": "Source N only, 12 worlds, same costs and 5-call horizon as L1. Each arm consumes same per-seed newly sampled world, sender and actor uniform streams; fixed 20000 completed jobs per arm even if gate succeeds early. Greedy evaluations at 0, 2000, 5000, 10000, 20000 jobs; train with sampled discrete messages and sampled actor actions, no teacher labels.",
+  "rng": "numpy PCG64 SeedSequence([seed, 20261207]); torch generators manual_seed(seed+30000000000) for sender, seed+40000000000 for actor; generate all five actor draws each job irrespective of termination.",
+  "optimizer": "Adam 3e-4, betas .9/.999, eps1e-8, global gradient norm clip1, actor Monte Carlo return-to-go loss, value weight .5, actor entropy .02, sender REINFORCE using prior per-receipt EMA .9 and entropy .02. No privileged critic, completed batches only. Batch128 with exact remainder at fixed 20k only; intermediate eval at first batch endpoint at/above target; no stopping.",
+  "evaluation": "All 12 exact worlds, greedy actor and sender, A swap (receipt XOR2), B swap (XOR1), consistent joint rename (flip both IDs and decoder rows), frame3 bytes; report exact weighted utility, safe success by fault, hazard, coverage, partition. Verify receiver weight hashes stay constant for S_ONLY/FROZEN and sender hashes for RECEIVER_ONLY/FROZEN. Check saved initial and final inference on local CPU.",
+  "decision": "S_ONLY passes diagnostic if all 12 seeds at 20k have safe success>=.95 per fault, A-swap coverage=1 and utility loss>=.02, zero hazard; report all other arms with same criteria. If JOINT_WARM also passes, warm receiver is sufficient in this setup; if only S_ONLY passes, freezing during acquisition is beneficial within this schedule. No assertion that warm-up is necessary or sufficient generally, and no comparison is an independent confirmation.",
+  "primary": "S_ONLY minus RECEIVER_ONLY and S_ONLY minus JOINT_WARM; paired seed outcomes, medians/ranges and exploratory bootstrap 95%; avoid claims of population certainty from degenerate intervals.",
+  "environment": "Local CPU diagnostic using separately implemented but checkpoint-compatible PyTorch model and vectorized N transition; verify exact reference baseline and independent scalar replay. Docker is not present locally; no claim of Docker training for this stage. Separate later Docker reproduction.",
+  "cost": "All sampled jobs and updates counted. L1 80k pretraining is reused, not free; no full lifecycle efficiency claim. Log wall times, hardware, module hashes, all seeds. Actual distributed sync/FLOPs unmeasured.",
+  "limits": "Explicit human-selected A prior in receiver, not fully emergent semantics; exact initial receipts, same development seeds, source N only; no full G1, adaptation/evolution, held-out or G2 claim."
+}
