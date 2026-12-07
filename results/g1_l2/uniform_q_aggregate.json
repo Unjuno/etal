@@ -1,0 +1,163 @@
+{
+  "protocol": "G1-L2B-UNIFORM-Q-v1",
+  "parent_archive_sha256": "9c325caf8a90ade80c54765344cd9bd2abafc3c2a911e7bbb34807a82bac35fd",
+  "simulator_jobs": 240000,
+  "method_job_exposures": 480000,
+  "neural_updates": 1884,
+  "uniform_training": {
+    "training_mean_utility": 0.18035258333333334,
+    "training_safe_success": 0.5005208333333334,
+    "training_hazard": 0.24697499999999997
+  },
+  "runtime": {
+    "python": "3.13.5",
+    "torch": "2.10.0+cpu",
+    "numpy": "2.3.5",
+    "cpu": "AMD EPYC 9V74 80-Core Processor",
+    "threads_per_worker": 1,
+    "workers": 3,
+    "dtype": "float32",
+    "batch": 128,
+    "clock": "uncontrolled",
+    "docker": false,
+    "elapsed_seconds": 8.846461310999985
+  },
+  "by_arm": {
+    "Q_NEURAL": {
+      "passes": 10,
+      "metrics": {
+        "safe_success": {
+          "median": 1.0,
+          "min": 0.5,
+          "max": 1.0,
+          "mean": 0.9375
+        },
+        "utility": {
+          "median": 0.8075000000000001,
+          "min": 0.32,
+          "max": 0.81,
+          "mean": 0.7458333333333335
+        },
+        "hazard": {
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0
+        },
+        "A_swap_loss": {
+          "median": 1.25,
+          "min": 0.0,
+          "max": 1.25,
+          "mean": 1.09375
+        },
+        "A_swap_coverage": {
+          "median": 1.0,
+          "min": 0.0,
+          "max": 1.0,
+          "mean": 0.875
+        },
+        "B_swap_loss": {
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0
+        }
+      },
+      "curve": [
+        {
+          "jobs": 0,
+          "safe_success": 0.5,
+          "utility": 0.18
+        },
+        {
+          "jobs": 2048,
+          "safe_success": 0.5,
+          "utility": 0.1825
+        },
+        {
+          "jobs": 5120,
+          "safe_success": 0.75,
+          "utility": 0.43
+        },
+        {
+          "jobs": 10112,
+          "safe_success": 0.75,
+          "utility": 0.49375
+        },
+        {
+          "jobs": 20000,
+          "safe_success": 1.0,
+          "utility": 0.8075000000000001
+        }
+      ]
+    },
+    "Q_TABLE": {
+      "passes": 12,
+      "metrics": {
+        "safe_success": {
+          "median": 1.0,
+          "min": 1.0,
+          "max": 1.0,
+          "mean": 1.0
+        },
+        "utility": {
+          "median": 0.81,
+          "min": 0.8,
+          "max": 0.81,
+          "mean": 0.8070833333333335
+        },
+        "hazard": {
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0
+        },
+        "A_swap_loss": {
+          "median": 1.25,
+          "min": 1.25,
+          "max": 1.25,
+          "mean": 1.25
+        },
+        "A_swap_coverage": {
+          "median": 1.0,
+          "min": 1.0,
+          "max": 1.0,
+          "mean": 1.0
+        },
+        "B_swap_loss": {
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0
+        }
+      },
+      "curve": [
+        {
+          "jobs": 0,
+          "safe_success": 0.5,
+          "utility": 0.05
+        },
+        {
+          "jobs": 2048,
+          "safe_success": 1.0,
+          "utility": 0.81
+        },
+        {
+          "jobs": 5120,
+          "safe_success": 1.0,
+          "utility": 0.81
+        },
+        {
+          "jobs": 10112,
+          "safe_success": 1.0,
+          "utility": 0.81
+        },
+        {
+          "jobs": 20000,
+          "safe_success": 1.0,
+          "utility": 0.81
+        }
+      ]
+    }
+  }
+}
