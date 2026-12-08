@@ -1,0 +1,8 @@
+{
+  "run": 47728524515,
+  "job": 146332271273,
+  "checks": 2880,
+  "mismatches": 0,
+  "exact_discrete_and_metric_agreement": true,
+  "scope": "Cross-environment retraining, same seeds. Not independent confirmation."
+}

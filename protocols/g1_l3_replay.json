@@ -1,0 +1,27 @@
+{
+  "id": "G1-L3-REPLAY-v1",
+  "date_jst": "2026-12-08",
+  "scope": "Development diagnostic, not full G1 or G2. Source N and 12 reused L1 fixed-A receiver checkpoints, exact observations.",
+  "hypothesis": "Fixed-budget additional reward regression updates improve all-seed sender acquisition; cumulative replay may outperform equal-update current-batch repetition.",
+  "data": "Regenerate exactly the 12 L2B uniform completed-job streams (240000 simulator jobs, zero novel experience relative to L2B). Require paired draw hashes, counts, empirical returns and baseline ONLINE1/Q_TABLE evaluations to agree with archived L2B. No labels or counterfactual rewards. Receiver frozen.",
+  "arms": {
+    "ONLINE1": "original Q_NEURAL one Adam update per batch",
+    "RECENT4": "one update then 3 extra updates using same current completed batch",
+    "REPLAY4": "one update then 3 extra same-size uniformly sampled minibatches with replacement from all completed experience to date",
+    "Q_TABLE": "exact cumulative empirical mean, capacity-unmatched diagnostic"
+  },
+  "model": "original 194-parameter sender, inherited 111592 frozen receiver parameters, Adam 3e-4 clip1, batch128, MSE realized return",
+  "budget": "12 seeds 2026120501..12, 20k jobs per seed, 157 batches; 157/628/628 neural steps per seed; 20k/80k/80k fit examples per seed; 0,2048,5120,10112,20000 fixed evaluations; no early stop or seed replacement",
+  "primary": "REPLAY4 minus RECENT4 equal updates; RECENT4 and REPLAY4 minus ONLINE1 secondary additional compute comparison; report seed mean/range, descriptive bootstrap 95% intervals; PASS per arm only all 12 pass L2 criteria (per fault safe success>=.95, zero hazard, A-swap coverage1 and loss>=.02); report learning curve, hazard/utility under uniform exploration and fit cost. No claim of replay benefit when endpoint contrasts zero.",
+  "rng": "Inherited L2B world/sender/actor streams; separate replay PCG64 SeedSequence([seed,20261208,3]); sampling only already completed jobs.",
+  "source_sha256": {
+    "run_l3.py": "4a669a5c167bba0f67e4866e4d137626e6c14b6b540a1548a4d4be4310fbab50",
+    "run_l2.py": "e80c933e33f64c2fa40c77feb27b557536d91f0cec7c562ed790ab66ba5d166b",
+    "run_l2b.py": "b4e4d3ebd0174961ad6e9cf464a03bc8e59ddc999c12a3aed8b6d359310d9eca",
+    "finite_oracle.py": "59c09e0f6ab2a3a46ad3aaa7cb45fb82e9372064de3d3fe2278eacd4068a4675"
+  },
+  "parent_archive_sha256": "9c325caf8a90ade80c54765344cd9bd2abafc3c2a911e7bbb34807a82bac35fd",
+  "previous_summary_sha256": "956b4b5f78c9060b64163fd9e5150b1a5fda672cd845929c1f08c6f5601cf420",
+  "environment": "Local CPU PyTorch 2.10.0+cpu NumPy2.3.5 Python3.13.5, FP32, 3 workers 1 thread each, no Docker local. Report actual CPU, elapsed and optimizer work. No claims of actual tool/network latency or lifecycle cost.",
+  "limitations": "Human-grounded fixed A receiver, exact finite states; no novel seeds, no adaptation or language evolution. Reuse and added computation must be distinguished. Do not start confirmatory G2."
+}
