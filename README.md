@@ -1,6 +1,6 @@
 # ETAL — Evolutionary Task-Adaptive Language
 
-**Research in progress / 研究中 · v0.0.3 · 2026-12-05 JST**
+**Research in progress / 研究中 · v0.0.4-dev · 2026-12-08 JST**
 
 [![Finite diagnostic tests](https://github.com/Unjuno/etal/actions/workflows/test.yml/badge.svg)](https://github.com/Unjuno/etal/actions/workflows/test.yml)
 
@@ -23,6 +23,8 @@
 ![G1-L0 learning curves](results/g1_l0/analysis/learning_curves.png)
 
 **G1-L1 completed — FIXED_A_PASS_JOINT_FAIL:** 48 models / 3.84M jobs. FIXED_A and FS: 12/12 seeds 100% safe success; JOINT and FIXED_B: all 50%. Independent SQLite and fresh checkpoint audit passed. [Report](docs/G1_L1_REPORT.md) · [summary](results/g1_l1/final_summary.json) · [run](https://github.com/Unjuno/etal/actions/runs/47398604975). **G1-L2 / L2B completed:** 1.2M new simulated jobs. Fixed receiver + sender-only learning 9/12; joint warm 5/12; uniform reward regression with neural sender 10/12 and 8-value table 12/12. Exploration incurred 24.70% simulated hazard. [Report and reproduction](docs/G1_L2_REPORT.md) · [all compact results](results/g1_l2/). Human-specified receiver prior; no autonomous consequence-shift adaptation or full G1/G2.
+
+**G1-L2 container reproduction:** all 2,880 compared fields match, same seeds, [run](https://github.com/Unjuno/etal/actions/runs/47728524515). **G1-L3:** RECENT4 and REPLAY4 each achieve 12/12 scaffolded neural passes with identical endpoint utility; original ONLINE1 10/12. 240k regenerated L2B jobs, zero new unique data, fourfold update count; no replay-specific advantage. **G1-L4 consequence-shift pilot FAIL:** 192 candidates, 1,966,080 training jobs plus 294,912 selection/deployment jobs. Four reused seeds per branch. After changing consequences, two of four selected partitions change, mean final utility improves +0.116875 but all-job modeled utility decreases −0.00962328; optimal B-only code not selected. No full G1/G2 or autonomous language evolution claim. [L3/L4 report and reproduction](docs/G1_L3_L4_REPORT.md) · [L3 results](results/g1_l3/) · [L4 results](results/g1_l4/).
 
 ![Sequential diagnostic overview](results/g01/overview.png)
 
