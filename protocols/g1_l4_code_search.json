@@ -1,0 +1,43 @@
+{
+  "id": "G1-L4-CODE-SEARCH-v1",
+  "date_jst": "2026-12-08",
+  "status": "prospective exploratory development pilot after L3 source success; not full G1 or G2",
+  "purpose": "Test whether task-return-based selection of a one-symbol partition can adapt after the consequence swap, beyond action learning alone. Deliberately finite enumerated search, not spontaneous language or neural sender adaptation.",
+  "source": "RECENT4 final L3 models with aabb code; exact source greedy success1, hazard0 required. First four of prior twelve development seeds by numerical order, no selection by performance.",
+  "seeds": [
+    2026120501,
+    2026120502,
+    2026120503,
+    2026120504
+  ],
+  "branches": {
+    "N": "unchanged A append B idempotent",
+    "C": "swap append/idempotence; identical initial-state and fault frequencies to N",
+    "F": "A absent probability .75; transition and loss unchanged from N"
+  },
+  "candidate_codes": [
+    "aabb",
+    "aaaa",
+    "aaab",
+    "aaba",
+    "abaa",
+    "abab",
+    "abba",
+    "abbb"
+  ],
+  "orientation_limit": "Eight partitions of deterministic binary mappings up to global symbol complement. Only canonical first symbol a; complementary initializations may differ under learned receiver, not examined.",
+  "arms": {
+    "FA": "eight independent clones with fixed source aabb, decoder+actor update",
+    "SEARCH": "eight clones with corresponding candidate code, decoder+actor update; select best after trials"
+  },
+  "matching": "Per seed, same source decoder/actor, candidate-slot random world/actor draws across arms and branches (world transform only in F), fixed sender during trial. Same 80 Adam updates per slot, batch128, same actor-critic reward-only objective. No branch/fault label to actor. Slot0 exact agreement required. All clones start same source, no cross-candidate transfer.",
+  "budget": "Each slot 10240 training jobs then 1024 separate sampled greedy validation jobs. Select by realized validation utility only, tie lowest slot. Selected clone frozen for 4096 fresh deployment jobs. All 4*3*2*8=192 clones and all samples retained. No early stopping, no extra tuning.",
+  "metrics": "All 12 exact finite worlds per candidate, correct weights N/C [2,1,1]*4, F [6,3,3,6,3,3,2,1,1,2,1,1]. A/B swap and consistent renaming; exact evaluator not used for selection. Primary descriptive SEARCH minus FA selected utility and whole-lifecycle mean modeled utility (all training/validation/deployment jobs, frame costs plus illustrative 1.4 normalized migration per changed candidate and final changed code). Report all seed values and branches, hazard and safe success. No inference claim with four reused seeds. Target B partition abab not explicitly rewarded; report whether chosen. Full-info fixed arm not included; previous G0 oracle not empirical comparator. Actual synchronization and compute costs excluded from modeled utility and reported as limits.",
+  "success": "Exploratory support only if C selection uses B partition and improves selected utility AND whole-lifecycle modeled utility vs FA, with C safety not worse and N/F control outcomes reported. If partial, state exactly which conditions fail; no G2 transition. All signs and failures published.",
+  "source_sha256": {
+    "run_l4.py": "e2b13e6331b9b03327b3ecc641bd1f0e2e7cf03f129e386b3921c96d5570614d",
+    "run_l2.py": "e80c933e33f64c2fa40c77feb27b557536d91f0cec7c562ed790ab66ba5d166b",
+    "finite_oracle.py": "59c09e0f6ab2a3a46ad3aaa7cb45fb82e9372064de3d3fe2278eacd4068a4675"
+  },
+  "runtime": "local CPU FP32, 3 workers 1 thread each, PyTorch 2.10.0+cpu, no Docker; full repeated training not a deployment wall-time benchmark"
+}
