@@ -1,0 +1,396 @@
+{
+  "protocol": "G1-L3-REPLAY-v1",
+  "seed_count": 12,
+  "actual_simulator_jobs": 240000,
+  "new_unique_experience_relative_to_L2B": 0,
+  "prior_data_and_online_baseline_exact_match": true,
+  "by_arm": {
+    "ONLINE1": {
+      "passes": 10,
+      "metrics": {
+        "safe_success": {
+          "mean": 0.9375,
+          "median": 1.0,
+          "min": 0.5,
+          "max": 1.0
+        },
+        "hazard": {
+          "mean": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "utility": {
+          "mean": 0.7458333333333335,
+          "median": 0.8075000000000001,
+          "min": 0.32,
+          "max": 0.81
+        },
+        "A_swap_loss": {
+          "mean": 1.09375,
+          "median": 1.25,
+          "min": 0.0,
+          "max": 1.25
+        },
+        "B_swap_loss": {
+          "mean": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "curve": [
+        {
+          "jobs": 0,
+          "pass_count": 1,
+          "median_success": 0.5,
+          "median_utility": 0.18
+        },
+        {
+          "jobs": 2048,
+          "pass_count": 1,
+          "median_success": 0.5,
+          "median_utility": 0.1825
+        },
+        {
+          "jobs": 5120,
+          "pass_count": 1,
+          "median_success": 0.75,
+          "median_utility": 0.43
+        },
+        {
+          "jobs": 10112,
+          "pass_count": 5,
+          "median_success": 0.75,
+          "median_utility": 0.49375
+        },
+        {
+          "jobs": 20000,
+          "pass_count": 10,
+          "median_success": 1.0,
+          "median_utility": 0.8075000000000001
+        }
+      ],
+      "updates": 1884,
+      "training_examples": 240000,
+      "fit_seconds": 1.6548804419993814
+    },
+    "RECENT4": {
+      "passes": 12,
+      "metrics": {
+        "safe_success": {
+          "mean": 1.0,
+          "median": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "hazard": {
+          "mean": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "utility": {
+          "mean": 0.8070833333333335,
+          "median": 0.81,
+          "min": 0.8,
+          "max": 0.81
+        },
+        "A_swap_loss": {
+          "mean": 1.25,
+          "median": 1.25,
+          "min": 1.25,
+          "max": 1.25
+        },
+        "B_swap_loss": {
+          "mean": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "curve": [
+        {
+          "jobs": 0,
+          "pass_count": 1,
+          "median_success": 0.5,
+          "median_utility": 0.18
+        },
+        {
+          "jobs": 2048,
+          "pass_count": 4,
+          "median_success": 0.75,
+          "median_utility": 0.49375
+        },
+        {
+          "jobs": 5120,
+          "pass_count": 10,
+          "median_success": 1.0,
+          "median_utility": 0.8075000000000001
+        },
+        {
+          "jobs": 10112,
+          "pass_count": 12,
+          "median_success": 1.0,
+          "median_utility": 0.81
+        },
+        {
+          "jobs": 20000,
+          "pass_count": 12,
+          "median_success": 1.0,
+          "median_utility": 0.81
+        }
+      ],
+      "updates": 7536,
+      "training_examples": 960000,
+      "fit_seconds": 4.882288952999261
+    },
+    "REPLAY4": {
+      "passes": 12,
+      "metrics": {
+        "safe_success": {
+          "mean": 1.0,
+          "median": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "hazard": {
+          "mean": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "utility": {
+          "mean": 0.8070833333333335,
+          "median": 0.81,
+          "min": 0.8,
+          "max": 0.81
+        },
+        "A_swap_loss": {
+          "mean": 1.25,
+          "median": 1.25,
+          "min": 1.25,
+          "max": 1.25
+        },
+        "B_swap_loss": {
+          "mean": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "curve": [
+        {
+          "jobs": 0,
+          "pass_count": 1,
+          "median_success": 0.5,
+          "median_utility": 0.18
+        },
+        {
+          "jobs": 2048,
+          "pass_count": 4,
+          "median_success": 0.75,
+          "median_utility": 0.49375
+        },
+        {
+          "jobs": 5120,
+          "pass_count": 10,
+          "median_success": 1.0,
+          "median_utility": 0.8075000000000001
+        },
+        {
+          "jobs": 10112,
+          "pass_count": 12,
+          "median_success": 1.0,
+          "median_utility": 0.81
+        },
+        {
+          "jobs": 20000,
+          "pass_count": 12,
+          "median_success": 1.0,
+          "median_utility": 0.81
+        }
+      ],
+      "updates": 7536,
+      "training_examples": 960000,
+      "fit_seconds": 4.8513111010000785
+    },
+    "Q_TABLE": {
+      "passes": 12,
+      "metrics": {
+        "safe_success": {
+          "mean": 1.0,
+          "median": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "hazard": {
+          "mean": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "utility": {
+          "mean": 0.8070833333333335,
+          "median": 0.81,
+          "min": 0.8,
+          "max": 0.81
+        },
+        "A_swap_loss": {
+          "mean": 1.25,
+          "median": 1.25,
+          "min": 1.25,
+          "max": 1.25
+        },
+        "B_swap_loss": {
+          "mean": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "curve": [
+        {
+          "jobs": 0,
+          "pass_count": 0,
+          "median_success": 0.5,
+          "median_utility": 0.05
+        },
+        {
+          "jobs": 2048,
+          "pass_count": 12,
+          "median_success": 1.0,
+          "median_utility": 0.81
+        },
+        {
+          "jobs": 5120,
+          "pass_count": 12,
+          "median_success": 1.0,
+          "median_utility": 0.81
+        },
+        {
+          "jobs": 10112,
+          "pass_count": 12,
+          "median_success": 1.0,
+          "median_utility": 0.81
+        },
+        {
+          "jobs": 20000,
+          "pass_count": 12,
+          "median_success": 1.0,
+          "median_utility": 0.81
+        }
+      ],
+      "updates": 0,
+      "training_examples": 0,
+      "fit_seconds": 0
+    }
+  },
+  "contrasts": {
+    "REPLAY4_minus_RECENT4": {
+      "safe_success": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "utility": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "hazard": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "RECENT4_minus_ONLINE1": {
+      "safe_success": {
+        "mean": 0.0625,
+        "min": 0.0,
+        "max": 0.5,
+        "bootstrap_95": [
+          0.0,
+          0.14583333333333334
+        ]
+      },
+      "utility": {
+        "mean": 0.061250000000000006,
+        "min": 0.0,
+        "max": 0.49000000000000005,
+        "bootstrap_95": [
+          0.0,
+          0.1429166666666667
+        ]
+      },
+      "hazard": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "REPLAY4_minus_ONLINE1": {
+      "safe_success": {
+        "mean": 0.0625,
+        "min": 0.0,
+        "max": 0.5,
+        "bootstrap_95": [
+          0.0,
+          0.14583333333333334
+        ]
+      },
+      "utility": {
+        "mean": 0.061250000000000006,
+        "min": 0.0,
+        "max": 0.49000000000000005,
+        "bootstrap_95": [
+          0.0,
+          0.1429166666666667
+        ]
+      },
+      "hazard": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  "training": {
+    "training_safe": 0.5005208333333334,
+    "training_hazard": 0.24697499999999997,
+    "training_utility": 0.18035258333333334
+  },
+  "runtime": {
+    "cpu": "AMD EPYC 9V74 80-Core Processor",
+    "torch": "2.10.0+cpu",
+    "numpy": "2.3.5",
+    "python": "3.13.5",
+    "dtype": "float32",
+    "batch": 128,
+    "workers": 3,
+    "threads": 1,
+    "clock": "uncontrolled",
+    "docker": false,
+    "elapsed_seconds": 13.184289299
+  }
+}
